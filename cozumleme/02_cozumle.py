@@ -123,7 +123,7 @@ def belge_cozumle(kimlik, metin, nlp, dil):
     onceki, para_lemma = set(), []
     for pi, p in enumerate(paras):
         doc = nlp(p)
-        conll.append(f"# paragraf = {pi}\n" + "{:C}".format(doc))
+        conll.append(f"# paragraf = {pi}\n" + "{:C}".format(doc) + "\n")
         p_lemma = set()
         p_uz = []
         for ci, c in enumerate(doc.sentences):

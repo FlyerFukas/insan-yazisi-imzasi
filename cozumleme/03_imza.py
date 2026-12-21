@@ -36,6 +36,10 @@ def conllu_oku(yol):
             if cumle:
                 yield cumle
             cumle = []
+        elif satir.startswith("# text") or satir.startswith("# paragraf"):
+            if cumle:  # paragraf sınırında boş satır olmayabilir
+                yield cumle
+            cumle = []
         elif not satir.startswith("#"):
             p = satir.split("\t")
             if "-" in p[0] or "." in p[0]:
@@ -106,12 +110,17 @@ def burrows(bel, dil):
     tren.tokenise(tok)
     test.tokenise(tok)
     d = calculate_burrows_delta(tren, test, vocab_size=100)
-    # satır: test metni, sütun: tür; doğru türe en yakın mı?
-    tahmin = d.idxmin(axis=1)
-    gercek = {s.kimlik: s.tur for s in bel.itertuples()}
-    dogru = sum(gercek.get(k) == v for k, v in tahmin.items())
+    # satır: aday tür, sütun: "gerçek tür - kimlik"; her test metni en yakın türe atanır
+    tahmin = d.idxmin(axis=0)
+    dogru = sum(k.split(" - ")[0] == v for k, v in tahmin.items())
+    matris = {}
+    for k in d.columns:
+        g = k.split(" - ")[0]
+        for aday in d.index:
+            matris.setdefault(g, {}).setdefault(aday, []).append(float(d.at[aday, k]))
     return {"tur_ayirma_dogrulugu": round(dogru / len(tahmin), 3), "test_n": int(len(tahmin)),
-            "ort_delta": {t: round(float(v), 3) for t, v in d.mean().items()}}
+            "delta_gercek_tur_x_aday": {g: {a: round(sum(v) / len(v), 3) for a, v in r.items()} for g, r in matris.items()},
+            "aciklama": "küçük delta = üslupça yakın; köşegen küçükse türler işlev sözcüklerinden ayrılabiliyor"}
 
 
 def main():

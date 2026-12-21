@@ -1,0 +1,55 @@
+{
+ "insan_en_birini_disarida_birak": {
+  "puan": 80,
+  "sapmalar": [
+   "p10=57",
+   "p25=71",
+   "ort=78.2",
+   "n=53"
+  ]
+ },
+ "insan_tr_birini_disarida_birak": {
+  "puan": 81,
+  "sapmalar": [
+   "p10=57",
+   "p25=71",
+   "ort=79.2",
+   "n=62"
+  ]
+ },
+ "yz_tarzi_en": {
+  "puan": 40,
+  "sapmalar": [
+   "degisim_katsayisi",
+   "patlamalilik",
+   "ort_cumle",
+   "ardisik_fark",
+   "ort_mdd",
+   "tek_cumle_paragraf",
+   "ort_verilen_yeni",
+   "ilk_pos_cesit",
+   "mtld",
+   "hapaks_orani",
+   "n_virgul_1000",
+   "s_karsitlik_1000",
+   "s_ekleme_1000",
+   "okunabilirlik"
+  ]
+ },
+ "yz_tarzi_tr": {
+  "puan": 49,
+  "sapmalar": [
+   "degisim_katsayisi",
+   "patlamalilik",
+   "ardisik_fark",
+   "ort_derinlik",
+   "ort_paragraf_cumle",
+   "tek_cumle_paragraf",
+   "ort_verilen_yeni",
+   "hapaks_orani",
+   "n_virgul_1000",
+   "n_iki_nokta_1000",
+   "s_ekleme_1000"
+  ]
+ }
+}

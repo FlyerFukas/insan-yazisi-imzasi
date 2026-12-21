@@ -67,3 +67,22 @@ Denetim:
 | obulat/zeyrek, ahmetaa/zemberek-nlp | Türkçe biçimbilim |
 | HendrikStrobelt/detecting-fake-text | GLTR: insan/makine sözcük olasılığı imzası |
 | EducationalTestingService/rstfinder | retorik yapı (RST) hiyerarşisi başvurusu |
+
+## İlk sonuçlar (21 Aralık 2026)
+
+- 115 belge, 7.764 cümle. Ağaçlar `ciktilar/agaclar/*.conllu`, ölçüler `ciktilar/belgeler_tam.csv`,
+  imza `imza/imza_tr.json`, `imza/imza_en.json`, rapor `ciktilar/Insan_Yazisi_Imzasi_Raporu.docx`.
+- Doğrulama (birini dışarıda bırak): insan metinleri medyan 80-81 / 100, alt %10 sınırı 57.
+  YZ tarzı örnekler: TR 49, EN 40.
+- En ayırt edici ölçüler: cümle uzunluğu değişim katsayısı, ardışık cümle farkı, patlamalılık,
+  verilen-yeni bağı, ekleme bağlacı sıklığı.
+- İngilizcede tür imzası güçlü (Burrows Delta ile tür ayırma %94): akademik, deneme ve haber
+  ayrı bantlarla denetlenmeli (`--tur`). Türkçede haber ve köşe ayrılmıyor (%24).
+
+## Bilinen sınırlar
+
+- Türkçe derlemin tamamı Bianet (haber ve konuk köşe yazısı). Türkçe deneme, akademik metin ve
+  dergi yazısı yok; Türkçe bantlar haber üslubuna kayık (ör. tek cümlelik paragraf oranı).
+- Doğrulamada yalnız 2 YZ tarzı örnek var ve onları da bu çalışmada biz yazdık; puan ayrımı
+  umut verici ama kanıt sayılmaz. Gerçek model çıktılarından bir test kümesi gerekli.
+- Söylem belirleyici sayımı sözcük listesine dayanıyor; anlam ayrımı yapmıyor.
