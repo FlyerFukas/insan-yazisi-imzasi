@@ -50,6 +50,7 @@ def tur_bandi(imza, tur, olcu):
 
 def denetle(metin, dil, tur=None):
     imza = json.loads((KOK / "imza" / f"imza_{dil}.json").read_text(encoding="utf-8"))
+    coz.AGAC.mkdir(parents=True, exist_ok=True)
     nlp = coz.boru(dil)
     cs, ps = coz.belge_cozumle("_denetim", metin, nlp, dil)
     oz = coz.belge_ozet("_denetim", dil, metin, cs, ps)

@@ -86,3 +86,11 @@ Denetim:
 - Doğrulamada yalnız 2 YZ tarzı örnek var ve onları da bu çalışmada biz yazdık; puan ayrımı
   umut verici ama kanıt sayılmaz. Gerçek model çıktılarından bir test kümesi gerekli.
 - Söylem belirleyici sayımı sözcük listesine dayanıyor; anlam ayrımı yapmıyor.
+
+## Skill
+
+`skill/insan-yazisi-imzasi/` kurulu kopyanın aynısıdır (`~/.claude/skills/insan-yazisi-imzasi/`).
+Denetim: `denetle.cmd metin.txt --tur kose`. Uçtan uca deneme: `ornekler/yz_tarzi_tr.txt` köşe
+bandına göre 37 aldı; skill kurallarıyla yeniden yazılmış hali
+(`ornekler/yz_tarzi_tr_yeniden_yazilmis.txt`) 74 aldı.
+İmza güncellenirse `imza/*.json`'u hem `skill/` hem kurulu kopyaya kopyala.
