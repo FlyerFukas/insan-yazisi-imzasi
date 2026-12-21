@@ -1,0 +1,116 @@
+kimlik,dil,kaynak,tur,yil,tarih,yazar,baslik,kelime,url
+en_joel_2001_060c2a,en,joel,deneme,2001,2001-12-25,Joel Spolsky,2001/12/25,84,https://www.joelonsoftware.com/2001/12/25/20011225/
+en_joel_2001_e60250,en,joel,deneme,2001,2001-12-11,Joel Spolsky,Back to Basics,3033,https://www.joelonsoftware.com/2001/12/11/back-to-basics/
+en_joel_2002_abc794,en,joel,deneme,2002,2002-11-11,Joel Spolsky,The Law of Leaky Abstractions,2164,https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/
+en_joel_2002_f7017e,en,joel,deneme,2002,2002-12-11,Joel Spolsky,Lord Palmerston on Programming,2232,https://www.joelonsoftware.com/2002/12/11/lord-palmerston-on-programming/
+en_joel_2003_da0828,en,joel,deneme,2003,2003-11-14,Joel Spolsky,14,620,https://www.joelonsoftware.com/2003/11/14/14-3/
+en_joel_2003_bdf593,en,joel,deneme,2003,2003-12-01,Joel Spolsky,Craftsmanship,1312,https://www.joelonsoftware.com/2003/12/01/craftsmanship-2/
+en_joel_2005_ff0561,en,joel,deneme,2005,2005-12-29,Joel Spolsky,The Perils of JavaSchools,2345,https://www.joelonsoftware.com/2005/12/29/the-perils-of-javaschools-2/
+en_joel_2006_14b004,en,joel,deneme,2006,2006-11-29,Joel Spolsky,Using source control tools on huge projects,634,https://www.joelonsoftware.com/2006/11/29/using-source-control-tools-on-huge-projects/
+en_joel_2007_5fba5f,en,joel,deneme,2007,2007-12-05,Joel Spolsky,Talk at Yale: Part 3 of 3,1005,https://www.joelonsoftware.com/2007/12/05/talk-at-yale-part-3-of-3/
+en_joel_2008_fac168,en,joel,deneme,2008,2008-12-10,Joel Spolsky,Amnesia,791,https://www.joelonsoftware.com/2008/12/10/amnesia/
+en_bbc_2002_66ee6b,en,bbc,haber,2002,2002-10-09,BBC News,EU reaches landmark expansion deal,391,http://news.bbc.co.uk/1/hi/world/europe/2311185.stm
+en_bbc_2007_925bc2,en,bbc,haber,2007,2007-01-01,BBC News,Q&A: EU enlargement,1056,http://news.bbc.co.uk/1/hi/world/europe/2266385.stm
+en_bbc_2002_a28e2e,en,bbc,haber,2002,2002-10-09,BBC News,The EU's uneven new contingent,327,http://news.bbc.co.uk/1/hi/world/europe/2314659.stm
+en_bbc_2002_8d160d,en,bbc,haber,2002,2002-10-09,Chris Morris,Historic year for Europe,452,http://news.bbc.co.uk/1/hi/world/europe/2313229.stm
+en_bbc_2002_29f2eb,en,bbc,haber,2002,2002-10-09,David Bamford,Turkey's EU membership argument,532,http://news.bbc.co.uk/1/hi/world/europe/2313155.stm
+en_bbc_2002_5dfacc,en,bbc,haber,2002,2002-10-14,BBC News,Will EU expansion work?,1603,http://news.bbc.co.uk/1/hi/talking_point/2312187.stm
+en_bbc_2003_bd0d05,en,bbc,haber,2003,2003-04-03,BBC News,US forces 'point dagger' at Baghdad,603,http://news.bbc.co.uk/1/hi/world/middle_east/2910237.stm
+en_bbc_2003_410add,en,bbc,haber,2003,2003-04-03,BBC News,Iraq latest: At-a-glance,1066,http://news.bbc.co.uk/1/hi/world/middle_east/2908393.stm
+en_bbc_2003_083481,en,bbc,haber,2003,2003-11-12,BBC News,War in Iraq: Your views,6658,http://news.bbc.co.uk/1/hi/talking_point/2886695.stm
+en_bbc_2003_42b667,en,bbc,haber,2003,2003-04-03,BBC News,Rescued POW flown to Germany,346,http://news.bbc.co.uk/1/hi/world/middle_east/2908477.stm
+en_bbc_2003_a1c696,en,bbc,haber,2003,2003-04-02,BBC News,Travel warning over deadly bug,730,http://news.bbc.co.uk/1/hi/health/2908435.stm
+en_bbc_2003_c58e0c,en,bbc,haber,2003,2003-04-02,BBC News,"Protect civilians, Red Cross says",558,http://news.bbc.co.uk/1/hi/world/middle_east/2909925.stm
+en_bbc_2005_042f0b,en,bbc,haber,2005,2005-06-07,BBC News,Bush 'to pledge Africa aid cash',682,http://news.bbc.co.uk/1/hi/world/americas/4613987.stm
+en_bbc_2005_f493c3,en,bbc,haber,2005,2005-06-07,Steve Schifferes,Bush treads his own path on Africa,886,http://news.bbc.co.uk/1/hi/business/4070036.stm
+en_bbc_2005_0e5aa6,en,bbc,haber,2005,2005-06-08,BBC News,World scientists urge CO2 action,436,http://news.bbc.co.uk/1/hi/sci/tech/4616431.stm
+tr_bianet_2007_f01818,tr,bianet,haber,2007,2007-12-12,Emine Özcan,SSGSS'ye Karşı Örgütler: Biz Karşı Çıkarsak Yapamazlar,375,https://bianet.org/haber/ssgss-ye-karsi-orgutler-biz-karsi-cikarsak-yapamazlar-103536
+tr_bianet_2008_1ce12e,tr,bianet,kose,2008,2008-09-16,New york,"Mali Kriz Derinleşiyor, Büyük Finans Şirketleri İflas Ediyor",304,https://bianet.org/haber/mali-kriz-derinlesiyor-buyuk-finans-sirketleri-iflas-ediyor-109731
+tr_bianet_2008_732c28,tr,bianet,haber,2008,2008-08-07,Tolga Korkut,Fişlenenler Dava Açsın,333,https://bianet.org/haber/fislenenler-dava-acsin-108864
+tr_bianet_2001_745d3f,tr,bianet,haber,2001,2001-11-23,Çetin Oranlı,"İstaihdam Eksik, Sanayici Karamsar...",561,https://bianet.org/haber/istaihdam-eksik-sanayici-karamsar-6326
+tr_bianet_2005_fdb52a,tr,bianet,haber,2005,2005-03-22,Köln,Göçmen Kadınlar Birliği Kuruldu,342,https://bianet.org/haber/gocmen-kadinlar-birligi-kuruldu-57215
+tr_bianet_2001_109923,tr,bianet,haber,2001,2001-05-28,Fatih Karakılıç,Şirketler İnşaat Denetleyemez,345,https://bianet.org/haber/sirketler-insaat-denetleyemez-2502
+tr_bianet_2003_8ce320,tr,bianet,haber,2003,2003-04-17,İstanbul,Edebiyat Fakültesinden Bilirkişi İstenecek,430,https://bianet.org/haber/edebiyat-fakultesinden-bilirkisi-istenecek-18293
+tr_bianet_2002_49f034,tr,bianet,haber,2002,2002-01-23,İstanbul,Afet Sempozyumu,698,https://bianet.org/haber/afet-sempozyumu-7560
+tr_bianet_2009_2c179a,tr,bianet,haber,2009,2009-02-26,Umut Güner,AKP Politician Unconcerned with Constitutional Equality for Gays,786,https://bianet.org/haber/akp-politician-unconcerned-with-constitutional-equality-for-gays-112795
+tr_bianet_2003_328d82,tr,bianet,haber,2003,2003-03-28,Ankara,Barış İçin Dolara ve ABD Mallarına Boykot,471,https://bianet.org/haber/baris-icin-dolara-ve-abd-mallarina-boykot-17756
+tr_bianet_2008_a51ee0,tr,bianet,kose,2008,2008-06-06,Ertuğrul Cenk Gürcan,AKP Artık Sadece Kendini Kurtarmayı Düşünemez,892,https://bianet.org/yazi/akp-artik-sadece-kendini-kurtarmayi-dusunemez-107465
+tr_bianet_2010_f334b4,tr,bianet,haber,2010,2010-05-19,Erol Önderoğlu,DİHA Reporter Eskin Released after 5 Months in Detention,525,https://bianet.org/haber/diha-reporter-eskin-released-after-5-months-in-detention-122096
+tr_bianet_2003_dfa695,tr,bianet,kose,2003,2003-05-09,Ankara,Reform ya da Cemaat-Devlet-Piyasa Üçgeni,445,https://bianet.org/haber/reform-ya-da-cemaat-devlet-piyasa-ucgeni-18913
+tr_bianet_2007_b56334,tr,bianet,haber,2007,2007-12-17,Van,Şemdinli Sanığı Astsubaylar Batı'ya Tayin Ediliyor,345,https://bianet.org/haber/semdinli-sanigi-astsubaylar-bati-ya-tayin-ediliyor-103626
+tr_bianet_2002_30f829,tr,bianet,haber,2002,2002-11-28,Hamza Aktan,Mehmet Bal Mehmetçik Olmayacak!,549,https://bianet.org/haber/mehmet-bal-mehmetcik-olmayacak-14934
+tr_bianet_2008_8bd0e4,tr,bianet,haber,2008,2008-06-13,Ceyda Ulukaya; Nilay Vardar,Zorla Evlendirmeye Karşı Çözüm Kadını Güçlendirmekten Geçiyor,471,https://bianet.org/haber/zorla-evlendirmeye-karsi-cozum-kadini-guclendirmekten-geciyor-107638
+tr_bianet_2005_8f513a,tr,bianet,haber,2005,2005-07-13,Kemal Özmen,AKP Orduyu Kürtlerle Karşı Karşıya Getirdi,426,https://bianet.org/haber/akp-orduyu-kurtlerle-karsi-karsiya-getirdi-63873
+tr_bianet_2009_2e3d31,tr,bianet,haber,2009,2009-07-16,Zeynep Erdim,İstiklal Caddesi'nde On Günde İkinci Cinsel Saldırı,300,https://bianet.org/haber/istiklal-caddesi-nde-on-gunde-ikinci-cinsel-saldiri-115920
+tr_bianet_2004_aabee1,tr,bianet,haber,2004,2004-11-26,Ayşe Durukan,RTÜKten Şiddete Duyarlılık Paneli,518,https://bianet.org/haber/rtukten-siddete-duyarlilik-paneli-49750
+tr_bianet_2009_287c17,tr,bianet,haber,2009,2009-09-18,İstanbul,Medya C.G.'nin Teslim Olmasını Hak İhlalleriyle Kutluyor,398,https://bianet.org/haber/medya-c-g-nin-teslim-olmasini-hak-ihlalleriyle-kutluyor-117135
+tr_bianet_2007_5024bc,tr,bianet,kose,2007,2007-08-30,Mahmoud Harb,"""Öldüyse Gömmek İstiyorum""",374,https://bianet.org/haber/olduyse-gommek-istiyorum-101471
+tr_bianet_2002_8d5b0d,tr,bianet,haber,2002,2002-08-10,Burak Yunus,Rumların ve Türklerin Ortak Tarihi: Kayaköy,685,https://bianet.org/haber/rumlarin-ve-turklerin-ortak-tarihi-kayakoy-12308
+tr_bianet_2006_1161e5,tr,bianet,haber,2006,2006-01-17,Adıyaman,Adıyamanlı Kadınlar En Büyük Halıyı Üretti,306,https://bianet.org/haber/adiyamanli-kadinlar-en-buyuk-haliyi-uretti-73490
+tr_bianet_2006_618101,tr,bianet,haber,2006,2006-06-10,Tolga Korkut,Af Örgütü 45 Yıldır Susmamalıyız Diyor,777,https://bianet.org/haber/af-orgutu-45-yildir-susmamaliyiz-diyor-80219
+tr_bianet_2001_8ea782,tr,bianet,haber,2001,2001-11-20,,Uluslararası Af Örgütüne Kurulma Dendi !,515,https://bianet.org/haber/uluslararasi-af-orgutune-kurulma-dendi-6258
+tr_bianet_2003_bf8c34,tr,bianet,haber,2003,2003-05-07,Fikret Başkaya,Devletin Korunması ve Muvazaa Partiler,2083,https://bianet.org/haber/devletin-korunmasi-ve-muvazaa-partiler-18811
+tr_bianet_2010_cd7134,tr,bianet,haber,2010,2010-06-24,Mustafa Sütlaş,"Bir Kez Daha Bağırıyorlar: ""Ölmek istemiyoruz""",554,https://bianet.org/yazi/bir-kez-daha-bagiriyorlar-olmek-istemiyoruz-122937
+tr_bianet_2010_d69a33,tr,bianet,haber,2010,2010-09-27,İstanbul,"Altın Koza ""Bal""ın Oldu",397,https://bianet.org/haber/altin-koza-bal-in-oldu-125063
+tr_bianet_2004_d0cca8,tr,bianet,haber,2004,2004-02-23,Şükrü Küçükşahin,Gizli Genelgeyle Azınlık Devrimi,362,https://bianet.org/haber/gizli-genelgeyle-azinlik-devrimi-30090
+tr_bianet_2007_667791,tr,bianet,haber,2007,2007-09-03,Bener Demirtop,Spor Mahkemeleri Acil İhtiyaç,593,https://bianet.org/yazi/spor-mahkemeleri-acil-ihtiyac-101533
+tr_bianet_2010_e7f3d3,tr,bianet,haber,2010,2010-10-06,Bekir Avcı,6 Ekim ve Periyodik Milliyetçilik,441,https://bianet.org/yazi/6-ekim-ve-periyodik-milliyetcilik-125268
+tr_bianet_2008_c2e751,tr,bianet,haber,2008,2008-09-26,Cengiz Yakut,ABD'de Kriz Paketi Çıkmazken Cumhuriyetçiler Sıkışıyor,430,https://bianet.org/haber/abd-de-kriz-paketi-cikmazken-cumhuriyetciler-sikisiyor-109954
+tr_bianet_2001_65867f,tr,bianet,haber,2001,2001-10-01,New york,Çocuklar 42 Yıldır Farklı,361,https://bianet.org/haber/cocuklar-42-yildir-farkli-4988
+tr_bianet_2008_44050d,tr,bianet,haber,2008,2008-06-21,Elif Kamışlı,Merkür ve Sex and The City,629,https://bianet.org/haber/merkur-ve-sex-and-the-city-107782
+tr_bianet_2009_609228,tr,bianet,haber,2009,2009-08-26,İstanbul,"TTB, Kanser Hastası Zere İçin ""Ön Rapor"" Yayınladı",381,https://bianet.org/haber/ttb-kanser-hastasi-zere-icin-on-rapor-yayinladi-116668
+tr_bianet_2010_aeee5f,tr,bianet,haber,2010,2010-06-21,Berivan Tapan,"Middle East Technical University Blocks ""Living Library""",397,https://bianet.org/haber/middle-east-technical-university-blocks-living-library-122850
+tr_bianet_2005_d7c096,tr,bianet,kose,2005,2005-11-21,Tolga Korkut,Polis Yüksekovada Öldürmek İçin Ateş Etti,470,https://bianet.org/haber/polis-yuksekovada-oldurmek-icin-ates-etti-70443
+tr_bianet_2003_3868a2,tr,bianet,haber,2003,2003-03-10,Moskova,Kadına Yönelik Şiddete Karşı Eylem Çağrısı,365,https://bianet.org/haber/kadina-yonelik-siddete-karsi-eylem-cagrisi-17187
+tr_bianet_2010_0026af,tr,bianet,haber,2010,2010-12-20,Sakine Yalçın,Novamed Grevi Belgeseli İşçilerle Tartışıldı,299,https://bianet.org/haber/novamed-grevi-belgeseli-iscilerle-tartisildi-126710
+tr_bianet_2010_d0ca8c,tr,bianet,kose,2010,2010-04-17,Şadiye Dönümcü,Ebeveyne Yabancılaş(tır)ma Sendromu Üzerine: Ağırlaştırılan Bedel,1176,https://bianet.org/yazi/ebeveyne-yabancilas-tir-ma-sendromu-uzerine-agirlastirilan-bedel-121380
+tr_bianet_2004_00356c,tr,bianet,haber,2004,2004-05-14,İstanbul,Vedat Türkali 85 Yaşında Dostlarıyla Birlikte,485,https://bianet.org/haber/vedat-turkali-85-yasinda-dostlariyla-birlikte-34175
+tr_bianet_2002_200b66,tr,bianet,haber,2002,2002-01-23,Balıkesir,Zeytinyağı Çalıştayı,930,https://bianet.org/haber/zeytinyagi-calistayi-7562
+tr_bianet_2002_2883a2,tr,bianet,haber,2002,2002-10-25,İstanbul,Kitap Fuarında Buluşmalar Başlıyor,333,https://bianet.org/haber/kitap-fuarinda-bulusmalar-basliyor-14138
+tr_bianet_2006_64a119,tr,bianet,haber,2006,2006-05-24,Ayşe Güleç,Sok O Satırı Yerine! Görecekler!,1091,https://bianet.org/haber/sok-o-satiri-yerine-gorecekler-79499
+tr_bianet_2009_487fff,tr,bianet,haber,2009,2009-10-22,Erol Önderoğlu,Journalists Convicted for Criticizing Judge,392,https://bianet.org/haber/journalists-convicted-for-criticizing-judge-117776
+tr_bianet_2008_9b7dfe,tr,bianet,kose,2008,2008-04-05,Barış Yıldırım,Köy Boşaltmadan Kaynaklanan Zararlar - Sorunlar,791,https://bianet.org/yazi/koy-bosaltmadan-kaynaklanan-zararlar-sorunlar-106010
+tr_bianet_2005_58f5d8,tr,bianet,haber,2005,2005-11-24,Ayşe Durukan,Kadın Hakları ve Kadın Haberciliği Adanada,379,https://bianet.org/haber/kadin-haklari-ve-kadin-haberciligi-adanada-70622
+tr_bianet_2005_c09d60,tr,bianet,haber,2005,2005-08-09,Mustafa Sönmez,Haftalık Dergilerin Reklam Avı,393,https://bianet.org/yazi/haftalik-dergilerin-reklam-avi-65023
+tr_bianet_2001_957728,tr,bianet,haber,2001,2001-05-29,Anahit Hazaryan,Doğa İnsanoğlundan İntikamını Alıyor,333,https://bianet.org/yazi/doga-insanoglundan-intikamini-aliyor-1975
+tr_bianet_2001_af9593,tr,bianet,haber,2001,2001-07-21,Çiftlikköy,"Ergene Zift Akıyor, Mahsul Çürüyor",322,https://bianet.org/haber/ergene-zift-akiyor-mahsul-curuyor-3578
+tr_bianet_2004_cfceda,tr,bianet,haber,2004,2004-09-14,İstanbul,Reformlar Zinanın Gölgesinde Kaldı,358,https://bianet.org/haber/reformlar-zinanin-golgesinde-kaldi-43091
+tr_bianet_2009_43d108,tr,bianet,haber,2009,2009-05-15,Bawer Çakır,Konferans Programında Neler Var?,253,https://bianet.org/haber/konferans-programinda-neler-var-114533
+tr_bianet_2005_856b01,tr,bianet,kose,2005,2005-02-16,Burçin Belge,"Baro, Kadın Hakları İçin Erkekleri Eğitecek",492,https://bianet.org/haber/baro-kadin-haklari-icin-erkekleri-egitecek-54990
+tr_bianet_2002_7d663f,tr,bianet,haber,2002,2002-08-14,Burçin Belge,Yanardağ: Gazeteciler Sendikaya Sahip Çıkmadı,813,https://bianet.org/haber/yanardag-gazeteciler-sendikaya-sahip-cikmadi-12428
+tr_bianet_2003_95e40e,tr,bianet,kose,2003,2003-03-27,İstanbul,Bin ABD Askeri Paraşütle Kuzey Iraka İndi,287,https://bianet.org/haber/bin-abd-askeri-parasutle-kuzey-iraka-indi-17718
+tr_bianet_2007_376e73,tr,bianet,haber,2007,2007-08-06,Gökçe Gündüç,"Kadınsız Anayasa Ne Sivildir, Ne Demokratik",369,https://bianet.org/haber/kadinsiz-anayasa-ne-sivildir-ne-demokratik-100649
+tr_bianet_2001_b71d69,tr,bianet,haber,2001,2001-10-26,Ertan Tuzlu,Bayan Ketinin Evi,463,https://bianet.org/haber/bayan-ketinin-evi-5580
+tr_bianet_2002_d27ca8,tr,bianet,kose,2002,2002-03-26,Ayça Ertan,Zeytin Arazileri Üreticiye Verilsin,394,https://bianet.org/haber/zeytin-arazileri-ureticiye-verilsin-8773
+tr_bianet_2003_2f4210,tr,bianet,kose,2003,2003-01-18,F Levent Şensever,Yoldaşlar Porto Alegrede Toplanıyor,704,https://bianet.org/haber/yoldaslar-porto-alegrede-toplaniyor-16069
+tr_bianet_2009_87ad30,tr,bianet,haber,2009,2009-05-25,İstanbul,"Star, Ergenekon Örgütü'nün Suçlarını üç ""Gizli Tanık""tan Aktardı",403,https://bianet.org/haber/star-ergenekon-orgutu-nun-suclarini-uc-gizli-tanik-tan-aktardi-114741
+tr_bianet_2006_e83be7,tr,bianet,kose,2006,2006-01-24,Ayşe Durukan,bianet Cins Bakışı Sözlüğü Gündemde,701,https://bianet.org/haber/bianet-cins-bakisi-sozlugu-gundemde-73786
+tr_bianet_2004_553c42,tr,bianet,kose,2004,2004-10-09,Kenan Kalyon,Bir Ayrılığın Yansımaları,1546,https://bianet.org/yazi/bir-ayriligin-yansimalari-44711
+en_plos_2009_6dfd97,en,plos,akademik,2009,2009-09-16,Shilpak Chatterjee; Ananda Mookerjee; Jayati Mookerjee Basu,A Novel Copper Chelate Modulates Tumor Associated Macrophages to Promote Anti-Tumor Response of T Cells,5168,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007048
+en_plos_2009_b5d834,en,plos,akademik,2009,2009-09-16,Debojyoti Dhar; Musturi Venkataramana; Anand Ponnuswamy,Role of Polypyrimidine Tract Binding Protein in Mediating Internal Initiation of Translation of Interferon Regulatory Factor 2 RNA,3953,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007049
+en_plos_2009_10b5e0,en,plos,akademik,2009,2009-09-16,Rocío Montes de Oca; Christopher J. Shoemaker; Marjan Gucek,Barrier-to-Autointegration Factor Proteome Reveals Chromatin-Regulatory Partners,5524,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007050
+en_plos_2009_fcd600,en,plos,akademik,2009,2009-06-23,Ronald J. Lubelchek; Blake Max; Caroline J. Sandusky,Reliability at the Lower Limits of HIV-1 RNA Quantification in Clinical Samples: A Comparison of RT-PCR versus bDNA Assays,2321,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006008
+en_plos_2009_e410ca,en,plos,akademik,2009,2009-06-23,Kimberly Henderson; Salvatore L. Stella Jr; Sarah Kobylewski,Receptor Activated Ca2+ Release Is Inhibited by Boric Acid in Prostate Cancer Cells,3636,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006009
+en_plos_2009_47c25f,en,plos,akademik,2009,2009-06-23,Jacques Demongeot; Yannick Fouquet; Muhammad Tayyab,Understanding Physiological and Degenerative Natural Vision Mechanisms to Define Contrast and Contour Operators,7655,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006010
+en_plos_2009_ba6879,en,plos,akademik,2009,2009-06-23,Francesco Roselli; Peter Hutzler; Yvonne Wegerich,Disassembly of Shank and Homer Synaptic Clusters Is Driven by Soluble β-Amyloid1-40 through Divergent NMDAR-Dependent Signalling Pathways,4426,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006011
+en_plos_2009_8114fc,en,plos,akademik,2009,2009-07-07,Alexander Feigel; Avraham Englander; Assaf Engel,Sex Is Always Well Worth Its Two-Fold Cost,2537,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006012
+en_plos_2009_feff29,en,plos,akademik,2009,2009-06-23,Jasen L. Wise; Richard J. Crout; Daniel W. McNeil,Human Telomere Length Correlates to the Size of the Associated Chromosome Arm,1578,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006013
+en_plos_2009_c0169f,en,plos,akademik,2009,2009-06-30,Mark R. Smith; Helen J. Burgess; Louis F. Fogg,Racial Differences in the Human Endogenous Circadian Period,3288,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0006014
+en_plos_2009_f81390,en,plos,akademik,2009,2009-01-07,Feng-Ping Lu; Kun-Pei Lin; Hsu-Ko Kuo,Diabetes and the Risk of Multi-System Aging Phenotypes: A Systematic Review and Meta-Analysis,3971,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004144
+en_plos_2008_62b1b2,en,plos,akademik,2008,2008-10-22,Feng Cao; Roger A. Wagner; Kitchener D. Wilson,Transcriptional and Functional Profiling of Human Embryonic Stem Cell-Derived Cardiomyocytes,6180,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0003474
+en_paulgraham_2010_821e2b,en,paulgraham,deneme,2010,2010-07-01,Paul Graham,How to Lose Time and Money,677,http://www.paulgraham.com/selfindulgence.html
+en_paulgraham_2008_d78cc3,en,paulgraham,deneme,2008,2008-05-01,Paul Graham,Lies We Tell Kids,4572,http://www.paulgraham.com/lies.html
+en_paulgraham_2005_6a01ce,en,paulgraham,deneme,2005,2005-01-01,Paul Graham,What You'll Wish You'd Known,2256,http://www.paulgraham.com/hs.html
+en_paulgraham_2010_f9efac,en,paulgraham,deneme,2010,2010-12-01,Paul Graham,Founder Control,767,http://www.paulgraham.com/control.html
+en_paulgraham_2010_fbeb39,en,paulgraham,deneme,2010,2010-12-01,Paul Graham,Tablets,548,http://www.paulgraham.com/tablets.html
+en_paulgraham_2010_d01d2b,en,paulgraham,deneme,2010,2010-10-01,Paul Graham,What We Look for in Founders,789,http://www.paulgraham.com/founders.html
+en_paulgraham_2010_60850b,en,paulgraham,deneme,2010,2010-10-01,Paul Graham,The New Funding Landscape,3090,http://www.paulgraham.com/superangels.html
+en_paulgraham_2010_b427e5,en,paulgraham,deneme,2010,2010-10-01,Paul Graham,Where to See Silicon Valley,993,http://www.paulgraham.com/seesv.html
+en_paulgraham_2010_88fbbb,en,paulgraham,deneme,2010,2010-09-01,Paul Graham,High Resolution Fundraising,700,http://www.paulgraham.com/hiresfund.html
+en_paulgraham_2010_071c6d,en,paulgraham,deneme,2010,2010-08-01,Paul Graham,What Happened to Yahoo,1931,http://www.paulgraham.com/yahoo.html
+en_paulgraham_2010_07d59a,en,paulgraham,deneme,2010,2010-08-01,Paul Graham,The Future of Startup Funding,3179,http://www.paulgraham.com/future.html
+en_paulgraham_2010_042a1c,en,paulgraham,deneme,2010,2010-07-01,Paul Graham,The Acceleration of Addictiveness,960,http://www.paulgraham.com/addiction.html
+en_paulgraham_2010_9a36a2,en,paulgraham,deneme,2010,2010-07-01,Paul Graham,The Top Idea in Your Mind,1035,http://www.paulgraham.com/top.html
+en_paulgraham_2010_eb5b0e,en,paulgraham,deneme,2010,2010-04-01,Paul Graham,Organic Startup Ideas,875,http://www.paulgraham.com/organic.html
+en_paulgraham_2009_4784bb,en,paulgraham,deneme,2009,2009-10-01,Paul Graham,What Startups Are Really Like,4827,http://www.paulgraham.com/really.html
+en_paulgraham_2009_ee4c5a,en,paulgraham,deneme,2009,2009-09-01,Paul Graham,Persuade xor Discover,1103,http://www.paulgraham.com/discover.html
