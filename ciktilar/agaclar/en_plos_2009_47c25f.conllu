@@ -36,6 +36,7 @@
 33	AD	AD	NOUN	NN	Number=Sing	32	nmod:unmarked	_	SpaceAfter=No|start_char=142|end_char=144
 34	)	)	PUNCT	-RRB-	_	24	punct	_	SpaceAfter=No|start_char=144|end_char=145
 35	.	.	PUNCT	.	_	13	punct	_	SpaceAfter=No|start_char=145|end_char=146
+
 # paragraf = 1
 # text = In the vertebrate retina, cones are hyperpolarized when illuminated by light, but also receive a depolarizing input when receptors some distance away are illuminated.
 # sent_id = 0
@@ -309,6 +310,7 @@
 81	scale	scale	NOUN	NN	Number=Sing	82	compound	_	start_char=1485|end_char=1490
 82	edges	edge	NOUN	NNS	Number=Plur	77	nmod	_	SpaceAfter=No|start_char=1491|end_char=1496
 83	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=1496|end_char=1497
+
 # paragraf = 2
 # text = These models use theoretical developments – in dynamical systems, especially the study of their attractors.
 # sent_id = 0
@@ -630,6 +632,7 @@
 27	image	image	NOUN	NN	Number=Sing	28	compound	_	start_char=1715|end_char=1720
 28	contouring	contouring	NOUN	NN	Number=Sing	25	obl	_	SpaceAfter=No|start_char=1721|end_char=1731
 29	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1731|end_char=1732
+
 # paragraf = 3
 # text = Using the previously introduced theoretical notions, we study an enhancement method for contrasting medical images, using either a discrete neural network approach, or its continuous version, i.e. a reaction-diffusion partial differential system –.
 # sent_id = 0
@@ -875,6 +878,7 @@
 26	synaptic	synaptic	ADJ	JJ	Degree=Pos	27	amod	_	start_char=1341|end_char=1349
 27	weights	weight	NOUN	NNS	Number=Plur	24	nmod	_	SpaceAfter=No|start_char=1350|end_char=1357
 28	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=1357|end_char=1358
+
 # paragraf = 4
 # text = The results presented in this Section involve consecutive phases of contrasting and segmenting in order to identify objects of interest in an image.
 # sent_id = 0
@@ -1150,6 +1154,7 @@
 19	simulation	simulation	NOUN	NN	Number=Sing	20	compound	_	start_char=1351|end_char=1361
 20	context	context	NOUN	NN	Number=Sing	15	conj	_	SpaceAfter=No|start_char=1362|end_char=1369
 21	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1369|end_char=1370
+
 # paragraf = 5
 # text = The lateral inhibition mechanism in the retina is due to the presence of feedback synapses of horizontal cells,, which reverse the sign from activation of the cells surrounding that were illuminated (top left).
 # sent_id = 0
@@ -1338,6 +1343,7 @@
 46	rod	rod	NOUN	NN	Number=Sing	47	compound	_	start_char=927|end_char=930
 47	degeneracy	degeneracy	NOUN	NN	Number=Sing	43	obj	_	SpaceAfter=No|start_char=931|end_char=941
 48	.	.	PUNCT	.	_	12	punct	_	SpaceAfter=No|start_char=941|end_char=942
+
 # paragraf = 6
 # text = The perception of artefactual stripes or spots comes from the lateral inhibition effect, which causes a reinforcement (respectively decline) of brightness in a pixel if its neighbours are black (respectively white).
 # sent_id = 0
@@ -1784,6 +1790,7 @@
 23	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	aux:pass	_	start_char=2218|end_char=2221
 24	benchmarked	benchmark	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	14	advcl	_	SpaceAfter=No|start_char=2222|end_char=2233
 25	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=2233|end_char=2234
+
 # paragraf = 7
 # text = The enhancement of the grey level on its maximal gradient lines (identical to the geometric locus formed by all the points where the mean Gaussian curvature on the grey surface vanishes) is due to the retinal processing and causes the sensation of contours.
 # sent_id = 0
@@ -1914,6 +1921,7 @@
 27	tumour	tumour	NOUN	NN	Number=Sing	23	nmod	_	SpaceAfter=No|start_char=664|end_char=670
 28	)	)	PUNCT	-RRB-	_	23	punct	_	SpaceAfter=No|start_char=670|end_char=671
 29	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=671|end_char=672
+
 # paragraf = 8
 # text = The contouring step follows the contrasting one, and we see in, and contours of homogeneous (in grey level) zones resulting from a snake-spline procedure (i.e. an external snake-based procedure with the constraint to keep a spline closed curve at each step) applied over an artificial isolevel square (), a brain tumour () and a forest () made of the same species of elements (pixels, cells and trees respectively).
 # sent_id = 0
@@ -2003,6 +2011,7 @@
 84	respectively	respectively	ADV	RB	_	79	advmod	_	SpaceAfter=No|start_char=401|end_char=413
 85	)	)	PUNCT	-RRB-	_	79	punct	_	SpaceAfter=No|start_char=413|end_char=414
 86	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=414|end_char=415
+
 # paragraf = 9
 # text = The two steps of contrasting and contouring are based on classical algorithms of neural networks,, and snake spline –, but they can involve new methods coming from biomimetic procedures.
 # sent_id = 0
@@ -2063,6 +2072,7 @@
 19	medical	medical	ADJ	JJ	Degree=Pos	17	conj	_	start_char=300|end_char=307
 20	images	image	NOUN	NNS	Number=Plur	14	nmod	_	SpaceAfter=No|start_char=308|end_char=314
 21	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=314|end_char=315
+
 # paragraf = 10
 # text = A chemotactic operator.
 # sent_id = 0
@@ -2379,6 +2389,7 @@
 40	contouring	contouring	NOUN	NN	Number=Sing	41	compound	_	start_char=1490|end_char=1500
 41	step	step	NOUN	NN	Number=Sing	35	obl:agent	_	SpaceAfter=No|start_char=1501|end_char=1505
 42	.	.	PUNCT	.	_	35	punct	_	SpaceAfter=No|start_char=1505|end_char=1506
+
 # paragraf = 11
 # text = A viability contouring operator.
 # sent_id = 0
@@ -2629,6 +2640,7 @@
 8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	_	start_char=1101|end_char=1104
 9	pericardium	pericardium	NOUN	NN	Number=Sing	7	obj	_	SpaceAfter=No|start_char=1105|end_char=1116
 10	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1116|end_char=1117
+
 # paragraf = 12
 # text = A non-isotropic reaction-diffusion operator.
 # sent_id = 0
@@ -2845,6 +2857,7 @@
 10	PDE	PDE	NOUN	NN	Number=Sing	11	compound	_	start_char=1026|end_char=1029
 11	approaches	approach	NOUN	NNS	Number=Plur	6	obl	_	SpaceAfter=No|start_char=1030|end_char=1040
 12	:	:	PUNCT	:	_	6	punct	_	SpaceAfter=No|start_char=1040|end_char=1041
+
 # paragraf = 13
 # text = The application of the pure heat operator quickly leads to a constant grey level
 # sent_id = 0
@@ -2862,6 +2875,7 @@
 12	constant	constant	ADJ	JJ	Degree=Pos	14	amod	_	start_char=61|end_char=69
 13	grey	grey	ADJ	JJ	Degree=Pos	14	amod	_	start_char=70|end_char=74
 14	level	level	NOUN	NN	Number=Sing	9	obl	_	SpaceAfter=No|start_char=75|end_char=80
+
 # paragraf = 14
 # text = In the Perona-Malik operator, the viscosity is different within a region and across its boundary in order to encourage smoothing inside the region of interest; this operator can be used transiently for this purpose before the non-isotropic reaction-diffusion operator
 # sent_id = 0
@@ -2910,6 +2924,7 @@
 43	-	-	PUNCT	HYPH	_	42	punct	_	SpaceAfter=No|start_char=248|end_char=249
 44	diffusion	diffusion	NOUN	NN	Number=Sing	45	compound	_	start_char=249|end_char=258
 45	operator	operator	NOUN	NN	Number=Sing	34	obl	_	SpaceAfter=No|start_char=259|end_char=267
+
 # paragraf = 15
 # text = The Catté-Lions-Morel-Coll algorithm gives a good contrasting during the transient behaviour of the operator, but has the same asymptotes as for the pure heat algorithm (even it is reached more slowly)
 # sent_id = 0
@@ -2953,6 +2968,7 @@
 38	more	more	ADV	RBR	Degree=Cmp	39	advmod	_	start_char=189|end_char=193
 39	slowly	slowly	ADV	RB	_	37	advmod	_	SpaceAfter=No|start_char=194|end_char=200
 40	)	)	PUNCT	-RRB-	_	37	punct	_	SpaceAfter=No|start_char=200|end_char=201
+
 # paragraf = 16
 # text = The non-isotropic reaction-diffusion operator,, offers a reasonable asymptotic processing
 # sent_id = 0
@@ -2969,6 +2985,7 @@
 11	reasonable	reasonable	ADJ	JJ	Degree=Pos	13	amod	_	start_char=57|end_char=67
 12	asymptotic	asymptotic	ADJ	JJ	Degree=Pos	13	amod	_	start_char=68|end_char=78
 13	processing	processing	NOUN	NN	Number=Sing	9	obj	_	SpaceAfter=No|start_char=79|end_char=89
+
 # paragraf = 17
 # text = The Weickert operator permits the completion of interrupted lines or the enhancement of flow-like structures by choosing the appropriate smoothing direction in anisotropic processes in spirit to the Cottet–Germain filter
 # sent_id = 0
@@ -3006,6 +3023,7 @@
 32	–	-	PUNCT	:	_	31	punct	_	SpaceAfter=No|start_char=205|end_char=206
 33	Germain	Germain	PROPN	NNP	Number=Sing	31	flat	_	start_char=206|end_char=213
 34	filter	filter	NOUN	NN	Number=Sing	19	obl	_	SpaceAfter=No|start_char=214|end_char=220
+
 # paragraf = 18
 # text = The Tschumperlé-Deriche operator, allows the regularization of velocity vectors fields in 4D imaging (acquired for example during the motion of a 3D camera).
 # sent_id = 0
@@ -3038,6 +3056,7 @@
 27	camera	camera	NOUN	NN	Number=Sing	23	nmod	_	SpaceAfter=No|start_char=149|end_char=155
 28	)	)	PUNCT	-RRB-	_	18	punct	_	SpaceAfter=No|start_char=155|end_char=156
 29	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=156|end_char=157
+
 # paragraf = 19
 # text = An attentional focus operator.
 # sent_id = 0
@@ -3239,6 +3258,7 @@
 31	right	right	NOUN	NN	Number=Sing	28	parataxis	_	SpaceAfter=No|start_char=947|end_char=952
 32	)	)	PUNCT	-RRB-	_	31	punct	_	SpaceAfter=No|start_char=952|end_char=953
 33	.	.	PUNCT	.	_	9	punct	_	SpaceAfter=No|start_char=953|end_char=954
+
 # paragraf = 20
 # text = For introducing and driving medical or surgical tools (like needles, electrodes, bistouries) into the human body –, one needs to segment and contour (after contrasting) zones of interest to avoid (as indicated by red zones in left representing tissues of lungs on the top and cardiac muscle on the middle and bottom) or to reach (blue arrow in right indicating a pericardial effusion).
 # sent_id = 0
@@ -3382,6 +3402,7 @@
 28	precision	precision	NOUN	NN	Number=Sing	26	conj	_	start_char=714|end_char=723
 29	–	-	PUNCT	:	_	5	punct	_	SpaceAfter=No|start_char=724|end_char=725
 30	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=725|end_char=726
+
 # paragraf = 21
 # text = The biomimetic approach used in numerous methods presented in this paper, especially for the contrasting phase, exploits the efficiency of visual data processing procedures that have been selected by natural evolution.
 # sent_id = 0
@@ -3773,6 +3794,7 @@
 43	systems	system	NOUN	NNS	Number=Plur	39	nmod	_	start_char=2129|end_char=2136
 44	–	-	PUNCT	:	_	26	punct	_	SpaceAfter=No|start_char=2137|end_char=2138
 45	.	.	PUNCT	.	_	26	punct	_	SpaceAfter=No|start_char=2138|end_char=2139
+
 # paragraf = 22
 # text = The bio-inspired image processing methods also have a tendency to use an information encoding that provides for optimum information storage and query, as done in mnemonic structures like hippocampus.
 # sent_id = 0
@@ -3956,6 +3978,7 @@
 21	unavoidable	unavoidable	ADJ	JJ	Degree=Pos	22	amod	_	start_char=974|end_char=985
 22	inheritance	inheritance	NOUN	NN	Number=Sing	19	obj	_	SpaceAfter=No|start_char=986|end_char=997
 23	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=997|end_char=998
+
 # paragraf = 23
 # text = In order to be faster, the methods mimicking the natural process of vision need to be made parallel as in the real neuronal systems.
 # sent_id = 0
@@ -4080,6 +4103,7 @@
 14	algorithmic	algorithmic	ADJ	JJ	Degree=Pos	15	amod	_	start_char=609|end_char=620
 15	implementation	implementation	NOUN	NN	Number=Sing	12	nmod	_	SpaceAfter=No|start_char=621|end_char=635
 16	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=635|end_char=636
+
 # paragraf = 24
 # text = The imitation of nature does not push to avoid theoretical studies on the spatio-temporal processes used in artificial vision.
 # sent_id = 0
@@ -4170,6 +4194,7 @@
 29	intervention	intervention	NOUN	NN	Number=Sing	22	nmod	_	start_char=492|end_char=504
 30	–	-	PUNCT	:	_	6	punct	_	SpaceAfter=No|start_char=505|end_char=506
 31	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=506|end_char=507
+
 # paragraf = 25
 # text = A large number of methods of contrast enhancement have been used in the past to reinforce the grey level gradient on the boundaries of objects of interest.
 # sent_id = 0
@@ -4221,6 +4246,7 @@
 15	underlying	underlie	VERB	VBG	VerbForm=Ger	14	acl	_	start_char=248|end_char=258
 16	algorithms	algorithm	NOUN	NNS	Number=Plur	15	obj	_	SpaceAfter=No|start_char=259|end_char=269
 17	:	:	PUNCT	:	_	5	punct	_	SpaceAfter=No|start_char=269|end_char=270
+
 # paragraf = 26
 # text = - classical filtering (e.g. Gaussian), PDE filtering,, the simplest being the heat operator analog for the Gaussian filter, grey histogram thresholding,, entropy techniques, adaptive filtering
 # sent_id = 0
@@ -4258,6 +4284,7 @@
 32	,	,	PUNCT	,	_	34	punct	_	start_char=172|end_char=173
 33	adaptive	adaptive	ADJ	JJ	Degree=Pos	34	amod	_	start_char=174|end_char=182
 34	filtering	filter	NOUN	NN	Number=Sing	23	conj	_	SpaceAfter=No|start_char=183|end_char=192
+
 # paragraf = 27
 # text = - multi-scale, in particular wavelets) approach,
 # sent_id = 0
@@ -4271,6 +4298,7 @@
 8	)	)	PUNCT	-RRB-	_	7	punct	_	start_char=37|end_char=38
 9	approach	approach	NOUN	NN	Number=Sing	3	nmod	_	SpaceAfter=No|start_char=39|end_char=47
 10	,	,	PUNCT	,	_	3	punct	_	SpaceAfter=No|start_char=47|end_char=48
+
 # paragraf = 28
 # text = - specific hardware implementation, for real-time procedures, using either the simplest PC based or the most sophisticated architectures (SIMD, or MIMD)
 # sent_id = 0
@@ -4302,6 +4330,7 @@
 26	or	or	CCONJ	CC	_	27	cc	_	start_char=144|end_char=146
 27	MIMD	MIMD	PROPN	NNP	Number=Sing	24	conj	_	SpaceAfter=No|start_char=147|end_char=151
 28	)	)	PUNCT	-RRB-	_	24	punct	_	SpaceAfter=No|start_char=151|end_char=152
+
 # paragraf = 29
 # text = - neural networks techniques both discrete – and continuous,,.
 # sent_id = 0
@@ -4317,6 +4346,7 @@
 10	,	,	PUNCT	,	_	4	punct	_	SpaceAfter=No|start_char=59|end_char=60
 11	,	,	PUNCT	,	_	4	punct	_	SpaceAfter=No|start_char=60|end_char=61
 12	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=61|end_char=62
+
 # paragraf = 30
 # text = We will focus in the next Section on the neural networks techniques which are the closest to the natural vision processing.
 # sent_id = 0
@@ -4342,6 +4372,7 @@
 20	vision	vision	NOUN	NN	Number=Sing	21	compound	_	start_char=105|end_char=111
 21	processing	processing	NOUN	NN	Number=Sing	16	obl	_	SpaceAfter=No|start_char=112|end_char=122
 22	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=122|end_char=123
+
 # paragraf = 31
 # text = A formal deterministic neural network R of size n is defined by its state variables {x i (t)} i = 1, …,n, where x i (t) denotes the state of the neuron i at time t (equal to 1 if the neuron fires at this time and to 0 if not).
 # sent_id = 0
@@ -4493,6 +4524,7 @@
 8	be	be	AUX	VB	VerbForm=Inf	9	aux:pass	_	start_char=602|end_char=604
 9	operated	operate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=605|end_char=613
 10	:	:	PUNCT	:	_	9	punct	_	SpaceAfter=No|start_char=613|end_char=614
+
 # paragraf = 32
 # text = - either sequentially, after having chosen a certain order for the neurones,
 # sent_id = 0
@@ -4510,6 +4542,7 @@
 12	the	the	DET	DT	Definite=Def|PronType=Art	13	det	_	start_char=63|end_char=66
 13	neurones	neurone	NOUN	NNS	Number=Plur	10	nmod	_	SpaceAfter=No|start_char=67|end_char=75
 14	,	,	PUNCT	,	_	3	punct	_	SpaceAfter=No|start_char=75|end_char=76
+
 # paragraf = 33
 # text = - or block-sequentially, by operating the updating in parallel in each sub-network of a partition of R and by afterwards activating these sub-networks sequentially,
 # sent_id = 0
@@ -4543,6 +4576,7 @@
 28	networks	network	NOUN	NNS	Number=Plur	24	obj	_	start_char=142|end_char=150
 29	sequentially	sequentially	ADV	RB	_	24	advmod	_	SpaceAfter=No|start_char=151|end_char=163
 30	,	,	PUNCT	,	_	3	punct	_	SpaceAfter=No|start_char=163|end_char=164
+
 # paragraf = 34
 # text = - or in a massively parallel fashion if only one sub-network exists.
 # sent_id = 0
@@ -4561,6 +4595,7 @@
 13	network	network	NOUN	NN	Number=Sing	14	nsubj	_	start_char=53|end_char=60
 14	exists	exist	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	SpaceAfter=No|start_char=61|end_char=67
 15	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=67|end_char=68
+
 # paragraf = 35
 # text = If an input I i (t) is sent to neuron i at time t, it is merged with the information coming from the neighbourhood V(i) in order to build the somatic potential H i (t):
 # sent_id = 0
@@ -4608,6 +4643,7 @@
 42	t	t	NOUN	NN	Number=Sing	39	appos	_	SpaceAfter=No|start_char=165|end_char=166
 43	)	)	PUNCT	-RRB-	_	42	punct	_	SpaceAfter=No|start_char=166|end_char=167
 44	:	:	PUNCT	:	_	20	punct	_	SpaceAfter=No|start_char=167|end_char=168
+
 # paragraf = 36
 # text = A very simple way of generating such inputs is to choose, for each time interval E k (supposed to be independent of the others) between the two consecutive inputs 1, the k th and the (k+1) th, the truncated geometric distribution: Prob({E k ≤T i }) = 0 and Prob({E k = m > T i }) = p i (1−p i) m−Ti−1, where T i and p i denote respectively the refractory period and the spike occurrence frequency on the afferent fiber i bringing the electric input to the neuron i.
 # sent_id = 0
@@ -5062,6 +5098,7 @@
 26	,	,	PUNCT	,	_	5	punct	_	SpaceAfter=No|start_char=1984|end_char=1985
 27	,	,	PUNCT	,	_	5	punct	_	SpaceAfter=No|start_char=1985|end_char=1986
 28	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1986|end_char=1987
+
 # paragraf = 37
 # text = We now present in 4 steps, the essentials of a method, easy to parallelize based on the same principles as proposed in:
 # sent_id = 0
@@ -5090,6 +5127,7 @@
 23	proposed	propose	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	21	acl	_	start_char=107|end_char=115
 24	in	in	ADP	IN	_	23	obl	_	SpaceAfter=No|start_char=116|end_char=118
 25	:	:	PUNCT	:	_	3	punct	_	SpaceAfter=No|start_char=118|end_char=119
+
 # paragraf = 38
 # text = reduction of a 512×512 NMR image in a 256×256 image by averaging each block of 4 neighbour pixels, in order to obtain the input image (cf. top left).
 # sent_id = 0
@@ -5125,6 +5163,7 @@
 30	left	left	ADJ	JJ	Degree=Pos	26	parataxis	_	SpaceAfter=No|start_char=143|end_char=147
 31	)	)	PUNCT	-RRB-	_	30	punct	_	SpaceAfter=No|start_char=147|end_char=148
 32	.	.	PUNCT	.	_	1	punct	_	SpaceAfter=No|start_char=148|end_char=149
+
 # paragraf = 39
 # text = use of this image as the mean configuration of an input geometric random field transformed by a 256×256 uni-layer neural network implemented in parallel; this network has an internal evolution rule, realizing a treatment of the input signal very close to a cardinal sine convolution, mimicking the lateral inhibition and favouring the occurrence of a very steep gradient on the boundary of homogeneous (in grey level) objects of interest in the processed image.
 # sent_id = 0
@@ -5237,6 +5276,7 @@
 24	tumour	tumour	NOUN	NN	Number=Sing	25	compound	_	start_char=570|end_char=576
 25	cells	cell	NOUN	NNS	Number=Plur	20	nmod	_	SpaceAfter=No|start_char=577|end_char=582
 26	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=582|end_char=583
+
 # paragraf = 40
 # text = use of the gradient, built by the neural network as the potential part of a mixed potential Hamiltonian differential system, whose Hamiltonian part is given by the initial grey level (before the action of the neural network).
 # sent_id = 0
@@ -5282,6 +5322,7 @@
 40	network	network	NOUN	NN	Number=Sing	36	nmod	_	SpaceAfter=No|start_char=216|end_char=223
 41	)	)	PUNCT	-RRB-	_	36	punct	_	SpaceAfter=No|start_char=223|end_char=224
 42	.	.	PUNCT	.	_	1	punct	_	SpaceAfter=No|start_char=224|end_char=225
+
 # paragraf = 41
 # text = obtaining boundaries of homogeneous objects as limit cycles of the differential system by simulating trajectories of the system in the different attraction basins.
 # sent_id = 0
@@ -5309,6 +5350,7 @@
 22	attraction	attraction	NOUN	NN	Number=Sing	23	compound	_	start_char=145|end_char=155
 23	basins	basin	NOUN	NNS	Number=Plur	14	obl	_	SpaceAfter=No|start_char=156|end_char=162
 24	.	.	PUNCT	.	_	1	punct	_	SpaceAfter=No|start_char=162|end_char=163
+
 # paragraf = 42
 # text = The step 2 consists of defining the input from a geometric random field, i.e. a collection of geometric random processes such that, if p i (t) denotes the probability to generate a spike on the afferent fiber i to the neuron i at time t, we have: p i (t) = 0, if t−s i ≤T i, where s i is the time of the last 1 on the fiber i before time t and T i denotes the refractory period, chosen as a constant equal to R. p i (t) = α i sin + (ω i (t−s i −R)), if t−s i >R, where sin + denotes the positive part of the sine.
 # sent_id = 0
@@ -5450,6 +5492,7 @@
 136	the	the	DET	DT	Definite=Def|PronType=Art	137	det	_	start_char=504|end_char=507
 137	sine	sine	NOUN	NN	Number=Sing	134	nmod	_	SpaceAfter=No|start_char=508|end_char=512
 138	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=512|end_char=513
+
 # paragraf = 43
 # text = In order to incorporate an adaptation learning effect, a Hebbian evolution of the w ij 's is chosen based on the reinforcement of equal grey activities in the same neighbourhood: where w ij (0) values come from a dog (difference of Gaussian) distribution of j centred at i, for each i, for mimicking the lateral inhibition.
 # sent_id = 0
@@ -5606,6 +5649,7 @@
 83	)	)	PUNCT	-RRB-	_	72	punct	_	SpaceAfter=No|start_char=573|end_char=574
 84	)	)	PUNCT	-RRB-	_	63	punct	_	SpaceAfter=No|start_char=574|end_char=575
 85	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=575|end_char=576
+
 # paragraf = 44
 # text = After normalization of the grey level g(i) in the pixel i between 0 and 1, we take: and we start the procedure by iterating the deterministic neural network.
 # sent_id = 0
@@ -5678,6 +5722,7 @@
 30	proportional	proportional	ADJ	JJ	Degree=Pos	5	ccomp	_	start_char=288|end_char=300
 31	to	to	ADP	IN	_	30	obl	_	SpaceAfter=No|start_char=301|end_char=303
 32	:	:	PUNCT	:	_	3	punct	_	SpaceAfter=No|start_char=303|end_char=304
+
 # paragraf = 45
 # text = This last formula has been used to make the gradient enhancement visible in (top-middle).
 # sent_id = 0
@@ -5728,6 +5773,7 @@
 23	asymptotic	asymptotic	ADJ	JJ	Degree=Pos	24	amod	_	start_char=209|end_char=219
 24	formula	formula	NOUN	NN	Number=Sing	9	obl	_	SpaceAfter=No|start_char=220|end_char=227
 25	:	:	PUNCT	:	_	9	punct	_	SpaceAfter=No|start_char=227|end_char=228
+
 # paragraf = 46
 # text = It is easy to verify that this convolution reinforces the “plateau” or “mesa” activities in grey level (or white if necessary).
 # sent_id = 0
@@ -5884,6 +5930,7 @@
 19	parallelize	parallelize	VERB	VB	VerbForm=Inf	17	xcomp	_	SpaceAfter=No|start_char=723|end_char=734
 20	,	,	PUNCT	,	_	4	punct	_	SpaceAfter=No|start_char=734|end_char=735
 21	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=735|end_char=736
+
 # paragraf = 47
 # text = The final aim of these methods is to offer a set of continuous operators adapted to segmentation of grey singularities or grey peaks (0-dimensional objects like micro-calcifications), grey anticlines (1-dimensional objects like vessels) or grey “mesas” (2-dimensional objects like tumours or functional regions).
 # sent_id = 0
@@ -6010,6 +6057,7 @@
 58	grey	grey	ADJ	JJ	Degree=Pos	59	amod	_	start_char=642|end_char=646
 59	level	level	NOUN	NN	Number=Sing	55	obl	_	SpaceAfter=No|start_char=647|end_char=652
 60	.	.	PUNCT	.	_	25	punct	_	SpaceAfter=No|start_char=652|end_char=653
+
 # paragraf = 48
 # text = Let us consider now a compact state set E included in R 2 and a temporal set T included in R + or N, depending on the continuous or discrete version of time used.
 # sent_id = 0
@@ -6125,6 +6173,7 @@
 54	a	a	DET	DT	Definite=Ind|PronType=Art	55	det	_	start_char=420|end_char=421
 55	semi-group	semi-group	NOUN	NN	Number=Sing	45	acl:relcl	_	SpaceAfter=No|start_char=422|end_char=432
 56	:	:	PUNCT	:	_	25	punct	_	SpaceAfter=No|start_char=432|end_char=433
+
 # paragraf = 49
 # text = Because K (E) is a metric space, which is compact if E is compact, we can apply the operators limit and basin as defined in, to the set valued flow Ø, and hence define the notions of attractor and of stability basin.
 # sent_id = 0
@@ -6221,6 +6270,7 @@
 39	the	the	DET	DT	Definite=Def|PronType=Art	40	det	_	start_char=426|end_char=429
 40	same	same	ADJ	JJ	Degree=Pos	3	parataxis	_	SpaceAfter=No|start_char=430|end_char=434
 41	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=434|end_char=435
+
 # paragraf = 50
 # text = In snake contouring –, the aim is to obtain the boundaries of an object of interest by progressively deforming the boundaries of an initial well-known set K(0) (e.g., a sphere) placed outside (respectively inside) the object, and whose deformation K(t) causes the decrease (respectively increase) of a potential function P such as: in which S (K(t)), V (K(t)), ∂ K(t), and g(x) denote respectively the external area, the inner volume, the boundary, and the grey level at the point x of the compact K for iteration t.
 # sent_id = 0
@@ -6499,6 +6549,7 @@
 107	priori	priori	NOUN	NN	Number=Sing	105	obj	_	SpaceAfter=No|start_char=1116|end_char=1122
 108	)	)	PUNCT	-RRB-	_	96	punct	_	SpaceAfter=No|start_char=1122|end_char=1123
 109	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=1123|end_char=1124
+
 # paragraf = 51
 # text = The continuous modelling allows stable evolution of differential operators such as gradient or Laplacian.
 # sent_id = 0
@@ -6615,6 +6666,7 @@
 39	reliable	reliable	ADJ	JJ	Degree=Pos	37	conj	_	start_char=647|end_char=655
 40	results	result	NOUN	NNS	Number=Plur	36	obj	_	SpaceAfter=No|start_char=656|end_char=663
 41	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=663|end_char=664
+
 # paragraf = 52
 # text = Let us first consider the 2D problem.
 # sent_id = 0
@@ -6648,6 +6700,7 @@
 17	differential	differential	ADJ	JJ	Degree=Pos	18	amod	_	start_char=127|end_char=139
 18	system	system	NOUN	NN	Number=Sing	14	nmod	_	SpaceAfter=No|start_char=140|end_char=146
 19	:	:	PUNCT	:	_	8	punct	_	SpaceAfter=No|start_char=146|end_char=147
+
 # paragraf = 53
 # text = In the neighbourhood of a stable singularity or of a limit cycle of the corresponding velocity vector field supposed to be continuous, let us suppose that we can decompose the system into two parts, a potential and a Hamiltonian one, such as: where the residue R(x,y) tends to 0 when (x,y) tends to the stable singularity or to the limit cycle.
 # sent_id = 0
@@ -6818,6 +6871,7 @@
 22	thus	thus	ADV	RB	_	23	advmod	_	start_char=791|end_char=795
 23	verifying	verify	VERB	VBG	Tense=Pres|VerbForm=Part	5	advcl	_	SpaceAfter=No|start_char=796|end_char=805
 24	:	:	PUNCT	:	_	5	punct	_	SpaceAfter=No|start_char=805|end_char=806
+
 # paragraf = 54
 # text = The corresponding curve is represented with parametric coordinates by:
 # sent_id = 0
@@ -6831,6 +6885,7 @@
 8	coordinates	coordinate	NOUN	NNS	Number=Plur	5	obl	_	start_char=55|end_char=66
 9	by	by	ADP	IN	_	8	nmod	_	SpaceAfter=No|start_char=67|end_char=69
 10	:	:	PUNCT	:	_	5	punct	_	SpaceAfter=No|start_char=69|end_char=70
+
 # paragraf = 55
 # text = The continuous modelling implies the existence of the first derivatives of g; so a solution should verify the following equation obtained by differentiation of g(x,y) = k:
 # sent_id = 0
@@ -6867,6 +6922,7 @@
 31	=	=	SYM	SYM	_	18	parataxis	_	start_char=167|end_char=168
 32	k	thousand	NUM	CD	Abbr=Yes|NumForm=Word|NumType=Card	31	obj	_	SpaceAfter=No|start_char=169|end_char=170
 33	:	:	PUNCT	:	_	4	punct	_	SpaceAfter=No|start_char=170|end_char=171
+
 # paragraf = 56
 # text = A particular solution of this equation is: x'(t) = ∂g/∂y, y'(t) = - ∂g/∂x, but this system does not provide a stable solution; a perturbation (due to noise) moving the curve away from the initial contour line could not be corrected.
 # sent_id = 0
@@ -6980,6 +7036,7 @@
 2	thus	thus	ADV	RB	_	3	advmod	_	start_char=400|end_char=404
 3	obtain	obtain	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=405|end_char=411
 4	:	:	PUNCT	:	_	3	punct	_	SpaceAfter=No|start_char=411|end_char=412
+
 # paragraf = 57
 # text = This system consists in two parts: the first one corresponds to an “edge tracking” component and the second one is a kind of “elastic force” which allows noisy image processing.
 # sent_id = 0
@@ -7124,6 +7181,7 @@
 21	parameterized	parameterize	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	18	xcomp	_	start_char=604|end_char=617
 22	by	by	ADP	IN	_	21	obl	_	SpaceAfter=No|start_char=618|end_char=620
 23	:	:	PUNCT	:	_	1	punct	_	SpaceAfter=No|start_char=620|end_char=621
+
 # paragraf = 58
 # text = Our boundary tracking method can be implemented as follows: the algorithm starts with a point on the surface with a grey value h.
 # sent_id = 0
@@ -7368,6 +7426,7 @@
 18	puncture	puncture	NOUN	NN	Number=Sing	14	conj	_	start_char=1221|end_char=1229
 19	–	-	PUNCT	:	_	5	punct	_	SpaceAfter=No|start_char=1230|end_char=1231
 20	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1231|end_char=1232
+
 # paragraf = 59
 # text = Homogeneity is not always a stable characteristic of an anatomical structure.
 # sent_id = 0
@@ -7454,6 +7513,7 @@
 3	equation	equation	NOUN	NN	Number=Sing	4	nsubj	_	start_char=352|end_char=360
 4	writes	write	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=361|end_char=367
 5	:	:	PUNCT	:	_	4	punct	_	SpaceAfter=No|start_char=367|end_char=368
+
 # paragraf = 60
 # text = If H' = |H|, let consider the mixed potential Hamiltonian system – obtained as follows:
 # sent_id = 0
@@ -7475,6 +7535,7 @@
 16	as	as	SCONJ	IN	_	17	mark	_	start_char=76|end_char=78
 17	follows	follow	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	SpaceAfter=No|start_char=79|end_char=86
 18	:	:	PUNCT	:	_	7	punct	_	SpaceAfter=No|start_char=86|end_char=87
+
 # paragraf = 61
 # text = We consider in bottom right the new grey function H(x,y) instead of the function g(x,y) at each pixel (x,y) and we display bottom left the mixed potential Hamiltonian differential system above of which the characteristic line is a limit cycle, called the Hamiltonian contour.
 # sent_id = 0
@@ -7676,6 +7737,7 @@
 17	)	)	PUNCT	-RRB-	_	16	punct	_	start_char=867|end_char=868
 18	reads	read	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=869|end_char=874
 19	:	:	PUNCT	:	_	18	punct	_	SpaceAfter=No|start_char=874|end_char=875
+
 # paragraf = 62
 # text = An important property of the remarkable Gaussian line is that in the case of a Gaussian peak, it contours the projection of a volume equal to 2/3 of the total volume of the peak.
 # sent_id = 0
@@ -7892,6 +7954,7 @@
 8	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	start_char=968|end_char=970
 9	can	can	AUX	MD	VerbForm=Fin	0	root	_	SpaceAfter=No|start_char=971|end_char=974
 10	:	:	PUNCT	:	_	9	punct	_	SpaceAfter=No|start_char=974|end_char=975
+
 # paragraf = 63
 # text = calculate the total variation V(h) = ∫ C(h) ||∇g(x)||dx of the gradient norm||−∇g|| along a contour line C(h) of level h
 # sent_id = 0
@@ -7935,6 +7998,7 @@
 38	of	of	ADP	IN	_	39	case	_	start_char=110|end_char=112
 39	level	level	NOUN	NN	Number=Sing	40	compound	_	start_char=113|end_char=118
 40	h	h	NOUN	NN	Number=Sing	1	punct	_	SpaceAfter=No|start_char=119|end_char=120
+
 # paragraf = 64
 # text = both decrease and increase h towards two limits h 1 <h and h 2 > h in order to find an intermediary value of V(h) greater than the two values V(h 1) and V(h 2) calculated at the extremities h 1 and h 2.
 # sent_id = 0
@@ -8020,6 +8084,7 @@
 22	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	cop	_	start_char=292|end_char=294
 23	not	not	PART	RB	Polarity=Neg	24	advmod	_	start_char=295|end_char=298
 24	empty	empty	ADJ	JJ	Degree=Pos	15	acl:relcl	_	SpaceAfter=No|start_char=299|end_char=304
+
 # paragraf = 65
 # text = choose the initial condition on C(h 2) for starting the simulation of the differential system.
 # sent_id = 0
@@ -8042,6 +8107,7 @@
 17	differential	differential	ADJ	JJ	Degree=Pos	18	amod	_	start_char=74|end_char=86
 18	system	system	NOUN	NN	Number=Sing	14	nmod	_	SpaceAfter=No|start_char=87|end_char=93
 19	.	.	PUNCT	.	_	1	punct	_	SpaceAfter=No|start_char=93|end_char=94
+
 # paragraf = 66
 # text = Eventually, we can notice that the remarkable Gaussian lines can serve for matching images or objects of interest, for example, in the case of comparing images to a reference coming from an atlas.
 # sent_id = 0
@@ -8109,6 +8175,7 @@
 22	grey	grey	ADJ	JJ	Degree=Pos	23	amod	_	start_char=342|end_char=346
 23	peaks	peak	NOUN	NNS	Number=Plur	19	nmod	_	SpaceAfter=No|start_char=347|end_char=352
 24	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=352|end_char=353
+
 # paragraf = 67
 # text = The watershed line is a concept firstly defined by geographers in order to characterize the main features of a landscape: a drop of rain that reaches the ground will flow down to a sea or an ocean.
 # sent_id = 0
@@ -8618,6 +8685,7 @@
 7	3	3	NUM	CD	NumForm=Digit|NumType=Card	8	nummod	_	start_char=2459|end_char=2460
 8	dimensions	dimension	NOUN	NNS	Number=Plur	4	obl	_	SpaceAfter=No|start_char=2461|end_char=2471
 9	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=2471|end_char=2472
+
 # paragraf = 68
 # text = Several methods of image contrasting by using differential linear or non-linear operators have been proposed –.
 # sent_id = 0
@@ -8677,6 +8745,7 @@
 34	operator	operator	NOUN	NN	Number=Sing	35	compound	_	start_char=322|end_char=330
 35	approach	approach	NOUN	NN	Number=Sing	29	conj	_	SpaceAfter=No|start_char=331|end_char=339
 36	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=339|end_char=340
+
 # paragraf = 69
 # text = The Catté-Lions-Morel-Coll non-linear diffusion operator.
 # sent_id = 0
@@ -8974,6 +9043,7 @@
 56	c	c	NOUN	NN	Number=Sing	54	appos	_	SpaceAfter=No|start_char=1304|end_char=1305
 57	)	)	PUNCT	-RRB-	_	56	punct	_	SpaceAfter=No|start_char=1305|end_char=1306
 58	.	.	PUNCT	.	_	22	punct	_	SpaceAfter=No|start_char=1306|end_char=1307
+
 # paragraf = 70
 # text = The non-isotropic reaction-diffusion operator.
 # sent_id = 0
@@ -9326,6 +9396,7 @@
 31	after	after	SCONJ	IN	_	32	mark	_	start_char=1572|end_char=1577
 32	contrasting	contrast	VERB	VBG	Tense=Pres|VerbForm=Part	30	advcl	_	SpaceAfter=No|start_char=1578|end_char=1589
 33	.	.	PUNCT	.	_	12	punct	_	SpaceAfter=No|start_char=1589|end_char=1590
+
 # paragraf = 71
 # text = Proposal for a new image reaction-diffusion-chemotaxis operator.
 # sent_id = 0
@@ -9701,6 +9772,7 @@
 48	segmentation	segmentation	NOUN	NN	Number=Sing	45	nmod	_	SpaceAfter=No|start_char=1723|end_char=1735
 49	)	)	PUNCT	-RRB-	_	45	punct	_	SpaceAfter=No|start_char=1735|end_char=1736
 50	.	.	PUNCT	.	_	23	punct	_	SpaceAfter=No|start_char=1736|end_char=1737
+
 # paragraf = 72
 # text = The neuro-mimetic lateral inhibition mechanism and the set valued snakes-like flows allow the generation of various image processing methods (essentially contrast enhancement and contouring).
 # sent_id = 0

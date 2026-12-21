@@ -332,6 +332,7 @@
 41	,	,	PUNCT	,	_	8	punct	_	start_char=1716|end_char=1717
 42	–	-	PUNCT	:	_	8	punct	_	SpaceAfter=No|start_char=1718|end_char=1719
 43	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=1719|end_char=1720
+
 # paragraf = 1
 # text = BAF is an abundant, highly conserved and essential protein in metazoans (reviewed by,).
 # sent_id = 0
@@ -541,6 +542,7 @@
 25	not	not	PART	RB	Polarity=Neg	26	advmod	_	start_char=980|end_char=983
 26	understood	understand	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=984|end_char=994
 27	.	.	PUNCT	.	_	26	punct	_	SpaceAfter=No|start_char=994|end_char=995
+
 # paragraf = 2
 # text = We hypothesized that BAF influences these various activities by associating with novel partners.
 # sent_id = 0
@@ -692,6 +694,7 @@
 36	genome	genome	NOUN	NN	Number=Sing	37	compound	_	start_char=832|end_char=838
 37	integrity	integrity	NOUN	NN	Number=Sing	28	obl	_	SpaceAfter=No|start_char=839|end_char=848
 38	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=848|end_char=849
+
 # paragraf = 3
 # text = To identify proteins that potentially associate with BAF we affinity-purified proteins from HeLa nuclear extracts using recombinant purified His-tagged human BAF (H 6 BAF) dimers bound to Ni ++ -agarose beads, with agarose beads alone as controls (see).
 # sent_id = 0
@@ -1107,6 +1110,7 @@
 26	(	(	PUNCT	-LRB-	_	3	punct	_	SpaceAfter=No|start_char=1904|end_char=1905
 27	)	)	PUNCT	-RRB-	_	22	punct	_	SpaceAfter=No|start_char=1905|end_char=1906
 28	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1906|end_char=1907
+
 # paragraf = 4
 # text = The iTRAQ analysis () yielded several abundant proteins known to bind BAF directly, including lamin A, core histones H3 and H4, plus one protein, histone H1.2, known to associate with BAF indirectly.
 # sent_id = 0
@@ -1532,6 +1536,7 @@
 113	fold	fold	NOUN	NN	Number=Sing	110	nummod	_	SpaceAfter=No|start_char=1762|end_char=1766
 114	)	)	PUNCT	-RRB-	_	108	punct	_	SpaceAfter=No|start_char=1766|end_char=1767
 115	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=1767|end_char=1768
+
 # paragraf = 5
 # text = Additional candidates were independently identified by LC-MS/MS (–) including three transcription factors (Requiem, p15/SUB1/PC4 and LEDGF/p75) and a remarkable number of proteins involved in gene regulation or genome integrity including PARP1 (–), DDB1 and DDB2 () and Xeroderma pigmentosum complementation group C protein (XPC/XPCC;).
 # sent_id = 0
@@ -1747,6 +1752,7 @@
 60	H3	H3	NOUN	NN	Number=Sing	54	obj	_	SpaceAfter=No|start_char=970|end_char=972
 61	,	,	PUNCT	,	_	54	punct	_	SpaceAfter=No|start_char=972|end_char=973
 62	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=973|end_char=974
+
 # paragraf = 6
 # text = To evaluate the physiological relevance of this proteome, we chose 11 candidates to test independently for potential association with BAF in vivo.
 # sent_id = 0
@@ -1986,6 +1992,7 @@
 63	4	4	NUM	CD	NumForm=Digit|NumType=Card	61	nmod	_	SpaceAfter=No|start_char=1106|end_char=1107
 64	)	)	PUNCT	-RRB-	_	54	punct	_	SpaceAfter=No|start_char=1107|end_char=1108
 65	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=1108|end_char=1109
+
 # paragraf = 7
 # text = Requiem, with a Kruppel -type zinc finger and four atypical zinc-fingers, is a pro-apoptotic transcription factor in myeloid cells homologous to the mouse Ubi-d4 protein,.
 # sent_id = 0
@@ -2098,6 +2105,7 @@
 13	not	not	PART	RB	Polarity=Neg	14	advmod	_	start_char=519|end_char=522
 14	tested	test	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=523|end_char=529
 15	.	.	PUNCT	.	_	14	punct	_	SpaceAfter=No|start_char=529|end_char=530
+
 # paragraf = 8
 # text = PARP1, represented by at least 31 distinct peptides, was the most significant protein identified by LC-MS/MS (–).
 # sent_id = 0
@@ -2420,6 +2428,7 @@
 15	and	and	CCONJ	CC	_	16	cc	_	start_char=1424|end_char=1427
 16	HEK293	HEK293	PROPN	NNP	Number=Sing	14	conj	_	SpaceAfter=No|start_char=1428|end_char=1434
 17	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1434|end_char=1435
+
 # paragraf = 9
 # text = RBBP4 (also known as Chromatin Assembly Factor-1 [CAF-1] p48 subunit or RbAp48) and RBBP7 (RbAp46) are homologous histone chaperones encoded by different genes.
 # sent_id = 0
@@ -2832,6 +2841,7 @@
 29	treated	treat	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	25	conj	_	start_char=1837|end_char=1844
 30	cells	cell	NOUN	NNS	Number=Plur	17	obl	_	SpaceAfter=No|start_char=1845|end_char=1850
 31	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=1850|end_char=1851
+
 # paragraf = 10
 # text = Three proteomic candidates (DDB1, DDB2, XPC;) are involved in DNA damage repair.
 # sent_id = 0
@@ -2996,6 +3006,7 @@
 19	damage	damage	VERB	VB	VerbForm=Inf	10	advcl	_	start_char=712|end_char=718
 20	sites	site	NOUN	NNS	Number=Plur	19	obj	_	SpaceAfter=No|start_char=719|end_char=724
 21	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=724|end_char=725
+
 # paragraf = 11
 # text = We found that endogenous DDB1 co-immunoprecipitated with FLAG-BAF in tetracycline-induced HEK293∶BAF cells (data not shown), independently validating its association with BAF in vivo.
 # sent_id = 0
@@ -3673,6 +3684,7 @@
 12	genome	genome	NOUN	NN	Number=Sing	13	compound	_	start_char=3016|end_char=3022
 13	integrity	integrity	NOUN	NN	Number=Sing	8	nmod	_	SpaceAfter=No|start_char=3023|end_char=3032
 14	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=3032|end_char=3033
+
 # paragraf = 12
 # text = Many pathways including transcription, replication, DNA repair, signaling and chromosome tethering require an intact nuclear lamina network, –.
 # sent_id = 0
@@ -4049,6 +4061,7 @@
 17	endogenous	endogenous	ADJ	JJ	Degree=Pos	18	amod	_	start_char=1858|end_char=1868
 18	partner	partner	NOUN	NN	Number=Sing	14	conj	_	SpaceAfter=No|start_char=1869|end_char=1876
 19	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=1876|end_char=1877
+
 # paragraf = 13
 # text = Other interesting candidates await investigation.
 # sent_id = 0
@@ -4402,6 +4415,7 @@
 36	future	future	ADJ	JJ	Degree=Pos	37	amod	_	start_char=1699|end_char=1705
 37	work	work	NOUN	NN	Number=Sing	34	obl	_	SpaceAfter=No|start_char=1706|end_char=1710
 38	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1710|end_char=1711
+
 # paragraf = 14
 # text = BAF can regulate tissue-specific gene expression in C. elegans by binding and occupying specific promoters.
 # sent_id = 0
@@ -4853,6 +4867,7 @@
 28	primary	primary	ADJ	JJ	Degree=Pos	29	amod	_	start_char=2130|end_char=2137
 29	cells	cell	NOUN	NNS	Number=Plur	19	obl	_	SpaceAfter=No|start_char=2138|end_char=2143
 30	.	.	PUNCT	.	_	14	punct	_	SpaceAfter=No|start_char=2143|end_char=2144
+
 # paragraf = 15
 # text = BAF associated robustly in vivo with our best proteomic “hit”, PARP1.
 # sent_id = 0
@@ -5020,6 +5035,7 @@
 25	new	new	ADJ	JJ	Degree=Pos	26	amod	_	start_char=755|end_char=758
 26	questions	question	NOUN	NNS	Number=Plur	0	root	_	SpaceAfter=No|start_char=759|end_char=768
 27	.	.	PUNCT	.	_	26	punct	_	SpaceAfter=No|start_char=768|end_char=769
+
 # paragraf = 16
 # text = Our independent validation suggests BAF associates preferentially with RBBP4, not RBBP7, under similar immunoprecipitation conditions.
 # sent_id = 0
@@ -5426,6 +5442,7 @@
 35	lamina	lamina	NOUN	NN	Number=Sing	36	compound	_	start_char=2033|end_char=2039
 36	network	network	NOUN	NN	Number=Sing	22	obl	_	SpaceAfter=No|start_char=2040|end_char=2047
 37	.	.	PUNCT	.	_	16	punct	_	SpaceAfter=No|start_char=2047|end_char=2048
+
 # paragraf = 17
 # text = Human cells that transiently express certain laminopathy-causing lamin A mutations, show either reduced formation of γH2AX foci after DNA damage or higher proportions of γH2AX-positive cells in the absence of damage.
 # sent_id = 0
@@ -5688,6 +5705,7 @@
 23	open	open	ADJ	JJ	Degree=Pos	24	amod	_	start_char=1371|end_char=1375
 24	questions	question	NOUN	NNS	Number=Plur	0	root	_	SpaceAfter=No|start_char=1376|end_char=1385
 25	.	.	PUNCT	.	_	24	punct	_	SpaceAfter=No|start_char=1385|end_char=1386
+
 # paragraf = 18
 # text = Our major conclusion is that this BAF proteome, validated for seven of 11 tested candidates, is a rich source of candidate proteins that might reveal how DNA damage responses, genome replication, epigenetic control and chromatin organization might be supported by BAF, and might be dynamically coupled to the nuclear envelope and nuclear lamina networks.
 # sent_id = 0
@@ -5751,6 +5769,7 @@
 58	lamina	lamina	NOUN	NN	Number=Sing	59	compound	_	start_char=338|end_char=344
 59	networks	network	NOUN	NNS	Number=Plur	55	conj	_	SpaceAfter=No|start_char=345|end_char=353
 60	.	.	PUNCT	.	_	21	punct	_	SpaceAfter=No|start_char=353|end_char=354
+
 # paragraf = 19
 # text = HeLa cells were obtained from the American Type Culture Collection and cultured in Dulbecco's modified eagle's medium containing 10% fetal bovine serum.
 # sent_id = 0
@@ -5979,6 +5998,7 @@
 125	liquid	liquid	ADJ	JJ	Degree=Pos	126	amod	_	start_char=918|end_char=924
 126	nitrogen	nitrogen	NOUN	NN	Number=Sing	123	obl	_	SpaceAfter=No|start_char=925|end_char=933
 127	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=933|end_char=934
+
 # paragraf = 20
 # text = BAF-conjugated beads were made by incubating 30 µg purified isolated H 6 BAF dimers prepared by affinity purification and size exclusion chromatography as described,, with 30 µl Ni-NTA beads (Qiagen, Valencia, CA) overnight at 4°C, at a final protein concentration of 1 µg/μl.
 # sent_id = 0
@@ -6275,6 +6295,7 @@
 29	lysate	lysate	NOUN	NN	Number=Sing	30	compound	_	start_char=1249|end_char=1255
 30	proteins	protein	NOUN	NNS	Number=Plur	15	conj	_	SpaceAfter=No|start_char=1256|end_char=1264
 31	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=1264|end_char=1265
+
 # paragraf = 21
 # text = Eluted proteins were reduced and alkylated in solution using iodoacetamide, and proteolyzed with sequencing grade modified porcine trypsin (Promega, Madison, WI) as described.
 # sent_id = 0
@@ -6638,6 +6659,7 @@
 24	of	of	ADP	IN	_	25	case	_	start_char=1829|end_char=1831
 25	parsimony	parsimony	NOUN	NN	Number=Sing	23	nmod	_	SpaceAfter=No|start_char=1832|end_char=1841
 26	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=1841|end_char=1842
+
 # paragraf = 22
 # text = All four eluates (∼10 µg protein, each) were dissolved in 20 µl 0.1% SDS in 0.5 M triethylammonium bicarbonate, reduced, alkylated and digested at 37°C overnight with trypsin at a protein-to-enzyme ratio of 20∶1.
 # sent_id = 0
@@ -7182,6 +7204,7 @@
 28	iTRAQ	itraq	NOUN	NN	Number=Sing	29	compound	_	start_char=2168|end_char=2173
 29	tags	tag	NOUN	NNS	Number=Plur	22	obl	_	SpaceAfter=No|start_char=2174|end_char=2178
 30	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=2178|end_char=2179
+
 # paragraf = 23
 # text = MS/MS spectra were extracted and searched against the SwissProt database using ProteinPilot™ software (Applied Biosystems, Foster City, CA) with Paragon™ method and the following parameters: all species, trypsin as enzyme (one missed cleavage allowed), cysteine static modification with methylmethanethiosulfate and iTRAQ (peptide labeled at N-terminal and lysine) as sample type.
 # sent_id = 0
@@ -7368,6 +7391,7 @@
 16	see	see	VERB	VB	Mood=Imp|VerbForm=Fin	14	parataxis	_	SpaceAfter=No|start_char=967|end_char=970
 17	)	)	PUNCT	-RRB-	_	16	punct	_	SpaceAfter=No|start_char=970|end_char=971
 18	.	.	PUNCT	.	_	14	punct	_	SpaceAfter=No|start_char=971|end_char=972
+
 # paragraf = 24
 # text = FLAG-tagged constructs for the following proteins were used: MTA2 and Mi2β (; provided by Y. Zhang, Univ. North Carolina, Chapel Hill), DPY-30-like (; provided by K. Ge, NIH), Requiem (provided by E. M. Chan, Eli Lilly Corp.), human PARP1 (; provided by W.L. Kraus, Cornell Univ.), CUL4A and DDB2 (provided by H. Wang, Univ. Alabama, Birmingham), GFP-tagged RBBP4 and RBBP7 (provided by T. Misteli, NIH).
 # sent_id = 0
@@ -7993,6 +8017,7 @@
 14	NJ	NJ	PROPN	NNP	Number=Sing	10	nmod:unmarked	_	SpaceAfter=No|start_char=2613|end_char=2615
 15	)	)	PUNCT	-RRB-	_	10	punct	_	SpaceAfter=No|start_char=2615|end_char=2616
 16	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=2616|end_char=2617
+
 # paragraf = 25
 # text = About 22–24 hrs after transfection cells were UV-irradiated (20 J/m 2) using a Stratagene UV Stratalinker 2400 (Stratagene, La Jolla, CA), given fresh media and allowed to recover for the indicated time, then harvested with a rubber policeman, washed once with ice-cold PBS, pelleted (1,500 rpm, 5 min, 4°C) and processed for immunoprecipitation as described above.
 # sent_id = 0

@@ -162,6 +162,7 @@
 49	human	human	ADJ	JJ	Degree=Pos	50	amod	_	start_char=742|end_char=747
 50	tau	tau	NOUN	NN	Number=Sing	47	nmod	_	SpaceAfter=No|start_char=748|end_char=751
 51	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=751|end_char=752
+
 # paragraf = 1
 # text = The phase angle of entrainment is the temporal interval between an output of the circadian clock [(e.g. the onset of wheel-running activity in a rodent, or in humans the time of the onset of melatonin secretion, marked by the dim light melatonin onset (DLMO)] and the LD cycle (e.g. lights on or sunrise).
 # sent_id = 0
@@ -427,6 +428,7 @@
 19	circadian	circadian	ADJ	JJ	Degree=Pos	20	amod	_	start_char=1212|end_char=1221
 20	phase	phase	NOUN	NN	Number=Sing	13	obl	_	SpaceAfter=No|start_char=1222|end_char=1227
 21	.	.	PUNCT	.	_	13	punct	_	SpaceAfter=No|start_char=1227|end_char=1228
+
 # paragraf = 2
 # text = We have recently reported that human tau measured in an ultradian LD cycle averaged 24.2 hours, a free running period length very similar to previous findings.
 # sent_id = 0
@@ -501,6 +503,7 @@
 27	dark	dark	ADJ	JJ	Degree=Pos	25	conj	_	start_char=339|end_char=343
 28	schedule	schedule	NOUN	NN	Number=Sing	22	nmod	_	SpaceAfter=No|start_char=344|end_char=352
 29	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=352|end_char=353
+
 # paragraf = 3
 # text = Subjects (n = 60, 29 male, mean age±SD 26.33±5.48 years) maintained a regular sleep schedule at home for 1 week before coming to the laboratory for a 5-day session.
 # sent_id = 0
@@ -830,6 +833,7 @@
 35	regression	regression	NOUN	NN	Number=Sing	36	compound	_	start_char=1428|end_char=1438
 36	analysis	analysis	NOUN	NN	Number=Sing	30	nmod	_	SpaceAfter=No|start_char=1439|end_char=1447
 37	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=1447|end_char=1448
+
 # paragraf = 4
 # text = To determine whether there were racial difference in the magnitude of the circadian phase shift in response to bright light exposure, we analyzed data from our recent phase advancing and phase delaying studies.
 # sent_id = 0
@@ -868,6 +872,7 @@
 33	delaying	delay	VERB	VBG	VerbForm=Ger	34	amod	_	start_char=193|end_char=201
 34	studies	study	NOUN	NNS	Number=Plur	24	obl	_	SpaceAfter=No|start_char=202|end_char=209
 35	.	.	PUNCT	.	_	24	punct	_	SpaceAfter=No|start_char=209|end_char=210
+
 # paragraf = 5
 # text = The protocol for the phase advancing study is illustrated in.
 # sent_id = 0
@@ -1223,6 +1228,7 @@
 36	)	)	PUNCT	-RRB-	_	34	punct	_	start_char=1608|end_char=1609
 37	subjects	subject	NOUN	NNS	Number=Plur	15	obj	_	SpaceAfter=No|start_char=1610|end_char=1618
 38	.	.	PUNCT	.	_	13	punct	_	SpaceAfter=No|start_char=1618|end_char=1619
+
 # paragraf = 6
 # text = The protocol for the phase delaying study is illustrated in.
 # sent_id = 0
@@ -1484,6 +1490,7 @@
 49	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	50	nmod:poss	_	start_char=1215|end_char=1220
 50	differences	difference	NOUN	NNS	Number=Plur	47	nmod	_	SpaceAfter=No|start_char=1221|end_char=1232
 51	.	.	PUNCT	.	_	27	punct	_	SpaceAfter=No|start_char=1232|end_char=1233
+
 # paragraf = 7
 # text = Details of phase assessments have been described previously.
 # sent_id = 0
@@ -1782,6 +1789,7 @@
 22	similar	similar	ADJ	JJ	Degree=Pos	23	amod	_	start_char=1450|end_char=1457
 23	results	result	NOUN	NNS	Number=Plur	14	obl	_	SpaceAfter=No|start_char=1458|end_char=1465
 24	.	.	PUNCT	.	_	14	punct	_	SpaceAfter=No|start_char=1465|end_char=1466
+
 # paragraf = 8
 # text = Protocols were approved by the Rush University Medical Center Institutional Review Board, and all subjects provided written informed consent before study participation commenced.
 # sent_id = 0
@@ -1810,6 +1818,7 @@
 23	participation	participation	NOUN	NN	Number=Sing	24	nsubj	_	start_char=154|end_char=167
 24	commenced	commence	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	17	advcl	_	SpaceAfter=No|start_char=168|end_char=177
 25	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=177|end_char=178
+
 # paragraf = 9
 # text = The average circadian period was 24.24±0.22 (SD) hours ().
 # sent_id = 0
@@ -2153,6 +2162,7 @@
 28	of	of	ADP	IN	_	29	case	_	start_char=1416|end_char=1418
 29	tau	tau	NOUN	NN	Number=Sing	27	nmod	_	SpaceAfter=No|start_char=1419|end_char=1422
 30	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1422|end_char=1423
+
 # paragraf = 10
 # text = African American race was the strongest predictor of tau (standardized coefficients β = −0.41), followed by measurement in June (β = 0.32), and May (β = 0.31), and age (β = −0.24).
 # sent_id = 0
@@ -2230,6 +2240,7 @@
 23	0.40	0.40	NUM	CD	NumForm=Digit|NumType=Frac	22	obj	_	SpaceAfter=No|start_char=273|end_char=277
 24	)	)	PUNCT	-RRB-	_	22	punct	_	SpaceAfter=No|start_char=277|end_char=278
 25	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=278|end_char=279
+
 # paragraf = 11
 # text = In all subjects, tau was modestly associated with phase angle of entrainment, such that a longer tau was associated with a later DLMO relative to sunrise (r = 0.34, p<0.01).
 # sent_id = 0
@@ -2318,6 +2329,7 @@
 42	0.08	0.08	NUM	CD	NumForm=Digit|NumType=Frac	41	obj	_	SpaceAfter=No|start_char=388|end_char=392
 43	]	]	PUNCT	-RRB-	_	37	punct	_	SpaceAfter=No|start_char=392|end_char=393
 44	.	.	PUNCT	.	_	28	punct	_	SpaceAfter=No|start_char=393|end_char=394
+
 # paragraf = 12
 # text = In each of the 3 experiments described here (tau, phase-advancing, and phase-delaying), there were no racial differences in the bedtime, wake time, baseline DLMO, or the baseline DLMO to bedtime phase angle.
 # sent_id = 0
@@ -2366,6 +2378,7 @@
 43	phase	phase	NOUN	NN	Number=Sing	44	compound	_	start_char=195|end_char=200
 44	angle	angle	NOUN	NN	Number=Sing	40	nmod	_	SpaceAfter=No|start_char=201|end_char=206
 45	.	.	PUNCT	.	_	23	punct	_	SpaceAfter=No|start_char=206|end_char=207
+
 # paragraf = 13
 # text = In the phase-advancing study six of the seven African American subjects had larger phase advances than all 11 of the Caucasian subjects ().
 # sent_id = 0
@@ -2444,6 +2457,7 @@
 43	0.01	0.01	NUM	CD	NumForm=Digit|NumType=Frac	42	nummod	_	SpaceAfter=No|start_char=327|end_char=331
 44	)	)	PUNCT	-RRB-	_	34	punct	_	SpaceAfter=No|start_char=331|end_char=332
 45	.	.	PUNCT	.	_	21	punct	_	SpaceAfter=No|start_char=332|end_char=333
+
 # paragraf = 14
 # text = The average phase delay for African American subjects (−2.27±1.08 hours) was less than half as large as for Caucasian subjects (−5.27±1.61 hours) ().
 # sent_id = 0
@@ -2500,6 +2514,7 @@
 14	sample	sample	NOUN	NN	Number=Sing	15	compound	_	start_char=227|end_char=233
 15	sizes	size	NOUN	NNS	Number=Plur	5	obl	_	SpaceAfter=No|start_char=234|end_char=239
 16	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=239|end_char=240
+
 # paragraf = 15
 # text = In the portion of our sample for which we have data on eye color, tau in subjects with brown (n = 29) and blue (n = 13) irises was similar (24.21±0.20 and 24.26±0.27 hours, respectively), and iris color was not a significant independent predictor of tau in the regression analysis.
 # sent_id = 0
@@ -2565,6 +2580,7 @@
 60	regression	regression	NOUN	NN	Number=Sing	61	compound	_	start_char=261|end_char=271
 61	analysis	analysis	NOUN	NN	Number=Sing	55	nmod	_	SpaceAfter=No|start_char=272|end_char=280
 62	.	.	PUNCT	.	_	35	punct	_	SpaceAfter=No|start_char=280|end_char=281
+
 # paragraf = 16
 # text = In the phase advancing study Caucasians with both light (blue and green) and dark (brown) irises were enrolled, as well as brown-eyed African Americans, enabling a comparison of the relative contribution of iris color versus race.
 # sent_id = 0
@@ -2724,6 +2740,7 @@
 41	brown	brown	ADJ	JJ	Degree=Pos	42	amod	_	start_char=711|end_char=716
 42	irises	iris	NOUN	NNS	Number=Plur	39	obj	_	SpaceAfter=No|start_char=717|end_char=723
 43	.	.	PUNCT	.	_	9	punct	_	SpaceAfter=No|start_char=723|end_char=724
+
 # paragraf = 17
 # text = We have found that African Americans have a shorter free-running endogenous circadian period (tau) than Caucasians.
 # sent_id = 0
@@ -2872,6 +2889,7 @@
 46	be	be	AUX	VB	VerbForm=Inf	47	aux:pass	_	start_char=757|end_char=759
 47	elucidated	elucidate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	43	xcomp	_	SpaceAfter=No|start_char=760|end_char=770
 48	.	.	PUNCT	.	_	23	punct	_	SpaceAfter=No|start_char=770|end_char=771
+
 # paragraf = 18
 # text = The racial differences we found in circadian phase shifting are consistent with what would be expected based solely on the differences in tau, not assuming any differences in the shape of the light phase response curves (PRCs).
 # sent_id = 0
@@ -3210,6 +3228,7 @@
 28	Caucasian	Caucasian	ADJ	JJ	Degree=Pos	29	amod	_	start_char=1503|end_char=1512
 29	subjects	subject	NOUN	NNS	Number=Plur	26	nmod	_	SpaceAfter=No|start_char=1513|end_char=1521
 30	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=1521|end_char=1522
+
 # paragraf = 19
 # text = Daan & Pittendrigh showed that animals with a short tau have a relatively enhanced delay zone of their light PRC, while those with a long tau have a relatively enhanced advance zone of their light PRC.
 # sent_id = 0
@@ -3350,6 +3369,7 @@
 63	light	light	NOUN	NN	Number=Sing	64	compound	_	start_char=708|end_char=713
 64	PRC	PRC	NOUN	NN	Number=Sing	60	nmod	_	SpaceAfter=No|start_char=714|end_char=717
 65	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=717|end_char=718
+
 # paragraf = 20
 # text = We hypothesize that the racial differences in tau evolved because of latitude, with longer taus in the Caucasian population living at higher latitudes where there are greater seasonal changes in photoperiod, and shorter taus in African populations living closer to the equator where photoperiod is more constant.
 # sent_id = 0
@@ -3501,6 +3521,7 @@
 53	LD	LD	NOUN	NN	Number=Sing	54	compound	_	start_char=826|end_char=828
 54	cycle	cycle	NOUN	NN	Number=Sing	49	conj	_	SpaceAfter=No|start_char=829|end_char=834
 55	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=834|end_char=835
+
 # paragraf = 21
 # text = Weitzman et al. reported that the period of the core body temperature rhythm in free-running older subjects (mean age 59.5) was shorter than in younger subjects (mean age 25.3).
 # sent_id = 0
@@ -3695,6 +3716,7 @@
 15	blind	blind	ADJ	JJ	Degree=Pos	13	conj	_	start_char=877|end_char=882
 16	individuals	individual	NOUN	NNS	Number=Plur	11	obl	_	SpaceAfter=No|start_char=883|end_char=894
 17	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=894|end_char=895
+
 # paragraf = 22
 # text = We observed a longer tau in May and June than in other months.
 # sent_id = 0
@@ -3779,6 +3801,7 @@
 36	on	on	ADP	IN	_	37	case	_	start_char=409|end_char=411
 37	tau	tau	NOUN	NN	Number=Sing	35	nmod	_	SpaceAfter=No|start_char=412|end_char=415
 38	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=415|end_char=416
+
 # paragraf = 23
 # text = Higuchi et al. reported that light-induced melatonin suppression in light-eyed Caucasian subjects was greater than in dark-eyed Asian subjects, but they could not distinguish between iris color and race.
 # sent_id = 0
@@ -3904,6 +3927,7 @@
 23	contributing	contribute	VERB	VBG	VerbForm=Ger	24	amod	_	start_char=604|end_char=616
 24	factor	factor	NOUN	NN	Number=Sing	15	obl	_	SpaceAfter=No|start_char=617|end_char=623
 25	.	.	PUNCT	.	_	15	punct	_	SpaceAfter=No|start_char=623|end_char=624
+
 # paragraf = 24
 # text = Our finding that tau was more strongly associated with the phase angle of entrainment to the natural LD cycle than to the behavioral LD cycle produced by the sleep/wake cycle is consistent with a previous report that the human circadian clock may entrain to sun time rather than clock time and the associated social time cues.
 # sent_id = 0
@@ -4069,6 +4093,7 @@
 58	circadian	circadian	ADJ	JJ	Degree=Pos	59	amod	_	start_char=857|end_char=866
 59	clock	clock	NOUN	NN	Number=Sing	55	nmod	_	SpaceAfter=No|start_char=867|end_char=872
 60	.	.	PUNCT	.	_	15	punct	_	SpaceAfter=No|start_char=872|end_char=873
+
 # paragraf = 25
 # text = In conclusion, we report racial differences in the endogenous period of the human circadian clock, with concomitant racial differences in circadian phase shifting.
 # sent_id = 0

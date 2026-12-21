@@ -127,6 +127,7 @@
 19	elderly	elderly	NOUN	NN	Number=Sing	16	nmod	_	start_char=670|end_char=677
 20	–	-	PUNCT	:	_	2	punct	_	SpaceAfter=No|start_char=678|end_char=679
 21	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=679|end_char=680
+
 # paragraf = 1
 # text = However, the temporal relationship between DM and geriatric syndromes remained unanswered.
 # sent_id = 0
@@ -250,6 +251,7 @@
 37	major	major	ADJ	JJ	Degree=Pos	38	amod	_	start_char=712|end_char=717
 38	confounders	confounder	NOUN	NNS	Number=Plur	35	nmod	_	SpaceAfter=No|start_char=718|end_char=729
 39	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=729|end_char=730
+
 # paragraf = 2
 # text = We therefore conducted a systematic review and meta-analyses of prospective population-based studies examining the association between diabetes and the incidence of various geriatric conditions to verify the impact of DM on community-dwelling older adults.
 # sent_id = 0
@@ -294,6 +296,7 @@
 39	older	old	ADJ	JJR	Degree=Cmp	40	amod	_	start_char=243|end_char=248
 40	adults	adult	NOUN	NNS	Number=Plur	32	nmod	_	SpaceAfter=No|start_char=249|end_char=255
 41	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=255|end_char=256
+
 # paragraf = 3
 # text = We searched MEDLINE (1950 to November 2007) and PSYCINFO (1967 to November 2007) databases using combination of the following terms, both as key words and mapped to MeSH terms with explosion when possible: “cognitive impairment”, “cognition”, “cognition disorders”, “dementia”, “depression”, “depressive symptoms”, “depressive disorder”, “walking”, “musculoskeletal equilibrium”, “mobility limitation”, “physical function”, “activities of daily living”, “disability evaluation”, “disabled persons”, “functional decline”, “accidental falls”, and “urinary incontinence”.
 # sent_id = 0
@@ -496,6 +499,7 @@
 6	any	any	DET	DT	PronType=Ind	7	det	_	start_char=880|end_char=883
 7	language	language	NOUN	NN	Number=Sing	4	obl	_	SpaceAfter=No|start_char=884|end_char=892
 8	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=892|end_char=893
+
 # paragraf = 4
 # text = Individual study had to meet the following inclusion criteria: (1) population-based studies of community-dwelling older adults (i.e. persons aged 60 and over); (2) examination of the prospective effect of DM on individual geriatric syndrome; (3) DM being ascertained by combination of medical history, use of anti-diabetic medications, or laboratory tests (fasting glucose and/or glucose tolerance test).
 # sent_id = 0
@@ -666,6 +670,7 @@
 15	were	be	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	16	aux:pass	_	start_char=918|end_char=922
 16	excluded	exclude	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=923|end_char=931
 17	.	.	PUNCT	.	_	16	punct	_	SpaceAfter=No|start_char=931|end_char=932
+
 # paragraf = 5
 # text = Two of the authors independently examined all identified articles.
 # sent_id = 0
@@ -758,6 +763,7 @@
 74	brief	brief	ADJ	JJ	Degree=Pos	75	amod	_	start_char=506|end_char=511
 75	results	result	NOUN	NNS	Number=Plur	67	conj	_	SpaceAfter=No|start_char=512|end_char=519
 76	.	.	PUNCT	.	_	16	punct	_	SpaceAfter=No|start_char=519|end_char=520
+
 # paragraf = 6
 # text = Selected papers were grouped and examined based on individual geriatric condition.
 # sent_id = 0
@@ -938,6 +944,7 @@
 15	appropriately	appropriately	ADV	RB	_	16	advmod	_	start_char=860|end_char=873
 16	combined	combine	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	6	advcl	_	SpaceAfter=No|start_char=874|end_char=882
 17	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=882|end_char=883
+
 # paragraf = 7
 # text = Based on the database search strategies, 1994 citations were retrieved.
 # sent_id = 0
@@ -1027,6 +1034,7 @@
 35	,	,	PUNCT	,	_	36	punct	_	start_char=423|end_char=424
 36	respectively	respectively	ADV	RB	_	31	advmod	_	SpaceAfter=No|start_char=425|end_char=437
 37	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=437|end_char=438
+
 # paragraf = 8
 # text = Seven prospective studies that assessed the association of DM and changes in cognitive performance () have suggested a causal role of DM in the development of cognitive impairment, –.
 # sent_id = 0
@@ -1155,6 +1163,7 @@
 35	,	,	PUNCT	,	_	30	punct	_	SpaceAfter=No|start_char=640|end_char=641
 36	,	,	PUNCT	,	_	5	punct	_	SpaceAfter=No|start_char=641|end_char=642
 37	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=642|end_char=643
+
 # paragraf = 9
 # text = However, tests of global cognitive function may not be sensitive enough to detect impairment in individual cognitive domains.
 # sent_id = 0
@@ -1254,6 +1263,7 @@
 26	,	,	PUNCT	,	_	10	punct	_	SpaceAfter=No|start_char=512|end_char=513
 27	,	,	PUNCT	,	_	10	punct	_	SpaceAfter=No|start_char=513|end_char=514
 28	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=514|end_char=515
+
 # paragraf = 10
 # text = Two studies reported increased risk of cognitive decline with the duration of diabetes,.
 # sent_id = 0
@@ -1318,6 +1328,7 @@
 17	of	of	ADP	IN	_	18	case	_	start_char=327|end_char=329
 18	glycohemoglobin	glycohemoglobin	NOUN	NN	Number=Sing	16	nmod	_	SpaceAfter=No|start_char=330|end_char=345
 19	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=345|end_char=346
+
 # paragraf = 11
 # text = In short, DM was associated with decline in cognitive, especially executive, function.
 # sent_id = 0
@@ -1394,6 +1405,7 @@
 15	cognitive	cognitive	ADJ	JJ	Degree=Pos	16	amod	_	start_char=412|end_char=421
 16	function	function	NOUN	NN	Number=Sing	13	nmod	_	SpaceAfter=No|start_char=422|end_char=430
 17	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=430|end_char=431
+
 # paragraf = 12
 # text = Eight original articles fulfilled the predefined criteria (), –.
 # sent_id = 0
@@ -1466,6 +1478,7 @@
 16	83	83	NUM	CD	NumForm=Digit|NumType=Card	14	nmod	_	start_char=326|end_char=328
 17	years	year	NOUN	NNS	Number=Plur	12	obl	_	SpaceAfter=No|start_char=329|end_char=334
 18	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=334|end_char=335
+
 # paragraf = 13
 # text = Two studies, did not provide risk estimate for all dementia.
 # sent_id = 0
@@ -1703,6 +1716,7 @@
 37	among	among	ADP	IN	_	38	case	_	start_char=1082|end_char=1087
 38	studies	study	NOUN	NNS	Number=Plur	36	nmod	_	SpaceAfter=No|start_char=1088|end_char=1095
 39	.	.	PUNCT	.	_	1	punct	_	SpaceAfter=No|start_char=1095|end_char=1096
+
 # paragraf = 14
 # text = As for incident AD, two of the eight eligible studies reported diabetic patients had significantly higher risk of AD comparing to those without DM,.
 # sent_id = 0
@@ -1941,6 +1955,7 @@
 9	among	among	ADP	IN	_	10	case	_	start_char=1075|end_char=1080
 10	studies	study	NOUN	NNS	Number=Plur	8	nmod	_	SpaceAfter=No|start_char=1081|end_char=1088
 11	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=1088|end_char=1089
+
 # paragraf = 15
 # text = A fixed effects model was selected for further meta-regression because prior test for between-study heterogeneity was not statistically significant.
 # sent_id = 0
@@ -2057,6 +2072,7 @@
 7	statistically	statistically	ADV	RB	_	8	advmod	_	start_char=488|end_char=501
 8	significant	significant	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No|start_char=502|end_char=513
 9	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=513|end_char=514
+
 # paragraf = 16
 # text = None of the eight studies examined the association between duration of diabetes and the risk of dementia.
 # sent_id = 0
@@ -2161,6 +2177,7 @@
 14	anti-diabetic	anti-diabetic	ADJ	JJ	Degree=Pos	15	amod	_	start_char=472|end_char=485
 15	medications	medication	NOUN	NNS	Number=Plur	11	nmod	_	SpaceAfter=No|start_char=486|end_char=497
 16	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=497|end_char=498
+
 # paragraf = 17
 # text = In summary, we found that DM was associated with a 47% increased risk for all dementia, 39% for Alzheimer's dementia, and more than 2-fold risk for vascular dementia, among community-dwelling older adults.
 # sent_id = 0
@@ -2224,6 +2241,7 @@
 10	cardiovascular	cardiovascular	ADJ	JJ	Degree=Pos	11	amod	_	start_char=259|end_char=273
 11	comorbidities	comorbidity	NOUN	NNS	Number=Plur	8	obl	_	SpaceAfter=No|start_char=274|end_char=287
 12	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=287|end_char=288
+
 # paragraf = 18
 # text = Two eligible prospective studies are heterogeneous in terms of depression ascertainment (),.
 # sent_id = 0
@@ -2491,6 +2509,7 @@
 35	depressed	depress	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	36	amod	_	start_char=1219|end_char=1228
 36	mood	mood	NOUN	NN	Number=Sing	32	nmod	_	SpaceAfter=No|start_char=1229|end_char=1233
 37	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=1233|end_char=1234
+
 # paragraf = 19
 # text = Although both studies suggested that DM patients had an increased risk for depression, the association diminished after additional consideration of cardiovascular confounders, suggesting that baseline DM was not independently associated with incident depressive disorder.
 # sent_id = 0
@@ -2599,6 +2618,7 @@
 14	current	current	ADJ	JJ	Degree=Pos	15	amod	_	start_char=604|end_char=611
 15	literatures	literature	NOUN	NNS	Number=Plur	12	obl	_	SpaceAfter=No|start_char=612|end_char=623
 16	.	.	PUNCT	.	_	9	punct	_	SpaceAfter=No|start_char=623|end_char=624
+
 # paragraf = 20
 # text = To explain the association between DM and depression observed in cross-sectional studies, a reverse causal relationship has been proposed.
 # sent_id = 0
@@ -2684,6 +2704,7 @@
 16	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux:pass	_	start_char=445|end_char=448
 17	mandated	mandate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=449|end_char=457
 18	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=457|end_char=458
+
 # paragraf = 21
 # text = We identified five studies that fulfilled the predefined criteria (), –.
 # sent_id = 0
@@ -2723,6 +2744,7 @@
 17	not	not	PART	RB	Polarity=Neg	18	advmod	_	start_char=171|end_char=174
 18	performed	perform	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=175|end_char=184
 19	.	.	PUNCT	.	_	18	punct	_	SpaceAfter=No|start_char=184|end_char=185
+
 # paragraf = 22
 # text = Most of the studies suggested that DM was associated with higher risk of mobility impairment and physical disability among older adults.
 # sent_id = 0
@@ -2874,6 +2896,7 @@
 42	non-diabetic	non-diabetic	ADJ	JJ	Degree=Pos	43	amod	_	start_char=749|end_char=761
 43	counterparts	counterpart	NOUN	NNS	Number=Plur	39	obl	_	SpaceAfter=No|start_char=762|end_char=774
 44	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=774|end_char=775
+
 # paragraf = 23
 # text = In addition to objectively measured physical performance, DM was associated with decline in self-reported functional outcomes.
 # sent_id = 0
@@ -3137,6 +3160,7 @@
 34	years	year	NOUN	NNS	Number=Plur	31	appos	_	SpaceAfter=No|start_char=1256|end_char=1261
 35	)	)	PUNCT	-RRB-	_	34	punct	_	SpaceAfter=No|start_char=1261|end_char=1262
 36	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=1262|end_char=1263
+
 # paragraf = 24
 # text = Three studies examined the association between duration of diabetes and risk of functional decline, –; two of them found significant associations,.
 # sent_id = 0
@@ -3212,6 +3236,7 @@
 20	of	of	ADP	IN	_	21	case	_	start_char=403|end_char=405
 21	glycohemoglobin	glycohemoglobin	NOUN	NN	Number=Sing	19	nmod	_	SpaceAfter=No|start_char=406|end_char=421
 22	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=421|end_char=422
+
 # paragraf = 25
 # text = While most major covariates had been considered in these studies, the influence of diabetic duration and severity were not consistently reported.
 # sent_id = 0
@@ -3333,6 +3358,7 @@
 26	facilitate	facilitate	VERB	VB	VerbForm=Inf	20	advcl	_	start_char=667|end_char=677
 27	generalizability	generalizability	NOUN	NN	Number=Sing	26	obj	_	SpaceAfter=No|start_char=678|end_char=694
 28	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=694|end_char=695
+
 # paragraf = 26
 # text = There were two studies that fulfilled the eligibility criteria (),.
 # sent_id = 0
@@ -3394,6 +3420,7 @@
 14	for	for	ADP	IN	_	15	case	_	start_char=275|end_char=278
 15	falls	fall	NOUN	NNS	Number=Plur	13	nmod	_	SpaceAfter=No|start_char=279|end_char=284
 16	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=284|end_char=285
+
 # paragraf = 27
 # text = Schwartz et al. followed 9,249 women enrolled in the SOF for 7 years.
 # sent_id = 0
@@ -3664,6 +3691,7 @@
 27	to	to	ADP	IN	_	28	case	_	start_char=1235|end_char=1237
 28	controls	control	NOUN	NNS	Number=Plur	26	obl	_	SpaceAfter=No|start_char=1238|end_char=1246
 29	.	.	PUNCT	.	_	9	punct	_	SpaceAfter=No|start_char=1246|end_char=1247
+
 # paragraf = 28
 # text = Although both studies suggested the relation of DM to falls, some confounders (e.g., psychotropics use, cognition) were not consistently adjusted.
 # sent_id = 0
@@ -3736,6 +3764,7 @@
 14	as	as	ADV	RB	ExtPos=ADV	11	advmod	_	start_char=355|end_char=357
 15	well	well	ADV	RB	Degree=Pos	14	fixed	_	SpaceAfter=No|start_char=358|end_char=362
 16	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=362|end_char=363
+
 # paragraf = 29
 # text = One prospective study was identified based on our search strategy ().
 # sent_id = 0
@@ -3858,6 +3887,7 @@
 13	of	of	ADP	IN	_	14	case	_	start_char=518|end_char=520
 14	DM	DM	PROPN	NNP	Number=Sing	12	nmod	_	SpaceAfter=No|start_char=521|end_char=523
 15	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=523|end_char=524
+
 # paragraf = 30
 # text = The result suggested that DM was associated with higher risk of UI in older women.
 # sent_id = 0
@@ -3980,6 +4010,7 @@
 25	and	and	CCONJ	CC	_	26	cc	_	start_char=602|end_char=605
 26	UI	UI	PROPN	NNP	Number=Sing	24	conj	_	SpaceAfter=No|start_char=606|end_char=608
 27	.	.	PUNCT	.	_	18	punct	_	SpaceAfter=No|start_char=608|end_char=609
+
 # paragraf = 31
 # text = We performed a systematic review of prospective population-based studies addressing the association between DM and various geriatric conditions among community-dwelling adults.
 # sent_id = 0
@@ -4114,6 +4145,7 @@
 13	incident	incident	NOUN	NN	Number=Sing	14	compound	_	start_char=715|end_char=723
 14	depression	depression	NOUN	NN	Number=Sing	11	nmod	_	SpaceAfter=No|start_char=724|end_char=734
 15	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=734|end_char=735
+
 # paragraf = 32
 # text = There is biological evidence supporting the causality that DM may lead to geriatric conditions.
 # sent_id = 0
@@ -4222,6 +4254,7 @@
 27	geriatric	geriatric	ADJ	JJ	Degree=Pos	28	amod	_	start_char=632|end_char=641
 28	conditions	condition	NOUN	NNS	Number=Plur	25	nmod	_	SpaceAfter=No|start_char=642|end_char=652
 29	.	.	PUNCT	.	_	20	punct	_	SpaceAfter=No|start_char=652|end_char=653
+
 # paragraf = 33
 # text = Diabetes may exert its negative impact on cognitive function through several pathways.
 # sent_id = 0
@@ -4393,6 +4426,7 @@
 13	and	and	CCONJ	CC	_	14	cc	_	start_char=905|end_char=908
 14	dementia	dementia	NOUN	NN	Number=Sing	12	conj	_	SpaceAfter=No|start_char=909|end_char=917
 15	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=917|end_char=918
+
 # paragraf = 34
 # text = Diabetes may affect physical performance in older adults through several mechanisms.
 # sent_id = 0
@@ -4535,6 +4569,7 @@
 30	with	with	ADP	IN	_	31	case	_	start_char=840|end_char=844
 31	diabetes	diabetes	NOUN	NN	Number=Sing	29	nmod	_	SpaceAfter=No|start_char=845|end_char=853
 32	.	.	PUNCT	.	_	20	punct	_	SpaceAfter=No|start_char=853|end_char=854
+
 # paragraf = 35
 # text = The effect of DM on voiding function is more complex, which may involve pathophysiological changes in the detrusor muscle, urothelium, central and autonomic nervous systems, and blood supply to the bladder.
 # sent_id = 0
@@ -4642,6 +4677,7 @@
 10	likely	likely	ADV	RB	_	11	advmod	_	start_char=565|end_char=571
 11	multi-factorial	multi-factorial	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No|start_char=572|end_char=587
 12	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=587|end_char=588
+
 # paragraf = 36
 # text = To our knowledge, the present review is the first one that summarizes prospective data relating DM to geriatric conditions.
 # sent_id = 0
@@ -4757,6 +4793,7 @@
 18	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	nmod:poss	_	start_char=582|end_char=587
 19	analysis	analysis	NOUN	NN	Number=Sing	16	obl	_	SpaceAfter=No|start_char=588|end_char=596
 20	.	.	PUNCT	.	_	16	punct	_	SpaceAfter=No|start_char=596|end_char=597
+
 # paragraf = 37
 # text = In this review, we included only prospectively-designed studies exploring the causal relationship of DM to various aging phenotypes.
 # sent_id = 0
@@ -4876,6 +4913,7 @@
 14	older	old	ADJ	JJR	Degree=Cmp	15	amod	_	start_char=670|end_char=675
 15	adults	adult	NOUN	NNS	Number=Plur	10	nmod	_	SpaceAfter=No|start_char=676|end_char=682
 16	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=682|end_char=683
+
 # paragraf = 38
 # text = Our searches did not include conference papers and thesis, which may bring a selection bias.
 # sent_id = 0
@@ -5024,6 +5062,7 @@
 25	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	26	aux:pass	_	start_char=726|end_char=729
 26	limited	limit	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	17	parataxis	_	SpaceAfter=No|start_char=730|end_char=737
 27	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=737|end_char=738
+
 # paragraf = 39
 # text = The evidence supported that older diabetic adults have an increased risk for selected multi-system aging phenotypes, which were associated with substantial morbidity and adverse outcomes among older population.
 # sent_id = 0
@@ -5118,6 +5157,7 @@
 29	daily	daily	ADJ	JJ	Degree=Pos	30	amod	_	start_char=520|end_char=525
 30	practice	practice	NOUN	NN	Number=Sing	19	obl	_	SpaceAfter=No|start_char=526|end_char=534
 31	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=534|end_char=535
+
 # paragraf = 40
 # text = Future research should attempt to explore the underlying mechanisms linking DM to geriatric conditions, and address complex interaction between risk factors.
 # sent_id = 0
@@ -5327,6 +5367,7 @@
 26	aging	aging	NOUN	NN	Number=Sing	27	compound	_	start_char=1194|end_char=1199
 27	phenotypes	phenotype	NOUN	NNS	Number=Plur	21	nmod	_	SpaceAfter=No|start_char=1200|end_char=1210
 28	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=1210|end_char=1211
+
 # paragraf = 41
 # text = Despite methodological limitations of the observational studies reviewed, the consistency of reported relationship between DM and selected geriatric conditions among community-dwelling older adults across studies support the proclaim that DM is a major risk factor for multi-system aging phenotypes.
 # sent_id = 0

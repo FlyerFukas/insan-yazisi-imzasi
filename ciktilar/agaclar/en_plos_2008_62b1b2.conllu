@@ -186,6 +186,7 @@
 27	healthy	healthy	ADJ	JJ	Degree=Pos	28	amod	_	start_char=1044|end_char=1051
 28	self	self	NOUN	NN	Number=Sing	20	obl	_	SpaceAfter=No|start_char=1052|end_char=1056
 29	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1056|end_char=1057
+
 # paragraf = 1
 # text = Recently, human embryonic stem cells (hESCs) have generated much interest because of their capacity for self-renewal and pluripotency.
 # sent_id = 0
@@ -382,6 +383,7 @@
 25	teratoma	teratoma	NOUN	NN	Number=Sing	26	compound	_	start_char=1075|end_char=1083
 26	formation	formation	NOUN	NN	Number=Sing	23	conj	_	SpaceAfter=No|start_char=1084|end_char=1093
 27	.	.	PUNCT	.	_	15	punct	_	SpaceAfter=No|start_char=1093|end_char=1094
+
 # paragraf = 2
 # text = In order to define at a molecular level the changes occurring at each stage of hESC differentiation into cardiomyocytes, we performed transcriptional profiling of the cells using whole human genome microarrays.
 # sent_id = 0
@@ -583,6 +585,7 @@
 36	reperfusion	reperfusion	NOUN	NN	Number=Sing	37	compound	_	start_char=1201|end_char=1212
 37	model	model	NOUN	NN	Number=Sing	20	nmod	_	SpaceAfter=No|start_char=1213|end_char=1218
 38	.	.	PUNCT	.	_	9	punct	_	SpaceAfter=No|start_char=1218|end_char=1219
+
 # paragraf = 3
 # text = We differentiated hESCs into cardiomyocytes as shown in.
 # sent_id = 0
@@ -771,6 +774,7 @@
 34	and	and	CCONJ	CC	_	30	conj	_	SpaceAfter=No|start_char=873|end_char=876
 35	)	)	PUNCT	-RRB-	_	34	punct	_	SpaceAfter=No|start_char=876|end_char=877
 36	.	.	PUNCT	.	_	12	punct	_	SpaceAfter=No|start_char=877|end_char=878
+
 # paragraf = 4
 # text = cRNA derived from four independent biological replicates at the three stages of differentiation, and from cells isolated from four individual human fetal hearts (19, 19, 20, and 21 weeks), was hybridized into individual whole human genome microarrays.
 # sent_id = 0
@@ -1076,6 +1080,7 @@
 36	separated	separate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	37	amod	_	start_char=1652|end_char=1661
 37	stages	stage	NOUN	NNS	Number=Plur	32	nmod	_	SpaceAfter=No|start_char=1662|end_char=1668
 38	.	.	PUNCT	.	_	15	punct	_	SpaceAfter=No|start_char=1668|end_char=1669
+
 # paragraf = 5
 # text = To better understand which cellular processes are important in the undifferentiated hESC stage, we performed statistical Gene Ontology (GO) biological process overrepresentation analysis and found that the most highly upregulated processes involved almost exclusively cell cycling and mitosis, as well as nucleic acid synthesis and metabolism ().
 # sent_id = 0
@@ -1415,6 +1420,7 @@
 5	found	find	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	start_char=1639|end_char=1644
 6	in	in	ADP	IN	_	5	obl	_	SpaceAfter=No|start_char=1645|end_char=1647
 7	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1647|end_char=1648
+
 # paragraf = 6
 # text = Differentiation to the beating EB stage is a very exciting and complex time in the life of the cell population.
 # sent_id = 0
@@ -1548,6 +1554,7 @@
 38	(	(	PUNCT	-LRB-	_	37	punct	_	SpaceAfter=No|start_char=761|end_char=762
 39	)	)	PUNCT	-RRB-	_	15	punct	_	SpaceAfter=No|start_char=762|end_char=763
 40	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=763|end_char=764
+
 # paragraf = 7
 # text = Differentiation of beating EBs to cardiomyocytes is marked by a transcriptional downregulation of 2,389 genes, including early mesodermal genes such as TWIST1, whose expression goes down substantially by 5 fold between the EB and CM stages, and MEOX2, with a 15 fold reduction ().
 # sent_id = 0
@@ -1884,6 +1891,7 @@
 24	fold	fold	NOUN	NN	Number=Sing	21	conj	_	SpaceAfter=No|start_char=1520|end_char=1524
 25	)	)	PUNCT	-RRB-	_	21	punct	_	SpaceAfter=No|start_char=1524|end_char=1525
 26	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=1525|end_char=1526
+
 # paragraf = 8
 # text = One of our goals in this study is to compare our CM population to a cell population that would likely be optimal for cell transplantation into the damaged heart.
 # sent_id = 0
@@ -2174,6 +2182,7 @@
 52	postnatal	postnatal	ADJ	JJ	Degree=Pos	53	amod	_	start_char=1582|end_char=1591
 53	heart	heart	NOUN	NN	Number=Sing	49	nmod	_	SpaceAfter=No|start_char=1592|end_char=1597
 54	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=1597|end_char=1598
+
 # paragraf = 9
 # text = Previous groups have studied the electrophysiology of hESC-CMs and have reported significant heterogeneity within the population,,.
 # sent_id = 0
@@ -2432,6 +2441,7 @@
 27	transplantation	transplantation	NOUN	NN	Number=Sing	28	compound	_	start_char=1290|end_char=1305
 28	studies	study	NOUN	NNS	Number=Plur	22	obl	_	SpaceAfter=No|start_char=1306|end_char=1313
 29	.	.	PUNCT	.	_	20	punct	_	SpaceAfter=No|start_char=1313|end_char=1314
+
 # paragraf = 10
 # text = After analyzing the molecular changes underlying hESC differentiation as well as their electrophysiological phenotypes, we then assessed the effect of hESC-CM transplantation on myocardial function.
 # sent_id = 0
@@ -2678,6 +2688,7 @@
 32	two	two	NUM	CD	NumForm=Word|NumType=Card	33	nummod	_	start_char=1213|end_char=1216
 33	groups	group	NOUN	NNS	Number=Plur	29	obl	_	SpaceAfter=No|start_char=1217|end_char=1223
 34	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=1223|end_char=1224
+
 # paragraf = 11
 # text = We also noted evidence of increased angiogenesis in the ischemic regions of explanted mouse hearts (), and histology confirmed that the fibrotic scar was attenuated at 8 weeks post-transplantation in animals that underwent hESC-CM transplantation (and).
 # sent_id = 0
@@ -2869,6 +2880,7 @@
 20	living	living	NOUN	NN	Number=Sing	21	compound	_	start_char=842|end_char=848
 21	mice	mouse	NOUN	NNS	Number=Plur	13	obl	_	SpaceAfter=No|start_char=849|end_char=853
 22	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=853|end_char=854
+
 # paragraf = 12
 # text = In order to follow the fate of transplanted hESC-CMs noninvasively and longitudinally, we next employed reporter gene imaging.
 # sent_id = 0
@@ -2962,6 +2974,7 @@
 21	,	,	PUNCT	,	_	9	punct	_	SpaceAfter=No|start_char=472|end_char=473
 22	)	)	PUNCT	-RRB-	_	21	punct	_	SpaceAfter=No|start_char=473|end_char=474
 23	.	.	PUNCT	.	_	9	punct	_	SpaceAfter=No|start_char=474|end_char=475
+
 # paragraf = 13
 # text = To understand the fate of transplanted cells in vivo, one million Fluc+/eGFP+ hESC-CMs were injected into peri-infarct regions of the myocardium.
 # sent_id = 0
@@ -3272,6 +3285,7 @@
 31	the	the	DET	DT	Definite=Def|PronType=Art	32	det	_	start_char=1456|end_char=1459
 32	heart	heart	NOUN	NN	Number=Sing	26	obl	_	SpaceAfter=No|start_char=1460|end_char=1465
 33	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1465|end_char=1466
+
 # paragraf = 14
 # text = Importantly, our histologic studies revealed minimal integration of the Fluc+/eGFP+ hESC-CMs into infarcted areas of the left ventricle.
 # sent_id = 0
@@ -3430,6 +3444,7 @@
 29	,	,	PUNCT	,	_	4	punct	_	SpaceAfter=No|start_char=876|end_char=877
 30	,	,	PUNCT	,	_	4	punct	_	SpaceAfter=No|start_char=877|end_char=878
 31	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=878|end_char=879
+
 # paragraf = 15
 # text = In this study, we have described the hESC-CM transcriptome within the spectrum of changes that occur between undifferentiated hESCs and fetal heart cells, and used molecular imaging to follow their survival and engraftment in the heart.
 # sent_id = 0
@@ -3550,6 +3565,7 @@
 38	hESC	hESC	NOUN	NN	Number=Sing	39	compound	_	start_char=640|end_char=644
 39	differentiation	differentiation	NOUN	NN	Number=Sing	36	obl	_	SpaceAfter=No|start_char=645|end_char=660
 40	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=660|end_char=661
+
 # paragraf = 16
 # text = Previous studies have also analyzed the transcriptional profiles of hESC-CMs,, and we found a high degree of similarity in the significant gene lists between our results and theirs.
 # sent_id = 0
@@ -3926,6 +3942,7 @@
 41	to	to	ADP	IN	_	40	fixed	_	start_char=1961|end_char=1963
 42	transplantation	transplantation	NOUN	NN	Number=Sing	35	obl	_	SpaceAfter=No|start_char=1964|end_char=1979
 43	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1979|end_char=1980
+
 # paragraf = 17
 # text = Using purified hESC-CMs, our comprehensive, systems-based approach to transcriptional analyses supports the case that each of the stages of differentiation and selection results in a significant enrichment in cells of the cardiomyocyte lineage, expresses appropriate stage specific genes, and turns on appropriate biological processes corresponding to these stages.
 # sent_id = 0
@@ -4118,6 +4135,7 @@
 28	of	of	ADP	IN	_	29	case	_	start_char=1084|end_char=1086
 29	hESCs	hESC	NOUN	NNS	Number=Plur	27	nmod	_	SpaceAfter=No|start_char=1087|end_char=1092
 30	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=1092|end_char=1093
+
 # paragraf = 18
 # text = In our microarray analysis, we observed high expression of pluripotency-related genes involved in the core hESC regulatory circuitry, including OCT4, SOX2, and NANOG, as well as CRYPTO 1 and 3, LCK, and HESX1.
 # sent_id = 0
@@ -4341,6 +4359,7 @@
 24	microarray	microarray	NOUN	NN	Number=Sing	25	compound	_	start_char=1156|end_char=1166
 25	analysis	analysis	NOUN	NN	Number=Sing	21	obl	_	SpaceAfter=No|start_char=1167|end_char=1175
 26	.	.	PUNCT	.	_	16	punct	_	SpaceAfter=No|start_char=1175|end_char=1176
+
 # paragraf = 19
 # text = We now briefly discuss the four major trends in the microarray data seen in the K-means clustering analysis (), which will allow us to explore the major themes within an enormous amount expression data.
 # sent_id = 0
@@ -4516,6 +4535,7 @@
 33	significant	significant	ADJ	JJ	Degree=Pos	34	amod	_	start_char=922|end_char=933
 34	findings	finding	NOUN	NNS	Number=Plur	30	obl	_	SpaceAfter=No|start_char=934|end_char=942
 35	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=942|end_char=943
+
 # paragraf = 20
 # text = The converse expression pattern is seen in the 2,453 genes composing cluster 2, which are sequentially downregulated across the groups from hESC to EB to hESC-CM to FH ().
 # sent_id = 0
@@ -4651,6 +4671,7 @@
 62	differentiated	differentiate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	63	amod	_	start_char=737|end_char=751
 63	state	state	NOUN	NN	Number=Sing	59	obl	_	SpaceAfter=No|start_char=752|end_char=757
 64	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=757|end_char=758
+
 # paragraf = 21
 # text = Cluster 3 is comprised of 1,009 genes whose expression increases at each stage from hESC to EB to hESC-CM, but which are expressed significantly less in the FH cells ().
 # sent_id = 0
@@ -4947,6 +4968,7 @@
 42	to	to	ADP	IN	_	43	case	_	start_char=1595|end_char=1597
 43	ischemia	ischemia	NOUN	NN	Number=Sing	41	obl	_	SpaceAfter=No|start_char=1598|end_char=1606
 44	.	.	PUNCT	.	_	24	punct	_	SpaceAfter=No|start_char=1606|end_char=1607
+
 # paragraf = 22
 # text = With these very interesting and detailed gene expression studies, we began focusing on cellular transplantation to the ischemic heart.
 # sent_id = 0
@@ -5128,6 +5150,7 @@
 19	ischemic	ischemic	ADJ	JJ	Degree=Pos	20	amod	_	start_char=957|end_char=965
 20	myocardium	myocardium	NOUN	NN	Number=Sing	17	nmod	_	SpaceAfter=No|start_char=966|end_char=976
 21	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=976|end_char=977
+
 # paragraf = 23
 # text = To address this lack of understanding, we employed molecular imaging technology for understanding the fate of cells following transplantation.
 # sent_id = 0
@@ -5433,6 +5456,7 @@
 19	cell	cell	NOUN	NN	Number=Sing	20	compound	_	start_char=1601|end_char=1605
 20	contaminants	contaminant	NOUN	NNS	Number=Plur	17	obj	_	SpaceAfter=No|start_char=1606|end_char=1618
 21	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=1618|end_char=1619
+
 # paragraf = 24
 # text = In summary, hESC-CMs hold potential promise for treatment of cardiovascular disease.
 # sent_id = 0
@@ -5722,6 +5746,7 @@
 25	cell	cell	NOUN	NN	Number=Sing	26	compound	_	start_char=1642|end_char=1646
 26	therapies	therapy	NOUN	NNS	Number=Plur	22	nmod	_	SpaceAfter=No|start_char=1647|end_char=1656
 27	.	.	PUNCT	.	_	14	punct	_	SpaceAfter=No|start_char=1656|end_char=1657
+
 # paragraf = 25
 # text = hESCs (H9 line) from passage 35–40 were initially maintained on top of murine embryonic fibroblasts (MEF) feeder layers, seeded onto 0.1% gelatin coated plastic dishes, and inactivated by 10 µg/ml of mitomycin C. hESCs were maintained in ES medium containing 80% Dulbecco's modified Eagle's medium/F12, 1 mM L-glutamine, 0.1 mM β-mercaptoethanol, 0.1 mN non-essential amino acids, 20% Knockout Serum Replacement, and 8 ng/ml hbFGF.
 # sent_id = 0
@@ -5837,6 +5862,7 @@
 16	5	5	NUM	CD	NumForm=Digit|NumType=Card	14	nmod	_	start_char=509|end_char=510
 17	days	day	NOUN	NNS	Number=Plur	12	obl:unmarked	_	SpaceAfter=No|start_char=511|end_char=515
 18	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=515|end_char=516
+
 # paragraf = 26
 # text = SIN lentivirus was prepared by transient transfection of 293T cells.
 # sent_id = 0
@@ -5957,6 +5983,7 @@
 16	analysis	analysis	NOUN	NN	Number=Sing	17	compound	_	start_char=535|end_char=543
 17	software	software	NOUN	NN	Number=Sing	5	obl	_	SpaceAfter=No|start_char=544|end_char=552
 18	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=552|end_char=553
+
 # paragraf = 27
 # text = hESC colonies were dispersed into cell aggregates containing approximately 500 to 1,000 cells using 1 mg/mL collagenase IV.
 # sent_id = 0
@@ -6116,6 +6143,7 @@
 14	103	103	NUM	CD	NumForm=Digit|NumType=Card	15	nummod	_	start_char=780|end_char=783
 15	days	day	NOUN	NNS	Number=Plur	5	obl	_	SpaceAfter=No|start_char=784|end_char=788
 16	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=788|end_char=789
+
 # paragraf = 28
 # text = Differentiated cultures containing beating cardiomyocytes were washed with phosphate buffered saline (PBS) and incubated with 0.56 units/ml Liberase Blendzyme IV (Roche, Indianapolis, IN) at 37°C for 25 min.
 # sent_id = 0
@@ -6190,6 +6218,7 @@
 27	room	room	NOUN	NN	Number=Sing	28	compound	_	start_char=342|end_char=346
 28	temperature	temperature	NOUN	NN	Number=Sing	25	nmod	_	SpaceAfter=No|start_char=347|end_char=358
 29	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=358|end_char=359
+
 # paragraf = 29
 # text = The undifferentiated hESC, day 10 beating whole embryoid bodies (Beating EBs), day 14 Percoll-enriched cardiomyocytes derived from human hESCs (hESC-CM) and human fetus heart-derived left ventricular cardiomyocytes (FH-CM) at 19, 19, 20, and 21 weeks were collected at chosen time points.
 # sent_id = 0
@@ -6304,6 +6333,7 @@
 22	Qiagen	Qiagen	PROPN	NNP	Number=Sing	20	appos	_	SpaceAfter=No|start_char=511|end_char=517
 23	)	)	PUNCT	-RRB-	_	22	punct	_	SpaceAfter=No|start_char=517|end_char=518
 24	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=518|end_char=519
+
 # paragraf = 30
 # text = A full description of RNA quality control, and labeling reaction and hybridization is included in.
 # sent_id = 0
@@ -6467,6 +6497,7 @@
 17	and	and	CCONJ	CC	_	18	cc	_	start_char=823|end_char=826
 18	dye-normalization	dye-normalization	NOUN	NN	Number=Sing	16	conj	_	SpaceAfter=No|start_char=827|end_char=844
 19	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=844|end_char=845
+
 # paragraf = 31
 # text = The data were analyzed using the SAM algorithm with multiple testing correction to identify genes which had statistically significantly changed expression between each stage, and K-means clustering to identify clusters of genes having unique temporal expression profiles.
 # sent_id = 0
@@ -6551,6 +6582,7 @@
 15	GOMiner	GOMiner	PROPN	NNP	Number=Sing	16	compound	_	start_char=490|end_char=497
 16	software	software	NOUN	NN	Number=Sing	11	conj	_	SpaceAfter=No|start_char=498|end_char=506
 17	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=506|end_char=507
+
 # paragraf = 32
 # text = Action potential (AP) recordings from single cells were done using the whole-cell patch-clamp technique.
 # sent_id = 0
@@ -7032,6 +7064,7 @@
 6	Methods	method	NOUN	NNS	Number=Plur	2	obl	_	SpaceAfter=No|start_char=1967|end_char=1974
 7	)	)	PUNCT	-RRB-	_	2	punct	_	SpaceAfter=No|start_char=1974|end_char=1975
 8	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=1975|end_char=1976
+
 # paragraf = 33
 # text = A spectrofluorometric method with Fura-2/AM as the Ca 2+ indicator was used for measuring [Ca 2+ ] i. FLV- or hESC-CMs were incubated with 5 µM Fura-2/AM and 0.2% pluronic F-127 for 30 min at 37°C. Fluorescent signals obtained upon excitation at 340 nm (F340) and 380 nm (F380) were recorded from cells perfused with Tyrode solution containing (mM): 140 NaCl, 5.0 KCl, 1.0 CaCl 2, 1.0 MaCl 2, 10.0 glucose and 10 HEPES (pH 7.4) unless otherwise indicated.
 # sent_id = 0
@@ -7243,6 +7276,7 @@
 28	SR	SR	NOUN	NN	Number=Sing	29	compound	_	start_char=864|end_char=866
 29	content	content	NOUN	NN	Number=Sing	24	obj	_	SpaceAfter=No|start_char=867|end_char=874
 30	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=874|end_char=875
+
 # paragraf = 34
 # text = Reverse transcription polymerase chain reaction (RT-PCR) was used to compare the expression of embryonic markers (Oct4, NANOG, Rex1), cardiac transcription factors (Nkx2.5, MEF2C), ventricular specific proteins (αMHC, ANF), and Fluc reporter gene between control non-transduced hES and Fluc+/eGFP+ hESCs.
 # sent_id = 0
@@ -7422,6 +7456,7 @@
 32	CA	CA	PROPN	NNP	Number=Sing	30	nmod:unmarked	_	SpaceAfter=No|start_char=824|end_char=826
 33	)	)	PUNCT	-RRB-	_	28	punct	_	SpaceAfter=No|start_char=826|end_char=827
 34	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=827|end_char=828
+
 # paragraf = 35
 # text = A total of 50 adult female SCID Beige mice (Charles River Laboratories) weighing 20–25 gm (8 weeks old) were used.
 # sent_id = 0
@@ -7772,6 +7807,7 @@
 8	humidified	humidify	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	9	amod	_	start_char=1562|end_char=1572
 9	chamber	chamber	NOUN	NN	Number=Sing	3	obl	_	SpaceAfter=No|start_char=1573|end_char=1580
 10	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1580|end_char=1581
+
 # paragraf = 36
 # text = Cardiac BLI was performed by an independent, blinded operator using the Xenogen In Vivo Imaging System.
 # sent_id = 0
@@ -7930,6 +7966,7 @@
 20	sr	sr	NOUN	NN	Number=Sing	17	nmod	_	SpaceAfter=No|start_char=774|end_char=776
 21	)	)	PUNCT	-RRB-	_	17	punct	_	SpaceAfter=No|start_char=776|end_char=777
 22	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=777|end_char=778
+
 # paragraf = 37
 # text = Echocardiography was performed by an independent, blinded operator using the Siemens-Acuson Sequioa C512 system equipped with a multi-frequency (8–14 MHz) 15L8 transducer.
 # sent_id = 0
@@ -8120,6 +8157,7 @@
 37	/	/	SYM	SYM	_	38	cc	_	SpaceAfter=No|start_char=878|end_char=879
 38	LVEDD	LVEDD	NOUN	NN	Number=Sing	35	conj	_	SpaceAfter=No|start_char=879|end_char=884
 39	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=884|end_char=885
+
 # paragraf = 38
 # text = To confirm their undifferentiated state, cultured hESCs were plated onto 8 chamber slides and fixed with acetone on ice for 20 minutes, then stained for immunofluorescence with the appropriate antibodies.
 # sent_id = 0
@@ -8231,6 +8269,7 @@
 34	MN	MN	PROPN	NNP	Number=Sing	30	nmod:unmarked	_	SpaceAfter=No|start_char=592|end_char=594
 35	)	)	PUNCT	-RRB-	_	30	punct	_	SpaceAfter=No|start_char=594|end_char=595
 36	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=595|end_char=596
+
 # paragraf = 39
 # text = Unless otherwise noted, non-microarray data are presented as mean±S.D. Data were compared using standard or repeated measures, using ANOVA where appropriate.
 # sent_id = 0

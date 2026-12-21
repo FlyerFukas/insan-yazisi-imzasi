@@ -2,3 +2,11 @@ araclar/
 .venv/
 derlem/ham/
 __pycache__/
+# Telifli tam metinler depoya girmez (yalnız CC-BY PLOS metinleri girer).
+# Geri kurmak için: 01_topla.py (indir) ya da 01c_hamdan_kur.py (ham sayfadan) + 01b_temizle.py
+derlem/metin/*
+!derlem/metin/*_plos_*
+derlem/metin_ozgun/*
+!derlem/metin_ozgun/*_plos_*
+ciktilar/agaclar/*
+!ciktilar/agaclar/*_plos_*

@@ -93,6 +93,7 @@
 41	vice	vice	ADV	RB	_	42	advmod	_	start_char=548|end_char=552
 42	versa	versa	ADV	RB	_	39	conj	_	SpaceAfter=No|start_char=553|end_char=558
 43	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=558|end_char=559
+
 # paragraf = 1
 # text = A paradox emerges by assuming that sexual reproduction increases the Darwinian fitness of a population.
 # sent_id = 0
@@ -235,6 +236,7 @@
 15	Darwinian	Darwinian	ADJ	JJ	Degree=Pos	16	amod	_	start_char=668|end_char=677
 16	fitness	fitness	NOUN	NN	Number=Sing	13	obj	_	SpaceAfter=No|start_char=678|end_char=685
 17	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=685|end_char=686
+
 # paragraf = 2
 # text = The advantages of sexual reproduction stem from quite various roots.
 # sent_id = 0
@@ -322,6 +324,7 @@
 18	,	,	PUNCT	,	_	17	punct	_	SpaceAfter=No|start_char=436|end_char=437
 19	)	)	PUNCT	-RRB-	_	17	punct	_	SpaceAfter=No|start_char=437|end_char=438
 20	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=438|end_char=439
+
 # paragraf = 3
 # text = Quantitative comparison between costs and advantages of sex can lead to counterintuitive results.
 # sent_id = 0
@@ -413,6 +416,7 @@
 18	,	,	PUNCT	,	_	17	punct	_	start_char=494|end_char=495
 19	species	species	NOUN	NN	Number=Plur	11	nmod	_	SpaceAfter=No|start_char=496|end_char=503
 20	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=503|end_char=504
+
 # paragraf = 4
 # text = The paradox of sex can be solved either by presenting a strong and ubiquitous advantage for sex applicable to all sexual species or by showing how it can evolve despite the reduction to the Darwinian fitness.
 # sent_id = 0
@@ -583,6 +587,7 @@
 26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	_	start_char=902|end_char=905
 27	environment	environment	NOUN	NN	Number=Sing	16	nmod	_	SpaceAfter=No|start_char=906|end_char=917
 28	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=917|end_char=918
+
 # paragraf = 5
 # text = Our proposal for evolution of sex is analogous to evolution of social phenomena, such as cooperation (for a recent review see and references therein).
 # sent_id = 0
@@ -708,6 +713,7 @@
 19	's	's	PART	POS	_	18	case	_	start_char=661|end_char=663
 20	Dilemma	Dilemma	PROPN	NNP	Number=Sing	16	nmod	_	SpaceAfter=No|start_char=664|end_char=671
 21	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=671|end_char=672
+
 # paragraf = 6
 # text = To discuss the emergence and maintenance of sex, we assume its onset in the development of assortative interactions between complementary sexes, as a consequence of evolving abilities to sense the sexual distribution of the near environment and to optimize the individual's state correspondingly,.
 # sent_id = 0
@@ -804,6 +810,7 @@
 39	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	40	nmod:poss	_	start_char=502|end_char=507
 40	environment	environment	NOUN	NN	Number=Sing	37	nmod	_	SpaceAfter=No|start_char=508|end_char=519
 41	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=519|end_char=520
+
 # paragraf = 7
 # text = Consider a population composed of organisms possessing either of two sexes F or M.
 # sent_id = 0
@@ -920,6 +927,7 @@
 39	F	F	PROPN	NNP	Number=Sing	40	compound	_	start_char=521|end_char=522
 40	environment	environment	NOUN	NN	Number=Sing	32	obl	_	SpaceAfter=No|start_char=523|end_char=534
 41	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=534|end_char=535
+
 # paragraf = 8
 # text = The development of sexual reproduction is governed by its evolutionary payoffs of sex p in environment of sex q:
 # sent_id = 0
@@ -1118,6 +1126,7 @@
 15	host	host	NOUN	NN	Number=Sing	16	compound	_	start_char=994|end_char=998
 16	phenotype	phenotype	NOUN	NN	Number=Sing	13	obj	_	SpaceAfter=No|start_char=999|end_char=1008
 17	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1008|end_char=1009
+
 # paragraf = 9
 # text = The evolutionary stable state of a population is determined by the values of the payoffs.
 # sent_id = 0
@@ -1242,6 +1251,7 @@
 19	of	of	ADP	IN	_	20	case	_	start_char=557|end_char=559
 20	sex	sex	NOUN	NN	Number=Sing	18	nmod	_	SpaceAfter=No|start_char=560|end_char=563
 21	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=563|end_char=564
+
 # paragraf = 10
 # text = In natural populations, the cost of sex is where δ indicates deviations from the exact two-fold value.
 # sent_id = 0
@@ -1350,6 +1360,7 @@
 27	sexual	sexual	ADJ	JJ	Degree=Pos	28	amod	_	start_char=452|end_char=458
 28	species	species	NOUN	NNS	Number=Plur	24	nmod	_	SpaceAfter=No|start_char=459|end_char=466
 29	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=466|end_char=467
+
 # paragraf = 11
 # text = In this model a phenotype of an individual h is described by its conditional probabilities to possess sex i in environment of sex j.
 # sent_id = 0
@@ -1453,6 +1464,7 @@
 18	determining	determine	NOUN	NN	Number=Sing	19	compound	_	start_char=504|end_char=515
 19	mechanisms	mechanism	NOUN	NNS	Number=Plur	14	nmod	_	SpaceAfter=No|start_char=516|end_char=526
 20	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=526|end_char=527
+
 # paragraf = 12
 # text = To determine whether a population composed of identical individuals is sexual or asexual, as well as to evaluate its Darwinian fitness, one should determine the corresponding unconditional probabilities to possess sex p in environment q.
 # sent_id = 0
@@ -1593,6 +1605,7 @@
 9	through	through	ADP	IN	_	10	case	_	start_char=749|end_char=756
 10	only	only	ADV	RB	_	5	obl	_	SpaceAfter=No|start_char=757|end_char=761
 11	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=761|end_char=762
+
 # paragraf = 13
 # text = A population is sexual when it is composed of individuals with phenotype.
 # sent_id = 0
@@ -1695,6 +1708,7 @@
 11	see	see	VERB	VB	Mood=Imp|VerbForm=Fin	4	parataxis	_	SpaceAfter=No|start_char=453|end_char=456
 12	)	)	PUNCT	-RRB-	_	11	punct	_	SpaceAfter=No|start_char=456|end_char=457
 13	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=457|end_char=458
+
 # paragraf = 14
 # text = The evolutionary stability of sex as a function of its cost is presented in (for derivation see “Evolutionary stability of sex”).
 # sent_id = 0
@@ -1845,6 +1859,7 @@
 15	payoff	payoff	NOUN	NN	Number=Sing	16	compound	_	start_char=600|end_char=606
 16	space	space	NOUN	NN	Number=Sing	12	nmod	_	SpaceAfter=No|start_char=607|end_char=612
 17	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=612|end_char=613
+
 # paragraf = 15
 # text = Sexual populations can be evolutionary stable at up to a two-fold cost, see.
 # sent_id = 0
@@ -2045,6 +2060,7 @@
 37	remains	remain	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	start_char=939|end_char=946
 38	unchanged	unchanged	ADJ	JJ	Degree=Pos	37	xcomp	_	SpaceAfter=No|start_char=947|end_char=956
 39	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=956|end_char=957
+
 # paragraf = 16
 # text = The maintenance of sexual reproduction, despite a more beneficial parthenogenesis, may be explained briefly as follows.
 # sent_id = 0
@@ -2127,6 +2143,7 @@
 28	to	to	ADP	IN	_	29	case	_	start_char=411|end_char=413
 29	M	M	NOUN	NN	Number=Sing	24	obl	_	SpaceAfter=No|start_char=414|end_char=415
 30	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=415|end_char=416
+
 # paragraf = 17
 # text = Three and more sexes can not be evolutionary stable.
 # sent_id = 0
@@ -2335,6 +2352,7 @@
 52	”	"	PUNCT	''	_	46	punct	_	SpaceAfter=No|start_char=1072|end_char=1073
 53	)	)	PUNCT	-RRB-	_	36	punct	_	SpaceAfter=No|start_char=1073|end_char=1074
 54	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1074|end_char=1075
+
 # paragraf = 18
 # text = An experimental verification of the presented results seems to be possible following the approach of a recent experimental work.
 # sent_id = 0
@@ -2453,6 +2471,7 @@
 44	M	M	PROPN	NNP	Number=Sing	42	nmod	_	SpaceAfter=No|start_char=556|end_char=557
 45	)	)	PUNCT	-RRB-	_	30	punct	_	SpaceAfter=No|start_char=557|end_char=558
 46	.	.	PUNCT	.	_	18	punct	_	SpaceAfter=No|start_char=558|end_char=559
+
 # paragraf = 19
 # text = This work suggests a rationale for maintenance of sex, providing a universally applicable reason for overcoming the two-fold cost of sex barrier.
 # sent_id = 0
@@ -2572,6 +2591,7 @@
 30	and	and	CCONJ	CC	_	31	cc	_	start_char=636|end_char=639
 31	intelligence	intelligence	NOUN	NN	Number=Sing	29	conj	_	SpaceAfter=No|start_char=640|end_char=652
 32	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=652|end_char=653
+
 # paragraf = 20
 # text = Consider a population composed of a host h, characterized by that is challenged by a mutant m, characterized by.
 # sent_id = 0
@@ -2624,6 +2644,7 @@
 22	of	of	ADP	IN	_	24	case	_	start_char=231|end_char=233
 23	individual	individual	ADJ	JJ	Degree=Pos	24	amod	_	start_char=234|end_char=244
 24	k.	k.	NOUN	NN	Number=Sing	21	nmod	_	SpaceAfter=No|start_char=245|end_char=247
+
 # paragraf = 21
 # text = The fitness is determined by the individual probabilities to possess sex p in environment q, and by the corresponding payoffs: Following eqs. (4) and (6): and where (6) is defined solely by the host's values of since we assume that the amount of mutants is small.
 # sent_id = 0
@@ -2685,6 +2706,7 @@
 55	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	56	cop	_	start_char=254|end_char=256
 56	small	small	ADJ	JJ	Degree=Pos	49	ccomp	_	SpaceAfter=No|start_char=257|end_char=262
 57	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=262|end_char=263
+
 # paragraf = 22
 # text = Following eqs. (11), (12) and (7), the condition for evolutionary stability (9) becomes:
 # sent_id = 0
@@ -2747,6 +2769,7 @@
 30	see	see	VERB	VB	Mood=Imp|VerbForm=Fin	3	parataxis	_	SpaceAfter=No|start_char=270|end_char=273
 31	)	)	PUNCT	-RRB-	_	30	punct	_	SpaceAfter=No|start_char=273|end_char=274
 32	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=274|end_char=275
+
 # paragraf = 23
 # text = According to (13), a sexual population is evolutionary stable for and.
 # sent_id = 0
@@ -2852,6 +2875,7 @@
 23	proof	proof	NOUN	NN	Number=Sing	10	obl	_	SpaceAfter=No|start_char=461|end_char=466
 24	)	)	PUNCT	-RRB-	_	10	punct	_	SpaceAfter=No|start_char=466|end_char=467
 25	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=467|end_char=468
+
 # paragraf = 24
 # text = Reduction of the payoff table: to its two parameters form (7) requires two transformations: and Consequently, the parameters b and c in (7) are:
 # sent_id = 0
@@ -2887,6 +2911,7 @@
 30	)	)	PUNCT	-RRB-	_	29	punct	_	start_char=138|end_char=139
 31	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	conj	_	SpaceAfter=No|start_char=140|end_char=143
 32	:	:	PUNCT	:	_	1	punct	_	SpaceAfter=No|start_char=143|end_char=144
+
 # paragraf = 25
 # text = The transformations (15) and (15) do not affect the stability condition (9).
 # sent_id = 0
@@ -2926,6 +2951,7 @@
 12	:	:	PUNCT	:	_	13	punct	_	start_char=114|end_char=115
 13	where	where	ADV	WRB	PronType=Int	11	xcomp	_	SpaceAfter=No|start_char=116|end_char=121
 14	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=121|end_char=122
+
 # paragraf = 26
 # text = Applying the first transformation (15) to (18) results in:
 # sent_id = 0
@@ -2978,6 +3004,7 @@
 10	)	)	PUNCT	-RRB-	_	9	punct	_	start_char=181|end_char=182
 11	into	into	ADP	IN	_	7	advmod	_	SpaceAfter=No|start_char=183|end_char=187
 12	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=187|end_char=188
+
 # paragraf = 27
 # text = Expressions for cost of sex (8) and the ratio of fitness in asexual and sexual population are identical only in case.
 # sent_id = 0
@@ -3031,6 +3058,7 @@
 11	of	of	ADP	IN	_	12	case	_	start_char=203|end_char=205
 12	sex	sex	NOUN	NN	Number=Sing	10	nmod	_	SpaceAfter=No|start_char=206|end_char=209
 13	:	:	PUNCT	:	_	8	punct	_	SpaceAfter=No|start_char=209|end_char=210
+
 # paragraf = 28
 # text = In case of a population with more than two sexes, the corresponding values of are fractional and located on the edges (rather than nodes) of the phenotype space(see).
 # sent_id = 0
@@ -3197,6 +3225,7 @@
 17	evolutionary	evolutionary	ADJ	JJ	Degree=Pos	18	amod	_	start_char=719|end_char=731
 18	stability	stability	NOUN	NN	Number=Sing	12	nmod	_	SpaceAfter=No|start_char=732|end_char=741
 19	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=741|end_char=742
+
 # paragraf = 29
 # text = A rigorous proof is as follows.
 # sent_id = 0
@@ -3298,6 +3327,7 @@
 26	j	j	NOUN	NN	Number=Sing	23	obl	_	SpaceAfter=No|start_char=413|end_char=414
 27	)	)	PUNCT	-RRB-	_	23	punct	_	SpaceAfter=No|start_char=414|end_char=415
 28	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=415|end_char=416
+
 # paragraf = 30
 # text = In the evolutionary game theory, the payoffs (7) are separated into standard model games.
 # sent_id = 0

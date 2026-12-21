@@ -20,20 +20,29 @@ söylüyoruz.
 | EN | Joel Spolsky | deneme | 10 | 2001-2008 |
 | EN | PLOS ONE | akademik | 12 | 2008-2009 |
 
-Künye: `derlem/katalog.csv`. Düz metin: `derlem/metin/`. Temizlik öncesi metin:
-`derlem/metin_ozgun/`. Ham HTML depoya girmez (`derlem/ham/`, yerel). Metinlerin telif
-hakkı sahiplerine aittir; burada yalnız ölçüm amacıyla yerel olarak tutulur. Yalnız PLOS
-ONE metinleri CC-BY lisanslıdır. Depoyu herkese açmadan önce `derlem/metin*`
-klasörlerini `.gitignore`'a ekleyin, katalog ve ölçüler yeterlidir.
+Künye (kaynak URL, yazar, tarih, tür): `derlem/katalog.csv`. Bianet, BBC, Paul Graham ve
+Joel Spolsky metinlerinin telif hakkı sahiplerine aittir; bu yüzden tam metinleri ve cümleyi
+aynen içeren `.conllu` ağaçları depoda **yoktur**. Depoda yalnız CC-BY lisanslı PLOS ONE
+metinleri ve bütün metinlerin sayısal ölçüleri (`ciktilar/*.csv`, `imza/*.json`) bulunur.
+Derlemi yerelde aynen geri kurmak için:
+
+```
+.venv\Scripts\python cozumleme\01_topla.py        # sayfaları künyedeki URL'lerden indirir
+.venv\Scripts\python cozumleme\01c_hamdan_kur.py  # ham sayfadan düz metni çıkarır
+.venv\Scripts\python cozumleme\01b_temizle.py     # temizler
+```
 
 ## Aşamalar
 
 ```
 cozumleme/01_topla.py      derlemi indir (Bianet, Paul Graham, Joel, BBC, PLOS API)
 cozumleme/01b_temizle.py   kazıma artıklarını temizle, türleri düzelt
+cozumleme/01c_hamdan_kur.py düz metni internete gitmeden ham sayfadan yeniden kur
 cozumleme/02_cozumle.py    Stanza bağımlılık çözümlemesi; cümle/paragraf/belge ölçüleri
 cozumleme/03_imza.py       dağılımlar, cümle iskeletleri, ritim, biçimbilim -> imza/imza_<dil>.json
 cozumleme/04_denetle.py    yeni metni imzaya göre denetle
+cozumleme/05_rapor.py      Word raporu
+cozumleme/06_dogrula.py    birini dışarıda bırak doğrulaması
 ```
 
 Kurulum (Python 3.11):

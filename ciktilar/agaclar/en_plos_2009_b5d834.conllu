@@ -182,6 +182,7 @@
 23	treatment	treatment	NOUN	NN	Number=Sing	17	conj	_	start_char=871|end_char=880
 24	etc.	etc.	NOUN	FW	Abbr=Yes|Number=Plur	17	conj	_	SpaceAfter=No|start_char=881|end_char=885
 25	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=885|end_char=886
+
 # paragraf = 1
 # text = Interferon regulatory factors are DNA-binding proteins, which are known to control interferon (IFN) gene expression.
 # sent_id = 0
@@ -451,6 +452,7 @@
 20	kip1	kip1	NOUN	NN	Number=Sing	14	appos	_	SpaceAfter=No|start_char=1245|end_char=1249
 21	,	,	PUNCT	,	_	20	punct	_	SpaceAfter=No|start_char=1249|end_char=1250
 22	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1250|end_char=1251
+
 # paragraf = 2
 # text = We have partially mapped the secondary structure of the IRF2 5′UTR using various enzymatic and chemical modification probes.
 # sent_id = 0
@@ -763,6 +765,7 @@
 37	translation	translation	NOUN	NN	Number=Sing	38	compound	_	start_char=1520|end_char=1531
 38	initiation	initiation	NOUN	NN	Number=Sing	36	obj	_	SpaceAfter=No|start_char=1532|end_char=1542
 39	.	.	PUNCT	.	_	2	punct	_	SpaceAfter=No|start_char=1542|end_char=1543
+
 # paragraf = 3
 # text = Earlier we have shown that the putative secondary structure of IRF2 5′UTR RNA (predicted by using the MFOLD program),.
 # sent_id = 0
@@ -899,6 +902,7 @@
 32	of	of	ADP	IN	_	33	case	_	start_char=686|end_char=688
 33	modification	modification	NOUN	NN	Number=Sing	31	nmod	_	SpaceAfter=No|start_char=689|end_char=701
 34	.	.	PUNCT	.	_	16	punct	_	SpaceAfter=No|start_char=701|end_char=702
+
 # paragraf = 4
 # text = IRF2 monocistronic RNA was generated from the corresponding DNA construct ().
 # sent_id = 0
@@ -1045,6 +1049,7 @@
 18	MFOLD	MFOLD	PROPN	NNP	Number=Sing	19	compound	_	start_char=652|end_char=657
 19	prediction	prediction	NOUN	NN	Number=Sing	16	obj	_	SpaceAfter=No|start_char=658|end_char=668
 20	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=668|end_char=669
+
 # paragraf = 5
 # text = Further, RNase T1 digestion was carried out following primer extension inhibition assay protocol described in.
 # sent_id = 0
@@ -1202,6 +1207,7 @@
 16	IRES	IRES	PROPN	NNP	Number=Sing	17	compound	_	start_char=667|end_char=671
 17	RNA	RNA	PROPN	NNP	Number=Sing	10	nmod	_	SpaceAfter=No|start_char=672|end_char=675
 18	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=675|end_char=676
+
 # paragraf = 6
 # text = In addition, IRF2 IRES RNA was further probed by RNase VI cleavage.
 # sent_id = 0
@@ -1386,6 +1392,7 @@
 20	MFOLD	mfold	NOUN	NN	Number=Sing	21	compound	_	start_char=840|end_char=845
 21	structure	structure	NOUN	NN	Number=Sing	17	obj	_	SpaceAfter=No|start_char=846|end_char=855
 22	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=855|end_char=856
+
 # paragraf = 7
 # text = The binding region of PTB on IRF2 UTR was further analyzed by Toe-printing.
 # sent_id = 0
@@ -1482,6 +1489,7 @@
 32	(	(	PUNCT	-LRB-	_	31	punct	_	SpaceAfter=No|start_char=401|end_char=402
 33	)	)	PUNCT	-RRB-	_	5	punct	_	SpaceAfter=No|start_char=402|end_char=403
 34	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=403|end_char=404
+
 # paragraf = 8
 # text = The nucleotide modifications (by DMS), the pauses corresponding to nuclease (TI and VI) cleavage sites and the toe prints corresponding to PTB binding sites were mapped to MFOLD predicted structure for clarity ().
 # sent_id = 0
@@ -1554,6 +1562,7 @@
 24	′	′	NOUN	NN	Number=Sing	25	compound	_	SpaceAfter=No|start_char=338|end_char=339
 25	UTR	UTR	NOUN	NN	Number=Sing	17	obl	_	SpaceAfter=No|start_char=339|end_char=342
 26	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=342|end_char=343
+
 # paragraf = 9
 # text = The toe-printing data showed that the contact points of PTB are predominantly at the 3′ end of the IRF2 5′UTR RNA.
 # sent_id = 0
@@ -1772,6 +1781,7 @@
 46	(	(	PUNCT	-LRB-	_	1	punct	_	SpaceAfter=No|start_char=1022|end_char=1023
 47	)	)	PUNCT	-RRB-	_	18	punct	_	SpaceAfter=No|start_char=1023|end_char=1024
 48	.	.	PUNCT	.	_	1	punct	_	SpaceAfter=No|start_char=1024|end_char=1025
+
 # paragraf = 10
 # text = Since 3′ deletion mutant showed reduced PTB binding, we hypothesized that this might also affect the IRF2-IRES activity.
 # sent_id = 0
@@ -1912,6 +1922,7 @@
 31	(	(	PUNCT	-LRB-	_	3	punct	_	SpaceAfter=No|start_char=697|end_char=698
 32	)	)	PUNCT	-RRB-	_	3	punct	_	SpaceAfter=No|start_char=698|end_char=699
 33	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=699|end_char=700
+
 # paragraf = 11
 # text = To further verify the possible conformational change in the RNA upon protein binding CD spectroscopic studies were performed.
 # sent_id = 0
@@ -2160,6 +2171,7 @@
 24	of	of	ADP	IN	_	25	case	_	start_char=1152|end_char=1154
 25	translation	translation	NOUN	NN	Number=Sing	23	nmod	_	SpaceAfter=No|start_char=1155|end_char=1166
 26	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1166|end_char=1167
+
 # paragraf = 12
 # text = We have also investigated the binding profile of HeLa cell extracts with IRF2 UTR.
 # sent_id = 0
@@ -2478,6 +2490,7 @@
 26	translation	translation	NOUN	NN	Number=Sing	27	compound	_	start_char=1506|end_char=1517
 27	initiation	initiation	NOUN	NN	Number=Sing	25	obj	_	SpaceAfter=No|start_char=1518|end_char=1528
 28	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1528|end_char=1529
+
 # paragraf = 13
 # text = Further we wanted to study the effect of PTB on IRF2 IRES mediated translation initiation complex formation.
 # sent_id = 0
@@ -2647,6 +2660,7 @@
 25	IRF2	IRF2	PROPN	NNP	Number=Sing	26	compound	_	start_char=824|end_char=828
 26	IRES	IRES	NOUN	NN	Number=Sing	16	obl	_	SpaceAfter=No|start_char=829|end_char=833
 27	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=833|end_char=834
+
 # paragraf = 14
 # text = The mechanism of IRES mediated translation in cellular RNA is still not completely understood.
 # sent_id = 0
@@ -2762,6 +2776,7 @@
 39	initiate	initiate	VERB	VB	VerbForm=Inf	36	xcomp	_	start_char=573|end_char=581
 40	translation	translation	NOUN	NN	Number=Sing	39	obj	_	SpaceAfter=No|start_char=582|end_char=593
 41	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=593|end_char=594
+
 # paragraf = 15
 # text = In this paper, we have investigated the interaction of PTB with the IRF2-IRES RNA and studied its importance on its translation initiation.
 # sent_id = 0
@@ -2979,6 +2994,7 @@
 30	IRES	IRES	NOUN	NN	Number=Sing	31	compound	_	start_char=968|end_char=972
 31	activity	activity	NOUN	NN	Number=Sing	27	nmod	_	SpaceAfter=No|start_char=973|end_char=981
 32	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=981|end_char=982
+
 # paragraf = 16
 # text = However recent report suggests that the IRES activity might not completely depend on the overall structure but on different sequence modules that play important role in the ITAF recruitment.
 # sent_id = 0
@@ -3147,6 +3163,7 @@
 40	mIRF2	mIRF2	PROPN	NNP	Number=Sing	41	compound	_	start_char=853|end_char=858
 41	RNA	RNA	NOUN	NN	Number=Sing	37	nmod	_	SpaceAfter=No|start_char=859|end_char=862
 42	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=862|end_char=863
+
 # paragraf = 17
 # text = Nuclease mapping and chemical modifications partly revealed the secondary structure of the IRF2 5′UTR, which largely supports the MFOLD prediction.
 # sent_id = 0
@@ -3468,6 +3485,7 @@
 23	initiation	initiation	NOUN	NN	Number=Sing	24	compound	_	start_char=1678|end_char=1688
 24	complex	complex	NOUN	NN	Number=Sing	18	nmod	_	SpaceAfter=No|start_char=1689|end_char=1696
 25	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=1696|end_char=1697
+
 # paragraf = 18
 # text = Thus we hypothesize that PTB serves as an ITAF which recruits other possible trans -acting factors that could facilitate IRES mode of translation initiation in the IRF2 mRNA.
 # sent_id = 0
@@ -3588,6 +3606,7 @@
 28	stress	stress	NOUN	NN	Number=Sing	29	compound	_	start_char=590|end_char=596
 29	conditions	condition	NOUN	NNS	Number=Plur	23	obl	_	SpaceAfter=No|start_char=597|end_char=607
 30	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=607|end_char=608
+
 # paragraf = 19
 # text = No, an ethics statement is not required for this work.
 # sent_id = 0
@@ -3603,6 +3622,7 @@
 10	this	this	DET	DT	Number=Sing|PronType=Dem	11	det	_	start_char=44|end_char=48
 11	work	work	NOUN	NN	Number=Sing	8	obl	_	SpaceAfter=No|start_char=49|end_char=53
 12	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=53|end_char=54
+
 # paragraf = 20
 # text = The bicistronic constructs containing respective 5′UTR sequences of full length IRF2 (NCBI accession number NM_002199) and 3′ deletion IRF2 (pRΔEIRF2F, pRΔEmIRF2F) were cloned downstream of the landscape of structure derived form the inactive part of ΔEMCV IRES sequence between Renilla luciferase (RLuc) and Firefly luciferase (FLuc) genes, in HindIII and EcoRI sites.
 # sent_id = 0
@@ -3729,6 +3749,7 @@
 35	-	-	PUNCT	HYPH	_	36	punct	_	start_char=669|end_char=670
 36	Fluc	Fluc	PROPN	NNP	Number=Sing	33	flat	_	SpaceAfter=No|start_char=671|end_char=675
 37	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=675|end_char=676
+
 # paragraf = 21
 # text = HeLa S3 cells were maintained in DMEM (Invitrogen) with 10% fetal bovine serum (GIBCO, Invitrogen).
 # sent_id = 0
@@ -3986,6 +4007,7 @@
 12	22	22	NUM	CD	NumForm=Digit|NumType=Card	4	parataxis	_	SpaceAfter=No|start_char=1179|end_char=1181
 13	)	)	PUNCT	-RRB-	_	12	punct	_	SpaceAfter=No|start_char=1181|end_char=1182
 14	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=1182|end_char=1183
+
 # paragraf = 22
 # text = The IRF2 5′UTR and mIRF2 RNA probes were made from IRF2Fluc and mIRF2Luc DNA plasmids respectively linearized with Eco RI and was transcribed by T7 RNA polymerase.
 # sent_id = 0
@@ -4077,6 +4099,7 @@
 53	's	's	PART	POS	_	52	case	_	start_char=434|end_char=436
 54	guidelines	guideline	NOUN	NNS	Number=Plur	33	obl	_	SpaceAfter=No|start_char=437|end_char=447
 55	.	.	PUNCT	.	_	22	punct	_	SpaceAfter=No|start_char=447|end_char=448
+
 # paragraf = 23
 # text = The expression of recombinant PTB (NCBI accession number NM_031990) from PET28a-PTB (a generous gift from Dr. J.G. Patton) was induced by 0.6 mM IPTG in E.coli (BL21 DE3) cells transformed with the expression vector.
 # sent_id = 0
@@ -4154,6 +4177,7 @@
 26	mM	mM	NOUN	NN	Number=Sing	27	compound	_	start_char=353|end_char=355
 27	imidazole	imidazole	NOUN	NN	Number=Sing	23	obl	_	SpaceAfter=No|start_char=356|end_char=365
 28	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=365|end_char=366
+
 # paragraf = 24
 # text = 10 µg of in vitro transcribed IRF2 bicistronic RNAs were denatured at 65 °C for 10 minutes and then cooled slowly to room temperature.
 # sent_id = 0
@@ -4540,6 +4564,7 @@
 44	mentioned	mention	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	42	advcl	_	start_char=1690|end_char=1699
 45	before	before	ADV	RB	_	44	advmod	_	SpaceAfter=No|start_char=1700|end_char=1706
 46	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=1706|end_char=1707
+
 # paragraf = 25
 # text = Increasing concentration of purified his-tagged PTB protein (500 and 800 ng) was incubated with 5 pmoles of in vitro transcribed RNA corresponding to the IRF2 bicistronic RNA (derived from the construct pRIRF2F) and binding reaction was performed in a final volume of 20 µl at 30°C for 20 minutes.
 # sent_id = 0
@@ -4709,6 +4734,7 @@
 35	denaturing	denature	NOUN	NN	Number=Sing	36	compound	_	start_char=781|end_char=791
 36	gel	gel	NOUN	NN	Number=Sing	9	obl	_	SpaceAfter=No|start_char=792|end_char=795
 37	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=795|end_char=796
+
 # paragraf = 26
 # text = Measurements of CD spectra were performed with a Jasco J-715 spectropolarimeter.
 # sent_id = 0
@@ -4807,6 +4833,7 @@
 33	BSA	BSA	PROPN	NNP	Number=Sing	31	appos	_	SpaceAfter=No|start_char=340|end_char=343
 34	)	)	PUNCT	-RRB-	_	33	punct	_	SpaceAfter=No|start_char=343|end_char=344
 35	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=344|end_char=345
+
 # paragraf = 27
 # text = RNA binding and UV crosslinking experiment was carried out following the details described earlier (5).
 # sent_id = 0
@@ -4897,6 +4924,7 @@
 18	phosphorimaging	phosphorimaging	NOUN	NN	Number=Sing	19	compound	_	start_char=393|end_char=408
 19	analysis	analysis	NOUN	NN	Number=Sing	16	obl:agent	_	SpaceAfter=No|start_char=409|end_char=417
 20	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=417|end_char=418
+
 # paragraf = 28
 # text = Protein concentration of the S10 extract prepared from HeLa cells were assayed by Bradford (Bio-Rad).
 # sent_id = 0
@@ -5024,6 +5052,7 @@
 16	Antibodies	Antibody	PROPN	NNPS	Number=Plur	13	appos	_	SpaceAfter=No|start_char=617|end_char=627
 17	)	)	PUNCT	-RRB-	_	16	punct	_	SpaceAfter=No|start_char=627|end_char=628
 18	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=628|end_char=629
+
 # paragraf = 29
 # text = IRF2 UTR RNA was labeled with 32 P UTP and the 25 µl reactions containing 17.5 µl RRL (Promega), 1.5 µl of amino acid mix (Promega) and PTB was supplemented as indicated in the figure legends.
 # sent_id = 0
@@ -5200,6 +5229,7 @@
 13	fraction	fraction	NOUN	NN	Number=Sing	14	compound	_	start_char=722|end_char=730
 14	number	number	NOUN	NN	Number=Sing	10	obl	_	SpaceAfter=No|start_char=731|end_char=737
 15	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=737|end_char=738
+
 # paragraf = 30
 # text = We gratefully acknowledge members of our laboratory for their help and suggestions.
 # sent_id = 0

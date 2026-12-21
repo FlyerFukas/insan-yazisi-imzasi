@@ -94,6 +94,7 @@
 38	healthy	healthy	ADJ	JJ	Degree=Pos	39	amod	_	start_char=512|end_char=519
 39	animals	animal	NOUN	NNS	Number=Plur	36	nmod	_	SpaceAfter=No|start_char=520|end_char=527
 40	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=527|end_char=528
+
 # paragraf = 1
 # text = The morphological and functional integrity of synapses, and in particular of post-synaptic sites, requires the proper organization of the post-synaptic density (PSD), a network of scaffold proteins and enzymes located in dendritic spines.
 # sent_id = 0
@@ -350,6 +351,7 @@
 29	glutamate	glutamate	NOUN	NN	Number=Sing	30	compound	_	start_char=1225|end_char=1234
 30	receptors	receptor	NOUN	NNS	Number=Plur	21	obl	_	SpaceAfter=No|start_char=1235|end_char=1244
 31	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=1244|end_char=1245
+
 # paragraf = 2
 # text = Evidence supporting the hypothesis that disassembly of the PSD may be an early event in Aβ-induced synaptic dysfunction includes the observation that Aβ oligomers induce the proteasomal degradation of a major post-synaptic density protein (PSD-95), followed by endocytosis of NMDA and AMPA receptors,.
 # sent_id = 0
@@ -534,6 +536,7 @@
 20	Shank	shank	NOUN	NN	Number=Sing	21	compound	_	start_char=937|end_char=942
 21	levels	level	NOUN	NNS	Number=Plur	18	conj	_	SpaceAfter=No|start_char=943|end_char=949
 22	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=949|end_char=950
+
 # paragraf = 3
 # text = Aβ 1–40 (American Peptides, Sunnyvale, CA) was prepared as previously described to yield predominantly low N-oligomers (mainly monomeric to tetrameric) –.
 # sent_id = 0
@@ -693,6 +696,7 @@
 79	CA	CA	PROPN	NNP	Number=Sing	76	nmod:unmarked	_	SpaceAfter=No|start_char=705|end_char=707
 80	)	)	PUNCT	-RRB-	_	76	punct	_	SpaceAfter=No|start_char=707|end_char=708
 81	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=708|end_char=709
+
 # paragraf = 4
 # text = Trypsin-dissociated primary cell cultures were prepared from frontal cortical tissue from 4-day-old (P4) Wistar rats (Charles River, Sulzfeld, Germany), using a previously described method,.
 # sent_id = 0
@@ -810,6 +814,7 @@
 28	before	before	ADP	IN	_	29	case	_	start_char=467|end_char=473
 29	treatments	treatment	NOUN	NNS	Number=Plur	8	obl	_	SpaceAfter=No|start_char=474|end_char=484
 30	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=484|end_char=485
+
 # paragraf = 5
 # text = Neurons were grown on Permanox slides (LabTek, Nalgene, Naperville, IL) at 600 cells/mm 2 and used after DIV 10–13.
 # sent_id = 0
@@ -1077,6 +1082,7 @@
 39	94	94	NUM	CD	NumForm=Digit|NumType=Card	38	obj	_	SpaceAfter=No|start_char=1192|end_char=1194
 40	)	)	PUNCT	-RRB-	_	25	punct	_	SpaceAfter=No|start_char=1194|end_char=1195
 41	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=1195|end_char=1196
+
 # paragraf = 6
 # text = Cells were lysed, electrophoresed (6% or 12% acrylamide gels) and blotted on nitrocellulose membranes as previously described.
 # sent_id = 0
@@ -1289,6 +1295,7 @@
 22	each	each	DET	DT	PronType=Tot	23	det	_	start_char=1084|end_char=1088
 23	run	run	NOUN	NN	Number=Sing	20	obl	_	SpaceAfter=No|start_char=1089|end_char=1092
 24	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=1092|end_char=1093
+
 # paragraf = 7
 # text = Cells were fixed and blocked as previously described before overnight incubation (4°C) with anti-Homer1b/c (1∶500; Santa Cruz), anti-Shank1 (1∶200) or anti pan-Shank (1∶400) (both kind gifts of M. Sheng) and subsequent incubation with Alexa-488 conjugated goat anti-rabbit IgG (1∶500; Molecular Probes, Eugene, OR).
 # sent_id = 0
@@ -1600,6 +1607,7 @@
 16	CA	CA	PROPN	NNP	Number=Sing	12	nmod:unmarked	_	SpaceAfter=No|start_char=1338|end_char=1340
 17	)	)	PUNCT	-RRB-	_	12	punct	_	SpaceAfter=No|start_char=1340|end_char=1341
 18	.	.	PUNCT	.	_	7	punct	_	SpaceAfter=No|start_char=1341|end_char=1342
+
 # paragraf = 8
 # text = Optical section images and stacks of images from fluorescence-labelled cells were obtained using a confocal laser scanning microscope (LSM 510; Carl Zeiss, Jena, Germany) equipped with a plan-apochromat 63×/1.2 water lens, and where 1 pixel corresponded to 0.1 µm 2.
 # sent_id = 0
@@ -2079,6 +2087,7 @@
 41	600	600	NUM	CD	NumForm=Digit|NumType=Card	39	nmod	_	SpaceAfter=No|start_char=2370|end_char=2373
 42	)	)	PUNCT	-RRB-	_	38	punct	_	SpaceAfter=No|start_char=2373|end_char=2374
 43	.	.	PUNCT	.	_	15	punct	_	SpaceAfter=No|start_char=2374|end_char=2375
+
 # paragraf = 9
 # text = The fluorescence intensity of p-PKB, p-ERK and p-RSK was calculated using single optical sections 1 µm thick (full-width, half-maximum); regions of interest were traced in synaptophysin-positive cell bodies.
 # sent_id = 0
@@ -2166,6 +2175,7 @@
 18	each	each	DET	DT	PronType=Tot	19	det	_	start_char=398|end_char=402
 19	spot	spot	NOUN	NN	Number=Sing	11	nmod	_	SpaceAfter=No|start_char=403|end_char=407
 20	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=407|end_char=408
+
 # paragraf = 10
 # text = Statistical analysis:
 # sent_id = 0
@@ -2234,6 +2244,7 @@
 24	of	of	ADP	IN	_	25	case	_	start_char=282|end_char=284
 25	significance	significance	NOUN	NN	Number=Sing	23	nmod	_	SpaceAfter=No|start_char=285|end_char=297
 26	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=297|end_char=298
+
 # paragraf = 11
 # text = The PSD, a prominent feature of excitatory post-synaptic sites, can be visualized by transmission electron microscopy as an electron-dense thickening of the post-synaptic membrane.
 # sent_id = 0
@@ -2400,6 +2411,7 @@
 78	nm	nm	NOUN	NNS	Number=Plur	73	appos	_	SpaceAfter=No|start_char=761|end_char=763
 79	)	)	PUNCT	-RRB-	_	78	punct	_	SpaceAfter=No|start_char=763|end_char=764
 80	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=764|end_char=765
+
 # paragraf = 12
 # text = Since Homer1b and Shank1 are major structural constituents of the PSD, the influence of Aβ on the synaptic pools of these proteins was studied by monitoring the size and distribution of Homer1b and Shank1 clusters at synaptic sites.
 # sent_id = 0
@@ -2565,6 +2577,7 @@
 37	1	1	NUM	CD	NumForm=Digit|NumType=Card	38	nummod	_	start_char=842|end_char=843
 38	µM	p.m.	NOUN	NN	Number=Sing	35	nmod	_	SpaceAfter=No|start_char=844|end_char=846
 39	.	.	PUNCT	.	_	10	punct	_	SpaceAfter=No|start_char=846|end_char=847
+
 # paragraf = 13
 # text = Exposure of neurons to Aβ (1 µM, 1 h) resulted in a significant decrease in Homer1b cluster size (64.9±5.9% vs. 100±7% in controls, p<0.05;) and a marked leftward shift in cluster size distribution ().
 # sent_id = 0
@@ -2718,6 +2731,7 @@
 69	(	(	PUNCT	-LRB-	_	68	punct	_	SpaceAfter=No|start_char=602|end_char=603
 70	)	)	PUNCT	-RRB-	_	62	punct	_	SpaceAfter=No|start_char=603|end_char=604
 71	.	.	PUNCT	.	_	12	punct	_	SpaceAfter=No|start_char=604|end_char=605
+
 # paragraf = 14
 # text = Exposure of cells to Aβ for 1 h resulted in a significant reduction of Shank1 cluster size (77.6±9.4% of controls, p<0.05;) and a leftward shift in the Shank1 cluster size distribution curve ().
 # sent_id = 0
@@ -2875,6 +2889,7 @@
 71	(	(	PUNCT	-LRB-	_	60	punct	_	SpaceAfter=No|start_char=650|end_char=651
 72	)	)	PUNCT	-RRB-	_	60	punct	_	SpaceAfter=No|start_char=651|end_char=652
 73	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=652|end_char=653
+
 # paragraf = 15
 # text = Synaptic protein abundance and turnover are determined by de novo protein synthesis and proteasome activity; the latter was previously demonstrated to be essential for Aβ-induced degradation of PSD-95.
 # sent_id = 0
@@ -3020,6 +3035,7 @@
 61	shown	show	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	57	parataxis	_	SpaceAfter=No|start_char=683|end_char=688
 62	)	)	PUNCT	-RRB-	_	61	punct	_	SpaceAfter=No|start_char=688|end_char=689
 63	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=689|end_char=690
+
 # paragraf = 16
 # text = In examining the importance of protein synthesis for the manifestation of the Aβ effects on synaptic levels of Homer1b and Shank1, we observed differential dependence of the regulation of these two proteins by Aβ. Specifically, co-application of the protein synthesis inhibitor cycloheximide (CHX, 15 µM) prevented Aβ-induced shrinkage of Homer1b clusters at synaptic sites (), but did not interfere with the ability of Aβ to reduce the size of Shank1 clusters ().
 # sent_id = 0
@@ -3107,6 +3123,7 @@
 82	(	(	PUNCT	-LRB-	_	69	punct	_	SpaceAfter=No|start_char=461|end_char=462
 83	)	)	PUNCT	-RRB-	_	69	punct	_	SpaceAfter=No|start_char=462|end_char=463
 84	.	.	PUNCT	.	_	25	punct	_	SpaceAfter=No|start_char=463|end_char=464
+
 # paragraf = 17
 # text = Previous studies demonstrated the important role of NMDAR activity in the regulation of post-synaptic density scaffold proteins, including PSD95 and Homer1b.
 # sent_id = 0
@@ -3237,6 +3254,7 @@
 35	Supplementary	supplementary	ADJ	JJ	Degree=Pos	17	parataxis	_	SpaceAfter=No|start_char=622|end_char=635
 36	)	)	PUNCT	-RRB-	_	35	punct	_	SpaceAfter=No|start_char=635|end_char=636
 37	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=636|end_char=637
+
 # paragraf = 18
 # text = Earlier work reported the requirement of voltage-dependent calcium channel (VDCC) activity for the modulation of Homer1b clustering by glutamate.
 # sent_id = 0
@@ -3439,6 +3457,7 @@
 22	(	(	PUNCT	-LRB-	_	13	punct	_	SpaceAfter=No|start_char=893|end_char=894
 23	)	)	PUNCT	-RRB-	_	13	punct	_	SpaceAfter=No|start_char=894|end_char=895
 24	.	.	PUNCT	.	_	13	punct	_	SpaceAfter=No|start_char=895|end_char=896
+
 # paragraf = 19
 # text = Having established a crucial role for NMDAR in Aβ-induced remodeling of the PSD, as well as the additional requirement of VDCC in the manifestation of Aβ effects on synaptic Homer1b levels, we next examined the involvement of NMDAR in greater detail.
 # sent_id = 0
@@ -3658,6 +3677,7 @@
 52	of	of	ADP	IN	_	53	case	_	start_char=1049|end_char=1051
 53	Aβ	Aβ	PROPN	NNP	Number=Sing	51	nmod	_	SpaceAfter=No|start_char=1052|end_char=1054
 54	.	.	PUNCT	.	_	21	punct	_	SpaceAfter=No|start_char=1054|end_char=1055
+
 # paragraf = 20
 # text = Several signalling pathways downstream of NMDAR and VDCC may be potentially involved in Aβ-triggered remodelling of the PSD.
 # sent_id = 0
@@ -3877,6 +3897,7 @@
 33	shown	show	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	29	appos	_	SpaceAfter=No|start_char=922|end_char=927
 34	)	)	PUNCT	-RRB-	_	33	punct	_	SpaceAfter=No|start_char=927|end_char=928
 35	.	.	PUNCT	.	_	16	punct	_	SpaceAfter=No|start_char=928|end_char=929
+
 # paragraf = 21
 # text = To examine whether activation of the PI-3K/PKB pathway resulted from activation of NMDAR, VDCC or both, we monitored the intensity of phospho-PKB immunostaining in neurons pre-treated with MK801, (10 µM), verapamil, (50 µM), or vehicle before treatment with soluble Aβ.
 # sent_id = 0
@@ -4053,6 +4074,7 @@
 16	-	-	PUNCT	HYPH	_	15	punct	_	SpaceAfter=No|start_char=750|end_char=751
 17	mediated	mediate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	5	ccomp	_	SpaceAfter=No|start_char=751|end_char=759
 18	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=759|end_char=760
+
 # paragraf = 22
 # text = Since the ERK pathway is known to regulate the interaction of Shank1 with the actin cytoskeleton and ERK signalling ranks prominently among the signalling mechanisms activated by NMDAR, involvement of this pathway in the regulation of Shank1 and Homer1 by Aβ was examined.
 # sent_id = 0
@@ -4349,6 +4371,7 @@
 46	;	;	PUNCT	,	_	43	punct	_	SpaceAfter=No|start_char=1347|end_char=1348
 47	)	)	PUNCT	-RRB-	_	43	punct	_	SpaceAfter=No|start_char=1348|end_char=1349
 48	.	.	PUNCT	.	_	31	punct	_	SpaceAfter=No|start_char=1349|end_char=1350
+
 # paragraf = 23
 # text = Protein phosphatase 2B (PP2B, calcineurin) signalling was recently identified as a mediator of Aβ-induced AMPAR endocytosis and dendritic spine loss.
 # sent_id = 0
@@ -4485,6 +4508,7 @@
 46	shown	show	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	36	parataxis	_	SpaceAfter=No|start_char=564|end_char=569
 47	)	)	PUNCT	-RRB-	_	46	punct	_	SpaceAfter=No|start_char=569|end_char=570
 48	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=570|end_char=571
+
 # paragraf = 24
 # text = Lastly, the involvement of cdk5 (previously shown to mediate Aβ-induced degradation of PSD-95,) and of CaMKII and PKC α/γ (two Ca 2+ -dependent kinases implicated in synaptic physiology) in Aβ-induced Homer1b and Shank1 declustering were ruled out on the basis of results obtained with the cdk5 inhibitor roscovitine (10 µM) (), KN-93 (5 µM) and Gö6893 (5 µM), respectively (Supplementary).
 # sent_id = 0
@@ -4581,6 +4605,7 @@
 91	Supplementary	supplementary	ADJ	JJ	Degree=Pos	82	parataxis	_	SpaceAfter=No|start_char=375|end_char=388
 92	)	)	PUNCT	-RRB-	_	91	punct	_	SpaceAfter=No|start_char=388|end_char=389
 93	.	.	PUNCT	.	_	52	punct	_	SpaceAfter=No|start_char=389|end_char=390
+
 # paragraf = 25
 # text = Since mGluR1 trafficking to the surface relies on interactions with Homer1b,, it was of interest to examine the consequences of Aβ-induced decreases in synaptic levels of Homer1b on mGluR1 localization.
 # sent_id = 0
@@ -4891,6 +4916,7 @@
 45	(	(	PUNCT	-LRB-	_	44	punct	_	SpaceAfter=No|start_char=1405|end_char=1406
 46	)	)	PUNCT	-RRB-	_	44	punct	_	SpaceAfter=No|start_char=1406|end_char=1407
 47	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=1407|end_char=1408
+
 # paragraf = 26
 # text = Oligomeric
 # sent_id = 0
@@ -5026,6 +5052,7 @@
 93	,	,	PUNCT	,	_	5	punct	_	SpaceAfter=No|start_char=700|end_char=701
 94	,	,	PUNCT	,	_	5	punct	_	SpaceAfter=No|start_char=701|end_char=702
 95	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=702|end_char=703
+
 # paragraf = 27
 # text = In the present investigations, Aβ was used at a dose (1 µM) and over a period of time (1 h), conditions that do not favor its aggregation into fibrils –.
 # sent_id = 0
@@ -5191,6 +5218,7 @@
 45	and	and	CCONJ	CC	_	46	cc	_	start_char=771|end_char=774
 46	Shank1	Shank1	PROPN	NNP	Number=Sing	43	conj	_	SpaceAfter=No|start_char=775|end_char=781
 47	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=781|end_char=782
+
 # paragraf = 28
 # text = Interestingly, our investigations show that distinct mechanisms underlie Aβ-triggered loss of synaptic Homer1b and Shank1.
 # sent_id = 0
@@ -5398,6 +5426,7 @@
 44	synaptic	synaptic	ADJ	JJ	Degree=Pos	45	amod	_	start_char=1083|end_char=1091
 45	plasticity	plasticity	NOUN	NN	Number=Sing	42	nmod	_	SpaceAfter=No|start_char=1092|end_char=1102
 46	.	.	PUNCT	.	_	18	punct	_	SpaceAfter=No|start_char=1102|end_char=1103
+
 # paragraf = 29
 # text = Declustering of Homer and Shank, like that of PSD-95, was found to require NMDAR activity (and agonist-induced activation of NMDAR alone was sufficient to mimic the Aβ effect).
 # sent_id = 0
@@ -5579,6 +5608,7 @@
 43	Homer1b	Homer1b	PROPN	NNP	Number=Sing	44	compound	_	start_char=914|end_char=921
 44	clusters	cluster	NOUN	NNS	Number=Plur	41	nmod	_	SpaceAfter=No|start_char=922|end_char=930
 45	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=930|end_char=931
+
 # paragraf = 30
 # text = The PI-3K/mTor signalling pathway, acting downstream of NMDAR, was identified as an important mediator of Aβ-induced Homer1b cluster dispersal (see Supplementary).
 # sent_id = 0
@@ -5782,6 +5812,7 @@
 36	loss	loss	NOUN	NN	Number=Sing	32	conj	_	SpaceAfter=No|start_char=1027|end_char=1031
 37	,	,	PUNCT	,	_	19	punct	_	SpaceAfter=No|start_char=1031|end_char=1032
 38	.	.	PUNCT	.	_	19	punct	_	SpaceAfter=No|start_char=1032|end_char=1033
+
 # paragraf = 31
 # text = Signalling pathways that are distinct from those involved in the regulation of Homer1b declustering were found to mediate NMDAR-triggered dispersal of Shank1 clusters.
 # sent_id = 0
@@ -5906,6 +5937,7 @@
 28	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	start_char=645|end_char=647
 29	high	high	ADJ	JJ	Degree=Pos	0	root	_	SpaceAfter=No|start_char=648|end_char=652
 30	.	.	PUNCT	.	_	29	punct	_	SpaceAfter=No|start_char=652|end_char=653
+
 # paragraf = 32
 # text = Homer1b is known to critically affect the clustering and trafficking of mGluR1 as well as its delivery to the cell surface from where mGluR1 is removed by constitutive and regulated internalisation and degradation, –.
 # sent_id = 0
@@ -6148,6 +6180,7 @@
 24	physiology	physiology	NOUN	NN	Number=Sing	21	nmod	_	start_char=1257|end_char=1267
 25	–	-	PUNCT	:	_	4	punct	_	SpaceAfter=No|start_char=1268|end_char=1269
 26	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=1269|end_char=1270
+
 # paragraf = 33
 # text = In summary, our results suggest that soluble Aβ affects the composition and overall structure of the PSD by triggering its disassembly and, ultimately, synaptic loss.
 # sent_id = 0

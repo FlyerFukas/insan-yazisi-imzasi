@@ -98,6 +98,7 @@
 17	in	in	ADP	IN	_	18	case	_	start_char=492|end_char=494
 18	humans	human	NOUN	NNS	Number=Plur	8	obl	_	SpaceAfter=No|start_char=495|end_char=501
 19	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=501|end_char=502
+
 # paragraf = 1
 # text = Lansdorp and colleagues had examined the telomere length of human chromosomes in cells from different tissues and found that sister chromatid telomere length was similar; however, the distribution of telomere length between chromosomes was not random.
 # sent_id = 0
@@ -210,6 +211,7 @@
 27	arm	arm	NOUN	NN	Number=Sing	28	compound	_	start_char=655|end_char=658
 28	size	size	NOUN	NN	Number=Sing	23	nmod	_	SpaceAfter=No|start_char=659|end_char=663
 29	.	.	PUNCT	.	_	6	punct	_	SpaceAfter=No|start_char=663|end_char=664
+
 # paragraf = 2
 # text = The purpose of this study was to examine telomere length of individual chromosome arms in metaphase cells from cultured lymphocytes of 17 individuals using quantitative fluorescence in situ hybridization (Q-FISH).
 # sent_id = 0
@@ -340,6 +342,7 @@
 33	viewer	viewer	NOUN	NN	Number=Sing	34	compound	_	start_char=698|end_char=704
 34	website	website	NOUN	NN	Number=Sing	25	nmod	_	SpaceAfter=No|start_char=705|end_char=712
 35	.	.	PUNCT	.	_	21	punct	_	SpaceAfter=No|start_char=712|end_char=713
+
 # paragraf = 3
 # text = Subjects for this study were drawn from the Center for Oral Health Research in Appalachia (COHRA), an ongoing cross-sectional oral health etiology study.
 # sent_id = 0
@@ -462,6 +465,7 @@
 38	(	(	PUNCT	-LRB-	_	37	punct	_	SpaceAfter=No|start_char=632|end_char=633
 39	)	)	PUNCT	-RRB-	_	35	punct	_	SpaceAfter=No|start_char=633|end_char=634
 40	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=634|end_char=635
+
 # paragraf = 4
 # text = One ml of blood was added to 7 ml of culture media in a 15 ml sterile conical centrifuge tube and mixed by inversion.
 # sent_id = 0
@@ -683,6 +687,7 @@
 24	of	of	ADP	IN	_	25	case	_	start_char=951|end_char=953
 25	view	view	NOUN	NN	Number=Sing	23	nmod	_	SpaceAfter=No|start_char=954|end_char=958
 26	.	.	PUNCT	.	_	8	punct	_	SpaceAfter=No|start_char=958|end_char=959
+
 # paragraf = 5
 # text = Cells were dropped onto slides, which were then immersed for: 2 min. in Tris Buffered Saline (TBS), 2 min. in 3.7% formaldehyde in 1× TBS, 10 min. in TBS, 10 min. in Pre-Treatment solution (DAKO, Glostrup, Denmark) and 10 min. in TBS.
 # sent_id = 0
@@ -782,6 +787,7 @@
 9	room	room	NOUN	NN	Number=Sing	10	compound	_	start_char=364|end_char=368
 10	temperature	temperature	NOUN	NN	Number=Sing	6	obl	_	SpaceAfter=No|start_char=369|end_char=380
 11	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=380|end_char=381
+
 # paragraf = 6
 # text = Hybridization protocol was followed as provided by the manufacturer (DAKO).
 # sent_id = 0
@@ -984,6 +990,7 @@
 27	mm	mm	NOUN	NNS	Number=Plur	23	parataxis	_	SpaceAfter=No|start_char=834|end_char=836
 28	)	)	PUNCT	-RRB-	_	27	punct	_	SpaceAfter=No|start_char=836|end_char=837
 29	.	.	PUNCT	.	_	17	punct	_	SpaceAfter=No|start_char=837|end_char=838
+
 # paragraf = 7
 # text = Metaphases were photographed using ISIS (MetaSystems, Altlussheim, Germany) () software on a Leica epi-fluorescent microscope equipped with a DAPI single bandpass, and a FITC single bandpass filter.
 # sent_id = 0
@@ -1106,6 +1113,7 @@
 47	chromosomes	chromosome	NOUN	NNS	Number=Plur	44	obj	_	SpaceAfter=No|start_char=581|end_char=592
 48	)	)	PUNCT	-RRB-	_	44	punct	_	SpaceAfter=No|start_char=592|end_char=593
 49	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=593|end_char=594
+
 # paragraf = 8
 # text = The telomere measurement software package from MetaSystems was used to quantify telomere length on the p and q arms of each chromosome relative to the reference signal on chromosome 2.
 # sent_id = 0
@@ -1260,6 +1268,7 @@
 8	statistical	statistical	ADJ	JJ	Degree=Pos	9	amod	_	start_char=766|end_char=777
 9	software	software	NOUN	NN	Number=Sing	6	obj	_	SpaceAfter=No|start_char=778|end_char=786
 10	.	.	PUNCT	.	_	5	punct	_	SpaceAfter=No|start_char=786|end_char=787
+
 # paragraf = 9
 # text = Telomere length as RTLU and chromosome arm length in Mb was compared for each individual in our study to determine if the pattern profile showed consistency between individuals ().
 # sent_id = 0
@@ -1368,6 +1377,7 @@
 28	be	be	AUX	VB	VerbForm=Inf	29	aux:pass	_	start_char=541|end_char=543
 29	avoided	avoid	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No|start_char=544|end_char=551
 30	.	.	PUNCT	.	_	29	punct	_	SpaceAfter=No|start_char=551|end_char=552
+
 # paragraf = 10
 # text = Due to consistency of the relationship between lengths for telomeres and chromosome arm relationships among individuals, the data were pooled for each chromosome arm to determine the mean value for each corresponding telomere ratio to the centromere signal, RTLU ().
 # sent_id = 0
@@ -1465,6 +1475,7 @@
 45	of	of	ADP	IN	_	46	case	_	start_char=495|end_char=497
 46	0.60	0.60	NUM	CD	NumForm=Digit|NumType=Frac	44	nmod	_	SpaceAfter=No|start_char=498|end_char=502
 47	.	.	PUNCT	.	_	13	punct	_	SpaceAfter=No|start_char=502|end_char=503
+
 # paragraf = 11
 # text = In this study, the human telomere length for each chromosome arm was examined to help clarify the relationship of telomere length and chromosome arm size, since few studies have examined this relationship in detail.
 # sent_id = 0
@@ -1524,6 +1535,7 @@
 14	chromosome	chromosome	NOUN	NN	Number=Sing	15	compound	_	start_char=293|end_char=303
 15	arm	arm	NOUN	NN	Number=Sing	11	nmod	_	SpaceAfter=No|start_char=304|end_char=307
 16	.	.	PUNCT	.	_	3	punct	_	SpaceAfter=No|start_char=307|end_char=308
+
 # paragraf = 12
 # text = Other studies have examined the telomere length profile in humans with regard to chromosome arm size and telomere length.
 # sent_id = 0
@@ -1630,6 +1642,7 @@
 8	of	of	ADP	IN	_	9	case	_	start_char=575|end_char=577
 9	0.60	0.60	NUM	CD	NumForm=Digit|NumType=Frac	7	nmod	_	SpaceAfter=No|start_char=578|end_char=582
 10	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=582|end_char=583
+
 # paragraf = 13
 # text = Several studies have found statistically significant correlations of telomere length to the total size of each chromosome (summation of p and q arms) –,.
 # sent_id = 0
@@ -1795,6 +1808,7 @@
 14	indicate	indicate	VERB	VB	VerbForm=Inf	6	ccomp	_	start_char=847|end_char=855
 15	causation	causation	NOUN	NN	Number=Sing	14	obj	_	SpaceAfter=No|start_char=856|end_char=865
 16	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No|start_char=865|end_char=866
+
 # paragraf = 14
 # text = Non-human studies using mouse models, Chinese hamster models, and plant Pennisetum glaucum (L.) (pear millet) have demonstrated correlation between telomere length and chromosome arm size relationships.
 # sent_id = 0
@@ -1913,6 +1927,7 @@
 31	genomic	genomic	ADJ	JJ	Degree=Pos	32	amod	_	start_char=682|end_char=689
 32	organization	organization	NOUN	NN	Number=Sing	29	conj	_	SpaceAfter=No|start_char=690|end_char=702
 33	.	.	PUNCT	.	_	11	punct	_	SpaceAfter=No|start_char=702|end_char=703
+
 # paragraf = 15
 # text = In conclusion, the linear relationship between telomere length and physical chromosome arm size is consistent from individual to individual regardless of sex or age.
 # sent_id = 0
