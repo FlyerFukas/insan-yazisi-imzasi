@@ -154,7 +154,7 @@ def denetle_netlik(agac, dil, kip="aciklama"):
     dizi = 0
     for no, n in enumerate(uz, 1):
         dizi = dizi + 1 if n <= 6 else 0
-        if dizi == 4:
+        if dizi == 4 and kip == "aciklama":  # talimatta kısa adım doğaldır
             ekle("kesik", "insani", no, cumleler[no - 1][0], "4 kısa cümle üst üste: ikisini bağla")
             ceza += 1
     puan = max(0, round(100 * (1 - ceza / (len(cumleler) or 1))))

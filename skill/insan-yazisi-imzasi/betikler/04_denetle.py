@@ -96,7 +96,8 @@ def yazim_uyarisi(metin, dil):
 def hukum(r):
     """İki puan da eşiği geçmeli, şapkalı harf kalmamalı."""
     neden = []
-    if r["puan"] < HEDEF_IMZA:
+    talimat = r["netlik"] and r["netlik"]["kip"] == "talimat"  # kılavuzda ritim aranmaz
+    if r["puan"] < HEDEF_IMZA and not talimat:
         neden.append(f"ritim {r['puan']} < {HEDEF_IMZA}")
     if r["netlik"] and r["netlik"]["puan"] < HEDEF_NET:
         neden.append(f"netlik {r['netlik']['puan']} < {HEDEF_NET}")

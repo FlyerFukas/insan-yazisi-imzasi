@@ -35,6 +35,7 @@ Metin beş katmanda çözümlenir (Stanza bağımlılık ağacı): belge > parag
 - `--tur`: tr için `haber`, `kose`; en için `haber`, `deneme`, `akademik`. Verilmezse dilin tüm derlemi.
 - `--dil`: verilmezse Türkçe karakterden anlaşılır.
 - `--kip`: `aciklama` (varsayılan) ya da `talimat` (adım adım yapılacak iş, kılavuz, tarif).
+  `talimat` kipinde ritim puanı bilgi içindir, metni engellemez: kısa adımlar doğaldır.
 - `--duzelt`: şapkalı harfleri dosyada kendisi düzeltir. Alıntı ve yabancı özel ad varsa kullanma, elle düzelt.
 - `--netsiz`: netlik denetimini kapatır, yalnız ritme bakar (öykü, deneme, edebi metin).
 - `--json`: makine okunur çıktı.
@@ -118,7 +119,7 @@ Parantezdeki sayı standardın kural numarasıdır. (A) araç ölçer, (S) sen b
 16. Uyarı önce emri ya da koşulu, sonra riski söyler. (S, 7.2 ve 7.3)
 
 **İnsani kalması için (standartta yok, bizim ek)**
-17. Dört kısa cümleyi (6 kelime ve altı) üst üste dizme. (A)
+17. Açıklamada dört kısa cümleyi (6 kelime ve altı) üst üste dizme. (A)
 18. Bağlaç silmek netlik değildir. "Ama, çünkü, yani, oysa" düşünceyi taşır, kalsın. (4.4)
 19. Yazarın sesi, kişisel gözlemi ve duygusu metnin parçasıdır. Teknik metin değilse onu budama.
 
