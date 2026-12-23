@@ -1,122 +1,104 @@
 # İnsan Yazısı İmzası
 
-2000-2010 arasında yazılmış, yapay zeka öncesi döneme ait 115 insan yazımı metinden
-söz dizimi, bağlam ve hiyerarşik yapı imzası çıkaran, sonra yeni bir metni bu imzaya
-göre denetleyen araç seti.
+Bu araç bir metne iki soru sorar. Metin insan elinden çıkmış gibi mi akıyor? Okuyan onu tek seferde anlıyor mu?
 
-Amaç: "insan yazısı nasıl kurulur" sorusunu sezgiyle değil ölçüyle cevaplamak. Metni
-belge, paragraf, cümle, yan cümle ve sözcük katmanlarına ayırıp her katmanda insanların
-gerçekte ne yaptığını sayıyoruz; yeni metin bu bandın dışına düştüğünde ne yapılacağını
-söylüyoruz.
+Her soruya 100 üzerinden bir puan verir. Puan düşükse sorunlu cümleyi gösterir ve ne yapacağını söyler. Türkçe ve İngilizce metinlerle çalışır.
 
-## Derlem
+Araç bir yapay zeka dedektörü değildir. Metni kimin yazdığını söylemez, yalnız yapısını ölçer.
 
-| Dil | Kaynak | Tür | Metin | Yıl |
-|---|---|---|---|---|
-| TR | Bianet | haber | 49 | 2001-2010 |
-| TR | Bianet (konuk yazar) | köşe | 13 | 2001-2010 |
-| EN | BBC News arşivi | haber | 15 | 2002-2005 |
-| EN | Paul Graham | deneme | 16 | 2005-2010 |
-| EN | Joel Spolsky | deneme | 10 | 2001-2008 |
-| EN | PLOS ONE | akademik | 12 | 2008-2009 |
+## Örnek
 
-Künye (kaynak URL, yazar, tarih, tür): `derlem/katalog.csv`. Bianet, BBC, Paul Graham ve
-Joel Spolsky metinlerinin telif hakkı sahiplerine aittir; bu yüzden tam metinleri ve cümleyi
-aynen içeren `.conllu` ağaçları depoda **yoktur**. Depoda yalnız CC-BY lisanslı PLOS ONE
-metinleri ve bütün metinlerin sayısal ölçüleri (`ciktilar/*.csv`, `imza/*.json`) bulunur.
-Derlemi yerelde aynen geri kurmak için:
+Aşağıdaki iki metin aynı şeyi anlatıyor. İlki resmi ve ağır bir dille, ikincisi bu aracın kurallarıyla yazıldı.
+
+| Metin | Ritim | Netlik |
+|---|---|---|
+| [Önce](ornekler/net_once_tr.txt) | 54 | 8 |
+| [Sonra](ornekler/net_sonra_tr.txt) | 83 | 100 |
+| Hedef | 74 | 85 |
+
+## Kurulum
+
+Python 3.11 gerekir. Komutlar Windows içindir.
 
 ```
-.venv\Scripts\python cozumleme\01_topla.py        # sayfaları künyedeki URL'lerden indirir
-.venv\Scripts\python cozumleme\01c_hamdan_kur.py  # ham sayfadan düz metni çıkarır
-.venv\Scripts\python cozumleme\01b_temizle.py     # temizler
-```
-
-## Aşamalar
-
-```
-cozumleme/01_topla.py      derlemi indir (Bianet, Paul Graham, Joel, BBC, PLOS API)
-cozumleme/01b_temizle.py   kazıma artıklarını temizle, türleri düzelt
-cozumleme/01c_hamdan_kur.py düz metni internete gitmeden ham sayfadan yeniden kur
-cozumleme/02_cozumle.py    Stanza bağımlılık çözümlemesi; cümle/paragraf/belge ölçüleri
-cozumleme/03_imza.py       dağılımlar, cümle iskeletleri, ritim, biçimbilim -> imza/imza_<dil>.json
-cozumleme/04_denetle.py    yeni metni imzaya göre denetle
-cozumleme/07_netlik.py     ASD-STE100'den uyarlanan netlik kuralları (04 bunu çağırır)
-cozumleme/05_rapor.py      Word raporu
-cozumleme/06_dogrula.py    birini dışarıda bırak doğrulaması
-```
-
-Kurulum (Python 3.11):
-
-```
-py -V:Astral\CPython3.11.15 -m venv .venv
-.venv\Scripts\python -m pip install requests beautifulsoup4 trafilatura lxml pandas stanza textstat lexicalrichness
+git clone https://github.com/FlyerFukas/insan-yazisi-imzasi
+cd insan-yazisi-imzasi
+python -m venv .venv
+.venv\Scripts\python -m pip install -r skill\insan-yazisi-imzasi\requirements.txt
 .venv\Scripts\python -c "import stanza; stanza.download('tr'); stanza.download('en')"
 ```
 
-Denetim:
+Yeni PyTorch sürümleri bazı Stanza modellerini açmayabilir. `weights_only` geçen bir hata görürsen şu komutu bir kez çalıştır. Komut, Stanza'nın kendi model dosyalarını yeni biçimde kaydeder:
+
+```
+.venv\Scripts\python -c "import glob,zipfile,torch; from stanza.resources.common import DEFAULT_MODEL_DIR as d; [torch.save(torch.load(f,map_location='cpu',weights_only=False),f) for f in glob.glob(d+'/**/*.pt',recursive=True) if not zipfile.is_zipfile(f)]"
+```
+
+## Kullanım
+
+Metni bir `.txt` dosyasına koy ve paragrafların arasında boş satır bırak. Sonra şu komutu çalıştır:
 
 ```
 .venv\Scripts\python cozumleme\04_denetle.py metnim.txt --tur kose
 ```
 
-## Kullanılan ve incelenen açık kaynak repolar (`araclar/`, depoya girmez)
-
-| Repo | Ne için |
+| Seçenek | Ne yapar |
 |---|---|
-| stanfordnlp/stanza | TR ve EN bağımlılık çözümlemesi (ana çözümleyici) |
-| explosion/spaCy | EN ağaç karşılaştırması |
-| tanloong/neosca | L2SCA söz dizimi karmaşıklığı tanımları (UD karşılığı yazıldı) |
-| fastdatascience/faststylometry | Burrows Delta (türler arası üslup uzaklığı) |
-| computationalstylistics/stylo | üslupbilim yöntemleri başvurusu |
-| evllabs/JGAAP | yazar tanıma özellik kümeleri başvurusu |
-| jpotts18/stylometry | üslup özellikleri başvurusu |
-| textstat/textstat | EN okunabilirlik |
-| LSYS/LexicalRichness | MTLD, TTR |
-| HLasse/TextDescriptives | tutarlılık ve bağımlılık uzaklığı tanımları |
-| obulat/zeyrek, ahmetaa/zemberek-nlp | Türkçe biçimbilim |
-| HendrikStrobelt/detecting-fake-text | GLTR: insan/makine sözcük olasılığı imzası |
-| EducationalTestingService/rstfinder | retorik yapı (RST) hiyerarşisi başvurusu |
+| `--tur` | Metni kendi türüyle karşılaştırır. Türkçede `haber` ve `kose`, İngilizcede `haber`, `deneme` ve `akademik` var. |
+| `--kip talimat` | Kılavuz ve tarif gibi adım adım metinler içindir. Bu kipte yalnız netlik aranır. |
+| `--netsiz` | Yalnız ritme bakar. Öykü ve deneme için uygundur. |
+| `--duzelt` | Şapkalı harfleri dosyanın içinde düzeltir. |
+| `--json` | Sonucu başka bir programın okuyacağı biçimde yazar. |
 
-## İlk sonuçlar (21 Aralık 2026)
+Metin 150 kelimeden kısaysa ritim puanına güvenme.
 
-- 115 belge, 7.764 cümle. Ağaçlar `ciktilar/agaclar/*.conllu`, ölçüler `ciktilar/belgeler_tam.csv`,
-  imza `imza/imza_tr.json`, `imza/imza_en.json`, rapor `ciktilar/Insan_Yazisi_Imzasi_Raporu.docx`.
-- Doğrulama (birini dışarıda bırak): insan metinleri medyan 80-81 / 100, alt %10 sınırı 57.
-  YZ tarzı örnekler: TR 49, EN 40.
-- En ayırt edici ölçüler: cümle uzunluğu değişim katsayısı, ardışık cümle farkı, patlamalılık,
-  verilen-yeni bağı, ekleme bağlacı sıklığı.
-- İngilizcede tür imzası güçlü (Burrows Delta ile tür ayırma %94): akademik, deneme ve haber
-  ayrı bantlarla denetlenmeli (`--tur`). Türkçede haber ve köşe ayrılmıyor (%24).
+## Puanlar nereden geliyor?
 
-## Bilinen sınırlar
+**Ritim.** 2001 ile 2010 arasında yazılmış 115 metin topladık. O yıllarda metin yazan yapay zeka araçları yoktu, yani bunları insanların yazdığını biliyoruz. Her metinde cümle boylarını, paragraf düzenini ve cümlelerin birbirine nasıl bağlandığını ölçtük. Araç senin metnini bu ölçülerle karşılaştırır. İnsan metinlerinin yaklaşık dörtte üçü 74 puanı geçiyor.
 
-- Türkçe derlemin tamamı Bianet (haber ve konuk köşe yazısı). Türkçe deneme, akademik metin ve
-  dergi yazısı yok; Türkçe bantlar haber üslubuna kayık (ör. tek cümlelik paragraf oranı).
-- Doğrulamada yalnız 2 YZ tarzı örnek var ve onları da bu çalışmada biz yazdık; puan ayrımı
-  umut verici ama kanıt sayılmaz. Gerçek model çıktılarından bir test kümesi gerekli.
-- Söylem belirleyici sayımı sözcük listesine dayanıyor; anlam ayrımı yapmıyor.
+**Netlik.** Uçak bakım kılavuzları için hazırlanan ASD-STE100 standardının yazım kurallarını Türkçeye uyarladık. Kural basit: kısa cümle kur, her cümlede tek iş anlat, işi kimin yaptığını yaz. Türkçe açıklamada sınır 20, talimatta 16 kelimedir.
 
-## Skill
+Şapkalı harf içeren Türkçe metin, puanı ne olursa olsun geçmez.
 
-`skill/insan-yazisi-imzasi/` kurulu kopyanın aynısıdır (`~/.claude/skills/insan-yazisi-imzasi/`).
-Denetim: `denetle.cmd metin.txt --tur kose`. Uçtan uca deneme: `ornekler/yz_tarzi_tr.txt` köşe
-bandına göre 37 aldı; skill kurallarıyla yeniden yazılmış hali
-(`ornekler/yz_tarzi_tr_yeniden_yazilmis.txt`) 74 aldı.
-İmza güncellenirse `imza/*.json`'u hem `skill/` hem kurulu kopyaya kopyala.
+## Topladığımız metinler
 
-## Netlik katmanı (ASD-STE100 uyarlaması, 23 Aralık 2026)
+| Dil | Kaynak | Tür | Metin | Yıl |
+|---|---|---|---|---|
+| Türkçe | Bianet | haber | 49 | 2001-2010 |
+| Türkçe | Bianet, konuk yazarlar | köşe | 13 | 2002-2010 |
+| İngilizce | BBC News | haber | 15 | 2002-2007 |
+| İngilizce | Paul Graham | deneme | 16 | 2005-2010 |
+| İngilizce | Joel Spolsky | deneme | 10 | 2001-2008 |
+| İngilizce | PLOS ONE | akademik | 12 | 2008-2009 |
 
-Ritim puanının yanına ikinci bir puan eklendi: metin tek okumada anlaşılıyor mu? Kurallar ASD-STE100
-Issue 9'dan uyarlandı. Araç cümle sınırını, ad yığınını, edilgeni, bileşik zamanı, ağır kalıbı, noktalı
-virgülü ve paragraf boyunu ölçer. Şapkalı harf varsa metin geçmez, `--duzelt` harfleri düzeltir.
+Bu depoda yalnız PLOS ONE makalelerinin tam metni var, çünkü lisansları paylaşmaya izin veriyor. Öbür metinlerin hakları yazarlarına ait. Onların yerine [adres listesini](derlem/katalog.csv) ve ölçüm sonuçlarını koyduk. Aracı kullanmak için metinlere ihtiyacın yok.
 
-| Metin | Ritim (hedef 74) | Netlik (hedef 85) |
-|---|---|---|
-| `ornekler/net_once_tr.txt` | 54 | 8 |
-| `ornekler/net_sonra_tr.txt` (aynı içerik) | 83 | 100 |
+## Claude ile kullanım
 
-- Türkçe sınır 16 ve 20 kelime. Aynı 1000 cümlenin iki dildeki boyundan hesaplandı (UD PUD, oran 0,779).
-- Resmi STE denetimi değildir. Standardın sözlüğü denetlenmez ve metni burada paylaşılmaz.
-- Örneklerin ikisini de bu çalışmada biz yazdık, bağımsız bir sınama değildir.
-- Kaynaklar (15 makale, 20 yazı): `skill/insan-yazisi-imzasi/KAYNAKLAR-STE100.txt`
+[skill/insan-yazisi-imzasi](skill/insan-yazisi-imzasi) klasörünü `~/.claude/skills/` altına kopyala. Sonra Claude'a "bunu net yaz" ya da "imzaya göre denetle" de.
+
+## Neyi yapamaz?
+
+- **Türkçe tarafı dar.** Bütün Türkçe metinler tek siteden geldi. Bu yüzden araç Türkçede haber diline yakın yazıları kayırır.
+- **Az sınandı.** Örnek metinleri biz yazdık. Aracı gerçek okurlarla ya da çok sayıda yapay zeka metniyle denemedik.
+- **Resmi STE denetimi yapmaz.** Standart yalnız İngilizce içindir ve kapalı bir sözlük ister. Biz o sözlüğe bakmıyoruz.
+- **Anlamı ölçmez.** Yanlış bir bilgi de yüksek puan alabilir.
+
+## Klasörler
+
+| Klasör | İçinde ne var |
+|---|---|
+| `cozumleme/` | Metin toplayan, ölçen ve denetleyen betikler. Numaraları çalışma sırasını gösterir, `07_netlik.py` hariç: onu `04_denetle.py` çağırır. |
+| `imza/` | İnsan metinlerinden çıkan ölçüler. Araç bunlarla karşılaştırır. |
+| `ciktilar/` | Bütün metinlerin ölçüm tabloları ve Word raporu |
+| `skill/` | Claude için hazır paket |
+| `ornekler/` | Önce ve sonra metinleri |
+
+## Yararlandığımız açık kaynak projeler
+
+- [Stanza](https://github.com/stanfordnlp/stanza) cümleleri öğelerine ayırır.
+- [LexicalRichness](https://github.com/LSYS/LexicalRichness) sözcük çeşitliliğini ölçer.
+- [textstat](https://github.com/textstat/textstat) İngilizce okunabilirliği hesaplar.
+- [faststylometry](https://github.com/fastdatascience/faststylometry) türlerin üslubunu karşılaştırır.
+
+Netlik kurallarının dayandığı makale ve yazılar [kaynak listesinde](skill/insan-yazisi-imzasi/KAYNAKLAR-STE100.txt).

@@ -10,3 +10,4 @@
 - Netlik katmanı eklendi (`cozumleme/07_netlik.py`): ASD-STE100 kurallarının uyarlaması, şapkalı harf yasağı, `--kip`, `--duzelt`, `--netsiz`. 15 makale ve 20 yazı okundu, liste skill içinde.
 - Doğrulandı: aynı içerik ritim 54 ve netlik 8'den, 83 ve 100'e çıktı. Aynı anda çalışan denetimlerin karışması düzeltildi.
 - Açık: gerçek okurla anlaşılırlık denemesi yok. Türkçe derlem hala yalnız Bianet.
+- README net dille baştan yazıldı (ritim 86, netlik 94). Açık: 01_topla.py katalog doluyken metinleri yeniden indirmiyor, klonlayan derlemi kuramaz.
