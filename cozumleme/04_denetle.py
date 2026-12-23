@@ -70,6 +70,15 @@ def denetle(metin, dil, tur=None):
     return {"puan": round(100 * uyan_a / (top_a or 1)), "ozet": oz, "olculer": sonuc}
 
 
+def yazim_uyarisi(metin, dil):
+    """Puana girmez: şapkalı harf ve cansız özneye insan fiili (Furkan, 23.12.2026)."""
+    if dil != "tr":
+        return []
+    u = [f"şapkalı harf: {w}" for w in dict.fromkeys(re.findall(r"\w*[\u00e2\u00ee\u00fb\u00c2\u00ce\u00db]\w*", metin))]
+    kalip = r"[^.!?\n]*\b(?:harita|uydu|veri|tablo|sayı|kare)\w*\b[^.!?\n]*\b(?:tanımaz|tanımıyor|bakar|konuşur|konuşuyor|buluşur|buluştu|buluşturur)\b[^.!?\n]*"
+    return u + [f"muğlak olabilir, işlemi yaz: {m.strip()}" for m in re.findall(kalip, metin, flags=re.I)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dosya")
@@ -80,6 +89,7 @@ def main():
     metin = Path(a.dosya).read_text(encoding="utf-8")
     dil = a.dil or ("tr" if re.search(r"[çğışöüÇĞİŞÖÜ]", metin) else "en")
     r = denetle(metin, dil, a.tur)
+    r["yazim"] = yazim_uyarisi(metin, dil)
     if a.json:
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return
@@ -89,6 +99,8 @@ def main():
         print(f"{isaret} {s['ad']:<32} {s['deger']:>8}  bant {s['p10']}-{s['p90']} (medyan {s['medyan']})")
         if s["oneri"]:
             print(f"     -> {s['oneri']}")
+    for u in r["yazim"]:
+        print(f"!! {u}")
 
 
 if __name__ == "__main__":

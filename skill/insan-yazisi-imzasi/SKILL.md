@@ -47,6 +47,26 @@ hükmü verme. "Yapısı insan metinlerinin bandından şu ölçülerde sapıyor
    Aşağıdaki "yeniden yazma kuralları"nı kullan. Uydurma bilgi, örnek, alıntı ekleme.
 4. Yeniden denetle. Hedef: 71+. İki turda olmuyorsa kalan sapmaları açıkla, zorlama.
 
+## Açıklık ve yazım (Furkan, 23.12.2026)
+
+Bu kurallar puandan önce gelir. Puan 71 olsa da metin anlaşılmıyorsa iş bitmemiştir.
+
+1. **Şapkalı harf yazma.** a, i, u harflerinin üstüne düzeltme işareti konmaz: hal, hala, kağıt, rüzgar, resmi, milli, zeka. Alıntı ve özel yabancı adlar hariç.
+2. **Hiç bilmeyen birine sunum yapıyormuş gibi yaz.** Okuyan "bu ne demek?" diye sormak zorunda kalıyorsa cümle yanlıştır.
+3. **Benzetme yerine işlemi yaz.** Harita, uydu, tablo ya da veri "tanımaz, bakar, konuşur, buluşur, taşır" gibi fiil almaz. Kimin ne yaptığını söyle.
+4. **Başlık tek başına okununca anlaşılmalı.** İşlemin sonucunu söyler.
+5. **Terimi ilk geçtiği yerde açıkla.** Aynı şeye her yerde aynı adı ver.
+6. **Neyin toplandığını, neye bölündüğünü, neyin çıkarıldığını yaz.** "Kareler toplanır" yetmez, karelerin nesi toplandı?
+
+| Muğlak | Açık |
+|---|---|
+| Bu haliyle harita Muğla'yı tanımaz. | Veride il, ilçe ya da mahalle bilgisi yok, yalnız 500 metrelik kareler var. |
+| Kareler ile toplanır | Muğla'nın sınırı içindeki yanmış karelerin alanı toplanır |
+| Zamanı topladık | Günlük değerlerin ortalamasını alıp yılda tek sayıya indirdik |
+| Hava ile yangın aynı satırda buluştu | Bölge kodu ve yılı aynı olan satırları birleştirdik |
+
+Ritim ölçüsü bu kurallarla çelişirse açıklık kazanır: açık bir kısa cümleyi yalnız puan için uzatma.
+
 ## Yeniden yazma kuralları (derlemden)
 
 En çok ayırt eden ölçüler, önem sırasıyla:
