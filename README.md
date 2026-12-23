@@ -109,3 +109,9 @@ Bu depoda yalnız PLOS ONE makalelerinin tam metni var, çünkü lisansları pay
 - [faststylometry](https://github.com/fastdatascience/faststylometry) türlerin üslubunu karşılaştırır.
 
 Netlik kurallarının dayandığı makale ve yazılar [kaynak listesinde](skill/insan-yazisi-imzasi/KAYNAKLAR-STE100.txt).
+
+## Lisans
+
+Kod, ölçüler ve Claude paketi [MIT lisansıyla](LICENSE) açık. Kullanabilir, değiştirebilir ve satabilirsin. Tek koşul, lisans yazısını kopyada tutmaktır.
+
+PLOS ONE makaleleri bu lisansın dışındadır. Onların hakları yazarlarında, lisansları CC BY. Paylaşırsan yazarın adını ver. Adlar ve adresler [katalogda](derlem/katalog.csv) yazıyor.
