@@ -1,6 +1,6 @@
 # İnsan Yazısı İmzası
 
-2000-2010 arasında yazılmış, yapay zekâ öncesi döneme ait 115 insan yazımı metinden
+2000-2010 arasında yazılmış, yapay zeka öncesi döneme ait 115 insan yazımı metinden
 söz dizimi, bağlam ve hiyerarşik yapı imzası çıkaran, sonra yeni bir metni bu imzaya
 göre denetleyen araç seti.
 
@@ -41,6 +41,7 @@ cozumleme/01c_hamdan_kur.py düz metni internete gitmeden ham sayfadan yeniden k
 cozumleme/02_cozumle.py    Stanza bağımlılık çözümlemesi; cümle/paragraf/belge ölçüleri
 cozumleme/03_imza.py       dağılımlar, cümle iskeletleri, ritim, biçimbilim -> imza/imza_<dil>.json
 cozumleme/04_denetle.py    yeni metni imzaya göre denetle
+cozumleme/07_netlik.py     ASD-STE100'den uyarlanan netlik kuralları (04 bunu çağırır)
 cozumleme/05_rapor.py      Word raporu
 cozumleme/06_dogrula.py    birini dışarıda bırak doğrulaması
 ```
@@ -103,3 +104,19 @@ Denetim: `denetle.cmd metin.txt --tur kose`. Uçtan uca deneme: `ornekler/yz_tar
 bandına göre 37 aldı; skill kurallarıyla yeniden yazılmış hali
 (`ornekler/yz_tarzi_tr_yeniden_yazilmis.txt`) 74 aldı.
 İmza güncellenirse `imza/*.json`'u hem `skill/` hem kurulu kopyaya kopyala.
+
+## Netlik katmanı (ASD-STE100 uyarlaması, 23 Aralık 2026)
+
+Ritim puanının yanına ikinci bir puan eklendi: metin tek okumada anlaşılıyor mu? Kurallar ASD-STE100
+Issue 9'dan uyarlandı. Araç cümle sınırını, ad yığınını, edilgeni, bileşik zamanı, ağır kalıbı, noktalı
+virgülü ve paragraf boyunu ölçer. Şapkalı harf varsa metin geçmez, `--duzelt` harfleri düzeltir.
+
+| Metin | Ritim (hedef 74) | Netlik (hedef 85) |
+|---|---|---|
+| `ornekler/net_once_tr.txt` | 54 | 8 |
+| `ornekler/net_sonra_tr.txt` (aynı içerik) | 83 | 100 |
+
+- Türkçe sınır 16 ve 20 kelime. Aynı 1000 cümlenin iki dildeki boyundan hesaplandı (UD PUD, oran 0,779).
+- Resmi STE denetimi değildir. Standardın sözlüğü denetlenmez ve metni burada paylaşılmaz.
+- Örneklerin ikisini de bu çalışmada biz yazdık, bağımsız bir sınama değildir.
+- Kaynaklar (15 makale, 20 yazı): `skill/insan-yazisi-imzasi/KAYNAKLAR-STE100.txt`

@@ -1,0 +1,81 @@
+ASD-STE100 KAYNAKLARI (23 Aralık 2026)
+
+Makalelerin tam metni indirildi; özet, sonuç ve ilgili bulgu bölümleri okundu.
+Kaynakların metni depoya konmadı, yalnız bağlantıları var.
+
+STANDART
+https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf
+53 yazım kuralının tamamı okundu. Sözlük bölümü kullanılmadı.
+
+MAKALELER VE TEZLER (15)
+1. SIMPLIFIED TECHNICAL ENGLISH: AN OVERVIEW OF THE CURRENT STANDARD AND ITS RELEVANCE FOR MACHINE AND AUTOMATED TRANSLATION (2025)
+   https://doi.org/10.32782/tps2663-4880/2025.43.1.32
+   Ne aldık: Standardın güncel yapısı; makine çevirisi öncesi belirsizliği azaltıyor.
+2. The use of simplified English language for writing technical documentation: The proposal for a research project (2016)
+   https://doi.org/10.5937/tehnika1606913p
+   Ne aldık: Kapsam ve araştırma önerisi (Sırpça).
+3. An Account of Constructions in ASD-STE100 (2020)
+   https://matrix.aesla.org.es/RAEL/article/view/374
+   Ne aldık: Bakım kılavuzlarındaki cümle kalıpları; kişiler arası anlam siliniyor.
+4. From Specification to Standard: A Meta-Terminological Evolution in ASD-STE100 Issue 9 (2025)
+   https://ceur-ws.org/Vol-3990/short24.pdf
+   Ne aldık: 9. sürümde terim değişiklikleri.
+5. Characterizing aviation maintenance manuals written in the controlled language ASD-STE100 as a genre: a corpus analysis (2022)
+   https://doi.org/10.5209/cjes.80141
+   Ne aldık: Gerçek kılavuzlar kuralı bozuyor: uzun cümle, edilgen, ad yığını.
+6. Investigating the effects of controlled language on the reading and comprehension of machine translated texts: A mixed-methods approach (2012)
+   http://doras.dcu.ie/16805/
+   Ne aldık: Kontrollü dilde okur daha çok bilgi hatırlıyor; okunabilirlik formülünde anlamlı fark yok.
+7. A comparative study on effects of controlled English on the translatability of Technical texts from English to Turkish (2023)
+   https://doi.org/10.5755/j01.sal.1.43.34977
+   Ne aldık: İngilizceden Türkçeye 40 öğrenciyle deney: kontrollü metin daha doğru çevriliyor.
+8. Shift in Controlled English Norms for Different Purposes and for Different Machine Translation Systems (2010)
+   https://doi.org/10.22425/jul.2010.11.2.227
+   Ne aldık: İnsan okuru için kurallar, makineye göre daha gevşek olabilir.
+9. A Survey and Classification of Controlled Natural Languages (2013)
+   https://doi.org/10.1162/coli_a_00168
+   Ne aldık: 100 kontrollü dilin taraması; kazanç en çok zor metinde ve ana dili İngilizce olmayanda.
+10. Controlled language and readability (2010)
+   https://doi.org/10.1075/ata.xv.08obr
+   Ne aldık: Göz izleme: kazanç küçük ve yalnız zor metinde.
+11. Controlled Languages in Software User Documentation (2005)
+   http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-4637
+   Ne aldık: Yazılım belgelerinde kontrollü dil kurma örneği.
+12. An investigation into the impact of controlled English rules on the comprehensibility, usefulness and acceptability of machine-translated technical documentation for French and German users (2006)
+   https://doras.dcu.ie/18190/1/Johann_Roturier_20130116094552.pdf
+   Ne aldık: Kuralların az bir kısmı gerçekten etkili.
+13. Controlled Language promoting readability and Tone-of-Voice (2005)
+   https://doi.org/10.7146/ksn.v0i0.18384
+   Ne aldık: Sadeleştirme duyguyu ve sesi götürebilir; ses tonu ayrıca korunmalı.
+14. Does AI Simplification of Authentic Blog Texts Improve Reading Comprehension, Inferencing, and Anxiety? A One-Shot Intervention in Turkish EFL Context (2024)
+   https://doi.org/10.19173/irrodl.v25i3.7779
+   Ne aldık: 105 öğrenci: sadeleştirilmiş metinde anlama ve çıkarım arttı.
+15. A Survey of Automated Text Simplification (2014)
+   https://doi.org/10.14569/specialissue.2014.040109
+   Ne aldık: Metin sadeleştirme yöntemleri taraması.
+
+YAZILAR (20)
+1. https://www.asd-ste100.org/STE_faq.html
+2. https://www.asd-ste100.org/assets/files/WhitePaper-ASD-STE100_and_AI.pdf
+3. https://janacorp.com/blog/readability-of-technical-content/
+4. https://techwhirl.com/techwhirl-fast-5-understanding-plain-language-simplified-technical-english/
+5. https://www.techwriter.ai/s1000d/writing-for-s1000d/the-writing-rules
+6. https://www.thewordhub.com/blog-tatm-simplified-technical-english/
+7. https://clickhelp.com/clickhelp-technical-writing-blog/what-is-simplified-technical-english/
+8. https://www.how.fm/library/instructions-with-simplified-technical-english/
+9. https://www.adverbum.com/post/aecma-simplified-english
+10. https://axiom-verity.com/ste/guides/what-is-asd-ste100
+11. https://8west.ie/insights/make-claude-talk-aircraft-manual-language-asd-ste100
+12. https://support.markup.ai/hc/en-us/articles/10210995127698-STE-Simplified-Technical-English
+13. https://www.shufrans-techdocs.com/the-strategic-clarity-of-simplified-technical-english-why-less-grammar-means-more-precision/
+14. https://www.linkedin.com/pulse/why-simplified-technical-english-ste-worth-looking-jonna-elomaa
+15. https://medium.com/softserve-technical-communication/simplified-english-in-technical-writing-3e36a73e608b
+16. https://old.maintworld.com/HSE/The-Role-of-Simplified-Technical-English-in-Aviation-Maintenance
+17. https://github.com/danyuchn/asd-ste100-skill/blob/master/references/writing-rules.md
+18. https://www.matcgroup.com/documentation/using-simplified-technical-english-ste-to-create-clear-consistent-documentation/
+19. https://techwhirl.com/improve-your-writing-test-yourself-on-using-pl-and-ste-concepts/
+20. https://procomm.ieee.org/simplified-technical-english-and-clearer-documentation-through-the-thumbs-up-technique-33/
+
+KELİME SINIRI
+UD_English-PUD ve UD_Turkish-PUD: aynı 1000 cümle, 18430 ve 14356 kelime, oran 0,779.
+20 x 0,779 = 15,6 (16), 25 x 0,779 = 19,5 (20).

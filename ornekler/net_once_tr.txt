@@ -1,0 +1,5 @@
+Yangın verilerinin analiz sürecinde, uydu kaynaklı verilerin temin edilmesi büyük önem taşımaktadır. Söz konusu veriler hâlihazırda 500 metrelik kareler halinde sunulmakta olup, her bir karenin yanmış alan bilgisi ayrı ayrı kaydedilmektedir.
+
+Bu kapsamda, il sınırları içerisinde kalan karelerin belirlenmesi işlemi gerçekleştirilmiş ve akabinde ilgili karelerin yanmış alan değerleri toplanmıştır; böylelikle yıllık bazda toplam yanmış alan hesaplanmıştır. Ayrıca, hava durumu verilerinin günlük ortalamaları alınarak yıllık değerlere dönüştürülmesi sağlanmıştır.
+
+Sonuç olarak, bölge kodu ve yıl bilgisi eşleşen kayıtların birleştirilmesi suretiyle nihai veri tablosu oluşturulmuştur. Elde edilen tablo, yangın ile sıcaklık arasındaki ilişkinin incelenmesi noktasında kritik bir öneme sahiptir.

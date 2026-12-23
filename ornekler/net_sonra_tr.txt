@@ -1,0 +1,11 @@
+Bu çalışma tek bir soruya bakıyor: sıcak yıllarda daha çok orman mı yanıyor?
+
+Yangın verisi uydudan geliyor. Uydu, araziyi kenarı 500 metre olan karelere böler ve her karede ne kadar alan yandığını kaydeder. Ama bu karelerde il bilgisi yok.
+
+O yüzden önce il sınırının içinde kalan kareleri seçtik. Seçtiğimiz karelerin yanan alanını yıl yıl topladık ve her yıl için tek bir sayı bulduk.
+
+Hava verisi ise günlük geliyor. Günlük sıcaklıkların ortalamasını aldık, böylece sıcaklık da yılda tek sayıya indi.
+
+Sonra iki veriyi birleştirdik. Bölge kodu ve yılı aynı olan satırları yan yana koyunca her satırda hem yanan alan hem sıcaklık oldu.
+
+Sorunun cevabını bu tabloda arayacağız.

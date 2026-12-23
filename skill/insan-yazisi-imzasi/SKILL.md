@@ -1,12 +1,25 @@
 ---
 name: insan-yazisi-imzasi
-description: Metni, 2000-2010 arası (YZ öncesi) 115 insan yazımı metinden çıkarılmış söz dizimi, ritim, bağlam ve paragraf hiyerarşisi imzasına göre ölçer, 0-100 imza uyumu puanı verir ve bandın dışına düşen her ölçü için ne yapılacağını söyler; sonra metni bu bantlara oturacak biçimde yeniden yazdırır. Türkçe ve İngilizce; haber, köşe, deneme, akademik türleri. Tetikleyiciler: "insan yazısı imzası", "imzaya göre denetle", "insan gibi kurulmuş mu", "söz dizimi insan gibi mi", "cümle ritmi", "metni insan yazısı bantlarına oturt", "imza uyumu", "robotik ritim", "YZ gibi kurulmuş". Sözcük düzeyindeki YZ izleri için yz-iz-denetimi, sesi doğallaştırmak için dogal-yazim ile birlikte kullan; bu skill yapıyı (cümle, paragraf, ritim, bağ) ölçer.
+description: Metni, 2000-2010 arası (YZ öncesi) 115 insan yazımı metinden çıkarılmış söz dizimi, ritim, bağlam ve paragraf hiyerarşisi imzasına göre ölçer, 0-100 imza uyumu puanı verir ve bandın dışına düşen her ölçü için ne yapılacağını söyler; ayrıca ASD-STE100 (Basitleştirilmiş Teknik İngilizce) kurallarından uyarlanan netlik denetimi yapar (cümle sınırı, tek iş, ad yığını, edilgen, ağır kalıp) ve şapkalı harfi yasaklar; sonra metni bu bantlara oturacak biçimde yeniden yazdırır. Türkçe ve İngilizce; haber, köşe, deneme, akademik türleri. Tetikleyiciler: "ASD-STE100", "STE", "net yaz", "kısa ve anlaşılır yaz", "özet ve net", "sade yaz", "talimat yaz", "kılavuz yaz", "şapkalı a", "insan yazısı imzası", "imzaya göre denetle", "insan gibi kurulmuş mu", "söz dizimi insan gibi mi", "cümle ritmi", "metni insan yazısı bantlarına oturt", "imza uyumu", "robotik ritim", "YZ gibi kurulmuş". Sözcük düzeyindeki YZ izleri için yz-iz-denetimi, sesi doğallaştırmak için dogal-yazim ile birlikte kullan; bu skill yapıyı (cümle, paragraf, ritim, bağ) ölçer.
 ---
 
 # İnsan Yazısı İmzası
 
 Kaynak depo: `C:\Users\furka\Music\InsanYaziImzasi` (derlem, çözümleme, rapor). Bu skill
 oradan üretilen imzayı ve denetim aracını taşır.
+
+## Hedef: kısa, net, insani
+
+İki puan birlikte geçmeli. Tek başına ritim muğlak metin, tek başına netlik robotik metin üretir.
+
+| Denetim | Neyi ölçer | Hedef |
+|---|---|---|
+| Netlik | ASD-STE100 kurallarının uyarlaması: her cümle tek okumada anlaşılıyor mu | 85 |
+| Ritim (imza uyumu) | cümle boyları, bağ, paragraf düzeni insan metnine benziyor mu | 74 |
+| Şapkalı harf | tek bir tane bile varsa metin GEÇMEZ | 0 |
+
+İkisi çelişmez: STE yalnız **üst** sınır koyar. 4 kelimelik cümle ile 18 kelimelik cümle yan yana
+durabilir. Ritmi uzun cümleyle değil, kısa ve orta cümleyi karıştırarak kur.
 
 ## Ne ölçer
 
@@ -21,6 +34,9 @@ Metin beş katmanda çözümlenir (Stanza bağımlılık ağacı): belge > parag
 
 - `--tur`: tr için `haber`, `kose`; en için `haber`, `deneme`, `akademik`. Verilmezse dilin tüm derlemi.
 - `--dil`: verilmezse Türkçe karakterden anlaşılır.
+- `--kip`: `aciklama` (varsayılan) ya da `talimat` (adım adım yapılacak iş, kılavuz, tarif).
+- `--duzelt`: şapkalı harfleri dosyada kendisi düzeltir. Alıntı ve yabancı özel ad varsa kullanma, elle düzelt.
+- `--netsiz`: netlik denetimini kapatır, yalnız ritme bakar (öykü, deneme, edebi metin).
 - `--json`: makine okunur çıktı.
 - İlk çalıştırma Stanza modelini yükler (10-30 sn). Python depo `.venv`'inden gelir; yoksa
   `pip install -r requirements.txt` ve `stanza.download('tr'); stanza.download('en')`.
@@ -30,28 +46,36 @@ Metin beş katmanda çözümlenir (Stanza bağımlılık ağacı): belge > parag
 
 Ölçek, her insan metninin kendisi hariç derleme göre aldığı puanla kalibre edildi:
 
-| Puan | Anlam |
+| Ritim puanı | Anlam |
 |---|---|
-| 71 ve üstü | insan metinlerinin üst %75'i içinde |
-| 57-70 | insan metinlerinin alt dilimi; sapan 2-4 ölçüye bak |
-| 57 altı | insan metinlerinin %90'ından kötü; yapı şablon gibi |
+| 74 ve üstü | insan metinlerinin üst %75'i içinde |
+| 61-73 | insan metinlerinin alt dilimi; sapan 2-4 ölçüye bak |
+| 60 altı | insan metinlerinin %90'ından kötü; yapı şablon gibi |
+
+`--netsiz` ile eski eşikler geçerlidir (71 ve 57), çünkü o zaman fazla sadelik de sapma sayılır.
+Netlik puanında gazete ve köşe yazılarının medyanı 66-72, en net %10'u 83'tür. 85, çoğu gazeteciden
+daha net yazmak demektir. Bilerek yüksek tutuldu.
 
 Deneme: YZ tarzı yazılmış iki örnek TR 49, EN 40 aldı. Bu bir dedektör değildir; "YZ yazdı"
 hükmü verme. "Yapısı insan metinlerinin bandından şu ölçülerde sapıyor" de.
 
 ## Akış
 
-1. Metni bir .txt dosyasına yaz (paragraflar boş satırla ayrık olsun; paragraf yapısı ölçülüyor).
-2. Denetle. Puanı ve `!!` ile işaretli sapmaları kullanıcıya kısa liste halinde ver.
-3. Kullanıcı isterse yeniden yaz: yalnız sapan ölçüleri düzelt, anlamı ve yazarın sesini koru.
-   Aşağıdaki "yeniden yazma kuralları"nı kullan. Uydurma bilgi, örnek, alıntı ekleme.
-4. Yeniden denetle. Hedef: 71+. İki turda olmuyorsa kalan sapmaları açıkla, zorlama.
+Bu akış denetleme isteğinde de, "net yaz" diye sıfırdan metin isteğinde de geçerlidir.
+
+1. **Türü ve kipi seç.** Yapılacak iş anlatılıyorsa `talimat`, bilgi veriliyorsa `aciklama`.
+2. **Önce özü yaz.** İlk cümle sonucu ya da istenen işi söyler. Okurun işine yaramayan cümleyi at.
+3. Metni bir .txt dosyasına yaz (paragraflar boş satırla ayrılsın).
+4. Denetle. `SONUÇ: GEÇMEDİ` ise nedenini ve `!!` satırlarını düzelt. Anlamı ve yazarın sesini koru,
+   uydurma bilgi, örnek, alıntı ekleme. Sayı, koşul ve istisnayı kısaltma uğruna silme.
+5. Yeniden denetle. İki turda geçmiyorsa kalan sapmayı söyle, puan için metni bozma.
+6. Kullanıcıya metni ver. Puan tablosunu yalnız isterse ya da metin geçmediyse göster.
 
 ## Açıklık ve yazım (Furkan, 23.12.2026)
 
 Bu kurallar puandan önce gelir. Puan 71 olsa da metin anlaşılmıyorsa iş bitmemiştir.
 
-1. **Şapkalı harf yazma.** a, i, u harflerinin üstüne düzeltme işareti konmaz: hal, hala, kağıt, rüzgar, resmi, milli, zeka. Alıntı ve özel yabancı adlar hariç.
+1. **Şapkalı a asla yazılmaz.** Aynı şey î ve û için de geçerli. a, i, u harflerinin üstüne düzeltme işareti konmaz: hal, hala, kağıt, rüzgar, resmi, milli, zeka. Alıntı ve özel yabancı adlar hariç.
 2. **Hiç bilmeyen birine sunum yapıyormuş gibi yaz.** Okuyan "bu ne demek?" diye sormak zorunda kalıyorsa cümle yanlıştır.
 3. **Benzetme yerine işlemi yaz.** Harita, uydu, tablo ya da veri "tanımaz, bakar, konuşur, buluşur, taşır" gibi fiil almaz. Kimin ne yaptığını söyle.
 4. **Başlık tek başına okununca anlaşılmalı.** İşlemin sonucunu söyler.
@@ -67,13 +91,54 @@ Bu kurallar puandan önce gelir. Puan 71 olsa da metin anlaşılmıyorsa iş bit
 
 Ritim ölçüsü bu kurallarla çelişirse açıklık kazanır: açık bir kısa cümleyi yalnız puan için uzatma.
 
+## Net yazım kuralları (ASD-STE100 Issue 9'dan uyarlama)
+
+Parantezdeki sayı standardın kural numarasıdır. (A) araç ölçer, (S) sen bakarsın.
+
+**Cümle**
+1. Türkçede talimat en çok 16, açıklama en çok 20 kelime. İngilizcede 20 ve 25. (A, 5.1 ve 6.3)
+2. Kısaltmak için özneyi, nesneyi, eki atma. Eksik cümle kısa değil, muğlaktır. (S, 4.2)
+3. Bir cümlede tek bilgi, talimatta tek iş. (A, 5.2)
+4. Koşul önce gelir: "Işık yanarsa cihazı kapat." (S, 5.4)
+5. Yapan belliyse özne yap. Edilgen yalnız yapan bilinmiyorsa kalır. (A, 3.6)
+6. Yalın zaman: "-mektedir" yerine "-ir", "-miş oldu" yerine "-di". (A, 3.2 ve 3.4)
+7. İşi fiille söyle: "kontrolünü gerçekleştir" yerine "kontrol et". (A, 3.7)
+8. Noktalı virgül yok. (A, 8.1)
+
+**Sözcük**
+9. Bir şeyin adı metin boyunca tek. Önce "müşteri" dediysen sonra "kullanıcı" deme. (S, 1.11)
+10. Bir sözcük metinde tek anlamda kullanılır. (S, 1.3)
+11. En kısa ve en bilinen sözcüğü seç. Jargon ve kendi uydurduğun kısaltma yok. (A kısmen, 1.9 ve 1.10)
+12. Üst üste en çok 3 ad. "Veri tabanı bağlantı hata mesajı" yerine "veri tabanına bağlanırken çıkan hata mesajı". (A, 2.1)
+
+**Paragraf**
+13. Bir paragraf tek konu, en çok 6 cümle. (A, 6.5 ve 6.6)
+14. Bilgiyi adım adım ver: önce bilinen, sonra yeni. Ritimdeki "verilen-yeni bağı" bunu ölçer. (A, 6.1)
+15. Üçten çok koşul ya da adım varsa düz yazıya gömme, liste yap. (S, 4.3)
+16. Uyarı önce emri ya da koşulu, sonra riski söyler. (S, 7.2 ve 7.3)
+
+**İnsani kalması için (standartta yok, bizim ek)**
+17. Dört kısa cümleyi (6 kelime ve altı) üst üste dizme. (A)
+18. Bağlaç silmek netlik değildir. "Ama, çünkü, yani, oysa" düşünceyi taşır, kalsın. (4.4)
+19. Yazarın sesi, kişisel gözlemi ve duygusu metnin parçasıdır. Teknik metin değilse onu budama.
+
+| Önce | Sonra |
+|---|---|
+| Sistem güncellemesinin gerçekleştirilmesi akabinde cihazın yeniden başlatılması gerekmektedir. | Sistemi güncelle. Sonra cihazı yeniden başlat. |
+| Başvurular, komisyon tarafından değerlendirilmekte olup sonuçlar e-posta ile iletilmektedir. | Komisyon başvuruları değerlendirir. Sonucu size e-postayla bildirir. |
+
+**Dürüst sınır:** Bu, resmi STE uygunluğu değildir. Standart yalnız İngilizce içindir ve yaklaşık 900 kelimelik
+kapalı sözlük ister. Biz sözlüğü denetlemiyoruz. Havacılık ya da savunma belgesi istenirse bunu söyle,
+standardın kendisine yönlendir (asd-ste100.org, ücretsiz). Kanıt da sınırlıdır: kontrollü dil en çok zor metinde ve
+dili sonradan öğrenen okurda işe yarar, kolay metinde kazanç azdır. Kaynaklar: `KAYNAKLAR-STE100.txt`.
+
 ## Yeniden yazma kuralları (derlemden)
 
 En çok ayırt eden ölçüler, önem sırasıyla:
 
 1. **Cümle uzunluğu çeşitliliği** (değişim katsayısı, insan medyanı 0.55-0.58, alt sınır ~0.45).
    YZ metninde cümleler aynı boyda (0.24). Kısa bir vurgu cümlesi (3-7 kelime) ile uzun bir
-   açıklama cümlesini (25+ kelime) yan yana koy.
+   açıklama cümlesini (15-20 kelime) yan yana koy. `--netsiz` ise 25+ olabilir.
 2. **Ardışık cümle farkı** (art arda iki cümlenin kelime farkı, insan medyanı ~10). İki eşit boy cümleyi peş peşe dizme.
 3. **Verilen-yeni bağı**: insan cümlesi bir önceki cümlenin bir ad ya da fiiline döner (cümlelerin
    içerik sözcüklerinin %10-16'sı öncekinden gelir). Her cümlede yeni konu açma; önceki cümlenin

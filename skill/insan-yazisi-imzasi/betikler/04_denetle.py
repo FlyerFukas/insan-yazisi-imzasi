@@ -5,14 +5,16 @@ yerleştirir; bandın dışındaki ölçüleri "imzadan sapma" olarak, ne yapıl
 listeler. Bir 0-100 "imza uyumu" puanı verir (bant içindeki ölçülerin ağırlıklı oranı).
 Kullanım: python cozumleme/04_denetle.py metin.txt [--dil tr|en] [--tur haber|kose|deneme|akademik] [--json]
 """
-import argparse, json, re, sys
+import argparse, json, os, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import importlib
 coz = importlib.import_module("02_cozumle")
+net = importlib.import_module("07_netlik")
 
 KOK = Path(__file__).resolve().parent.parent
+HEDEF_IMZA, HEDEF_NET = 74, 85  # insan p25; netlikte gazeteci p90'ının üstü
 
 # Ölçü: (ağırlık, açıklama, düşükse öneri, yüksekse öneri)
 OLCULER = {
@@ -48,13 +50,21 @@ def tur_bandi(imza, tur, olcu):
     return t.get(olcu) or imza["belge_olcu"].get(olcu)
 
 
-def denetle(metin, dil, tur=None):
+# Net yazımda "fazla sade" kusur sayılmaz: bu ölçülerin yalnız üst sınırı geçerlidir
+SADELIK_SERBEST = {"ort_cumle", "ort_derinlik", "ort_mdd", "yan_cumle_orani"}
+
+
+def denetle(metin, dil, tur=None, kip=None):
+    """kip: None = yalnız ritim imzası; 'aciklama' ya da 'talimat' = netlik (STE) denetimi de."""
     imza = json.loads((KOK / "imza" / f"imza_{dil}.json").read_text(encoding="utf-8"))
     coz.AGAC.mkdir(parents=True, exist_ok=True)
     nlp = coz.boru(dil)
-    cs, ps = coz.belge_cozumle("_denetim", metin, nlp, dil)
-    oz = coz.belge_ozet("_denetim", dil, metin, cs, ps)
-    (coz.AGAC / "_denetim.conllu").unlink(missing_ok=True)
+    ad = f"_denetim_{os.getpid()}"  # aynı anda çalışan denetimler karışmasın
+    cs, ps = coz.belge_cozumle(ad, metin, nlp, dil)
+    oz = coz.belge_ozet(ad, dil, metin, cs, ps)
+    agac = coz.AGAC / f"{ad}.conllu"
+    netlik = net.denetle_netlik(agac.read_text(encoding="utf-8"), dil, kip) if kip else None
+    agac.unlink(missing_ok=True)
     sonuc, top_a, uyan_a = [], 0, 0
     for k, (a, ad, dus, yuk) in OLCULER.items():
         bant = tur_bandi(imza, tur, k) if tur else imza["belge_olcu"].get(k)
@@ -62,21 +72,37 @@ def denetle(metin, dil, tur=None):
             continue
         v = float(oz[k])
         durum = "bantta" if bant["p10"] <= v <= bant["p90"] else "dusuk" if v < bant["p10"] else "yuksek"
+        if kip and durum == "dusuk" and k in SADELIK_SERBEST:
+            durum = "bantta"
+        if kip and durum == "yuksek" and k == "okunabilirlik":  # kolay okunmak hedefin kendisi
+            durum = "bantta"
         top_a += a
         uyan_a += a if durum == "bantta" else 0
         sonuc.append({"olcu": k, "ad": ad, "deger": v, "p10": bant["p10"], "medyan": bant["medyan"],
                       "p90": bant["p90"], "durum": durum,
                       "oneri": dus if durum == "dusuk" else yuk if durum == "yuksek" else ""})
-    return {"puan": round(100 * uyan_a / (top_a or 1)), "ozet": oz, "olculer": sonuc}
+    return {"puan": round(100 * uyan_a / (top_a or 1)), "ozet": oz, "olculer": sonuc, "netlik": netlik}
 
 
 def yazim_uyarisi(metin, dil):
-    """Puana girmez: şapkalı harf ve cansız özneye insan fiili (Furkan, 23.12.2026)."""
+    """Şapkalı harf teslimi durdurur; cansız özneye insan fiili yalnız uyarıdır (Furkan, 23.12.2026)."""
     if dil != "tr":
         return []
-    u = [f"şapkalı harf: {w}" for w in dict.fromkeys(re.findall(r"\w*[\u00e2\u00ee\u00fb\u00c2\u00ce\u00db]\w*", metin))]
+    u = [f"şapkalı harf: {w}" for w in net.sapkasiz(metin)[1]]
     kalip = r"[^.!?\n]*\b(?:harita|uydu|veri|tablo|sayı|kare)\w*\b[^.!?\n]*\b(?:tanımaz|tanımıyor|bakar|konuşur|konuşuyor|buluşur|buluştu|buluşturur)\b[^.!?\n]*"
     return u + [f"muğlak olabilir, işlemi yaz: {m.strip()}" for m in re.findall(kalip, metin, flags=re.I)]
+
+
+def hukum(r):
+    """İki puan da eşiği geçmeli, şapkalı harf kalmamalı."""
+    neden = []
+    if r["puan"] < HEDEF_IMZA:
+        neden.append(f"ritim {r['puan']} < {HEDEF_IMZA}")
+    if r["netlik"] and r["netlik"]["puan"] < HEDEF_NET:
+        neden.append(f"netlik {r['netlik']['puan']} < {HEDEF_NET}")
+    if any(u.startswith("şapkalı") for u in r["yazim"]):
+        neden.append("şapkalı harf var")
+    return neden
 
 
 def main():
@@ -84,23 +110,42 @@ def main():
     ap.add_argument("dosya")
     ap.add_argument("--dil")
     ap.add_argument("--tur")
+    ap.add_argument("--kip", choices=["aciklama", "talimat"], default="aciklama", help="netlik sınırı: açıklama ya da talimat")
+    ap.add_argument("--netsiz", action="store_true", help="netlik denetimini kapat, yalnız ritim")
+    ap.add_argument("--duzelt", action="store_true", help="şapkalı harfleri dosyada düzelt")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     metin = Path(a.dosya).read_text(encoding="utf-8")
     dil = a.dil or ("tr" if re.search(r"[çğışöüÇĞİŞÖÜ]", metin) else "en")
-    r = denetle(metin, dil, a.tur)
+    if a.duzelt and dil == "tr":
+        metin, degisen = net.sapkasiz(metin)
+        if degisen:
+            Path(a.dosya).write_text(metin, encoding="utf-8")
+            print("şapkası kaldırılan:", ", ".join(degisen), file=sys.stderr)
+    r = denetle(metin, dil, a.tur, None if a.netsiz else a.kip)
     r["yazim"] = yazim_uyarisi(metin, dil)
+    r["eksik"] = hukum(r)
     if a.json:
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return
-    print(f"İmza uyumu: {r['puan']}/100  (dil={dil}, tür={a.tur or 'tümü'})\n")
+    n = r["netlik"]
+    print("SONUÇ: " + ("GEÇTİ" if not r["eksik"] else "GEÇMEDİ (" + "; ".join(r["eksik"]) + ")"))
+    print(f"İmza uyumu (ritim): {r['puan']}/100, hedef {HEDEF_IMZA}  (dil={dil}, tür={a.tur or 'tümü'})")
+    if n:
+        print(f"Netlik (STE uyarlaması): {n['puan']}/100, hedef {HEDEF_NET}  (kip={n['kip']}, cümle sınırı {n['sinir']} kelime)")
+    if r["ozet"]["kelime"] < 150:
+        print(f"Not: metin {r['ozet']['kelime']} kelime. 150 kelimenin altında ritim puanı güvenilmez.")
+    print()
+    for u in r["yazim"]:
+        print(f"!! {u}")
+    for b in n["bulgular"] if n else []:
+        yer = f"{b['cumle']}. cümle" if b["cumle"] else b["metin"]
+        print(f"!! [{b['kural']}] {yer}: {b['metin']}\n     -> {b['oneri']}")
     for s in sorted(r["olculer"], key=lambda s: s["durum"] == "bantta"):
         isaret = "  " if s["durum"] == "bantta" else "!!"
         print(f"{isaret} {s['ad']:<32} {s['deger']:>8}  bant {s['p10']}-{s['p90']} (medyan {s['medyan']})")
         if s["oneri"]:
             print(f"     -> {s['oneri']}")
-    for u in r["yazim"]:
-        print(f"!! {u}")
 
 
 if __name__ == "__main__":
