@@ -73,6 +73,13 @@ Metin 150 kelimeden kısaysa ritim puanına güvenme.
 
 Bu depoda yalnız PLOS ONE makalelerinin tam metni var, çünkü lisansları paylaşmaya izin veriyor. Öbür metinlerin hakları yazarlarına ait. Onların yerine [adres listesini](derlem/katalog.csv) ve ölçüm sonuçlarını koyduk. Aracı kullanmak için metinlere ihtiyacın yok.
 
+Ölçümleri kendin tekrarlamak istersen metinleri bilgisayarına indirebilirsin. Aşağıdaki son komut 115 metni kendi sitelerinden indirir ve temizler. İş yaklaşık yarım dakika sürer. Bir site sayfasını kaldırırsa komut o metnin adını yazar.
+
+```
+.venv\Scripts\python -m pip install requests beautifulsoup4 trafilatura lxml
+.venv\Scripts\python cozumleme\01_topla.py --katalogdan
+```
+
 ## Claude ile kullanım
 
 [skill/insan-yazisi-imzasi](skill/insan-yazisi-imzasi) klasörünü `~/.claude/skills/` altına kopyala. Sonra Claude'a "bunu net yaz" ya da "imzaya göre denetle" de.

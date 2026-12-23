@@ -3,9 +3,12 @@
 Kaynaklar: Bianet (TR haber/köşe), Paul Graham ve Joel Spolsky (EN deneme),
 BBC News arşivi (EN haber), PLOS ONE (EN akademik, CC-BY).
 Ham HTML derlem/ham/, düz metin derlem/metin/, künye derlem/katalog.csv.
-Kullanım: python cozumleme/01_topla.py [--hedef-tr 60]
+Kullanım:
+  python cozumleme/01_topla.py --katalogdan   katalogdaki 115 metni adreslerinden geri kurar
+  python cozumleme/01_topla.py [--hedef-tr 60]  kataloğa yeni metin arar
 """
-import argparse, csv, hashlib, json, random, re, sys, time
+import argparse, csv, hashlib, importlib, json, random, re, sys, time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import requests
@@ -217,13 +220,41 @@ def plos(kayitlar, hedef):
                re.sub("<[^>]+>", "", doc.get("title_display", "")))
 
 
+def katalogdan():
+    """Katalogdaki adreslerden eksik ham sayfaları indir, sonra metni çıkar (01c) ve temizle (01b)."""
+    eksik = [s for s in katalog_oku().values() if not (HAM / f"{s['kimlik']}.html").exists()]
+    print(f"indirilecek sayfa: {len(eksik)}", flush=True)
+
+    def indir(s):
+        url = s["url"]
+        if s["kaynak"] == "plos":  # paragraflar için makalenin XML hali
+            url = url.replace("/article?id=", "/article/file?id=") + "&type=manuscript"
+        r = getir(url)
+        if r:
+            (HAM / f"{s['kimlik']}.html").write_text(r.text, encoding="utf-8")
+        return s, bool(r)
+
+    with ThreadPoolExecutor(6) as havuz:
+        inmeyen = [s for s, tamam in havuz.map(indir, eksik) if not tamam]
+    for s in inmeyen:
+        print("  ! inmedi:", s["kimlik"], s["url"])
+    print(f"indi: {len(eksik) - len(inmeyen)}, inmedi: {len(inmeyen)}", flush=True)
+    sys.argv = sys.argv[:1]
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    importlib.import_module("01c_hamdan_kur").main()
+    importlib.import_module("01b_temizle").main()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hedef-tr", type=int, default=60)
     ap.add_argument("--kaynak", nargs="*", default=["plos", "paulgraham", "joel", "bbc", "bianet"])
+    ap.add_argument("--katalogdan", action="store_true", help="katalogdaki metinleri adreslerinden geri kur")
     a = ap.parse_args()
     HAM.mkdir(parents=True, exist_ok=True)
     METIN.mkdir(parents=True, exist_ok=True)
+    if a.katalogdan:
+        return katalogdan()
     kayitlar = katalog_oku()
     hedefler = {"bianet": a.hedef_tr, "paulgraham": 16, "joel": 12, "bbc": 15, "plos": 12}
     islev = {"bianet": bianet, "paulgraham": paulgraham, "joel": joel, "bbc": bbc, "plos": plos}
