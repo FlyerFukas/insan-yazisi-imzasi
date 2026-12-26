@@ -84,6 +84,7 @@ Aynı başlıkları üç yapay zeka modeline yazdırdık: Claude Sonnet, Claude 
 | İnsan, İngilizce | 53 | 13 (%25) | 12 (%23) |
 | Yapay zeka, Türkçe | 79 | 67 (%85) | 73 (%92) |
 | Yapay zeka, İngilizce | 33 | 31 (%94) | 33 (%100) |
+| Yapay zeka, İngilizce, sonradan eklenen Gemma | 17 | ölçülmedi | 17 (%100) |
 
 Tabloda ritim, bağlam ve kalıp denetimleri var. Netlik ve imla yok.
 

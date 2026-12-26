@@ -6,6 +6,12 @@
 - Skill yapıldı: ~/.claude/skills/insan-yazisi-imzasi (kopyası skill/). Deneme: 37 -> 74.
 - GitHub: FlyerFukas/insan-yazisi-imzasi (herkese açık, 21 Aralık 2026). Telifli tam metinler ve .conllu ağaçları depo dışı; yerelde 01_topla + 01c_hamdan_kur + 01b_temizle ile geri kurulur.
 
+## 26 Aralık 2026 (4)
+- İngilizce Gemma eksiği kapandı: aynı 17 başlıkla 17 metin Colab'de (T4, `ollama gemma4:e4b`, yereldekiyle aynı model ve istem) üretildi, 9 dakika, ~0,2 birim. Metinler yerelde `derlem/yz/`, katalog ve `ciktilar/` yenilendi.
+- Dış sınama: eşik seçiminde kullanılmamış bu 17 metnin 17'si takıldı (ritim 13, bağlam 11, kalıp 15). Aynı hesap eski sayıları da verdi: EN 33/33, TR 73/79.
+- En güçlü İngilizce izler Gemma'da da aynı: MTLD, tek cümlelik paragraf, kopuk cümle oranı, verilen-yeni bağı, kalıp. `ort_mdd` elendi (Gemma'yı ayırmıyor), zaten ağırlığı 0. Türkçe sonuçlar değişmedi.
+- Açık: başlıklar eskilerle aynı, sınama tam bağımsız değil. İnsan metninde yanlış takılma (EN %23) yeniden ölçülmedi. Dal `gemma-en-karsilastirma`, main'e alınmadı.
+
 ## 26 Aralık 2026 (3)
 - YZ kalıp sözleri depoya katıldı: `11_kalip.py`. Adaylar yz-iz-denetimi'nden, seçim sayımla. Sınır 1000 kelimede TR 6, EN 5, `04_denetle.py` içinde durdurucu.
 - İnsan ve YZ karşılaştırması: `10_yz_uret.py` (Sonnet 47, Haiku 37, Gemma 28 metin), `12_karsilastir.py`, sonuç `ciktilar/yz_karsilastirma.csv`. YZ metinleri paylaşılmaz (gerçek kişilerle uydurma haber), yerelde `derlem/yz/`.
