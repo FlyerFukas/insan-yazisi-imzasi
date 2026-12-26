@@ -15,8 +15,9 @@ oradan üretilen imzayı ve denetim aracını taşır.
 | Denetim | Neyi ölçer | Hedef |
 |---|---|---|
 | Netlik | ASD-STE100 kurallarının uyarlaması: her cümle tek okumada anlaşılıyor mu | 85 |
-| Ritim (imza uyumu) | cümle boyları, bağ, paragraf düzeni insan metnine benziyor mu | 74 |
+| Ritim (imza uyumu) | cümle boyları, bağ, paragraf düzeni insan metnine benziyor mu | 73 |
 | Şapkalı harf | tek bir tane bile varsa metin GEÇMEZ | 0 |
+| Bağlam | cümlenin içerik sözcüklerinden kaçı önceki cümlede de var (ortalama). 8 cümleden kısa metinde ve `talimat` kipinde aranmaz | en az 0,04 |
 | İmla | her yerde yanlış olan yazım (`!!`). `?` ile gelenler yalnız uyarıdır | 0 kesin yanlış |
 
 İkisi çelişmez: STE yalnız **üst** sınır koyar. 4 kelimelik cümle ile 18 kelimelik cümle yan yana
@@ -50,8 +51,8 @@ Metin beş katmanda çözümlenir (Stanza bağımlılık ağacı): belge > parag
 
 | Ritim puanı | Anlam |
 |---|---|
-| 74 ve üstü | insan metinlerinin üst %75'i içinde |
-| 61-73 | insan metinlerinin alt dilimi; sapan 2-4 ölçüye bak |
+| 73 ve üstü | insan metinlerinin üst %75'i içinde |
+| 61-72 | insan metinlerinin alt dilimi; sapan 2-4 ölçüye bak |
 | 60 altı | insan metinlerinin %90'ından kötü; yapı şablon gibi |
 
 `--netsiz` ile eski eşikler geçerlidir (71 ve 57), çünkü o zaman fazla sadelik de sapma sayılır.
@@ -140,10 +141,11 @@ Kaynak listesi ve hangi makaleden ne alındığı: `KAYNAKLAR-DIL.txt`.
 
 **Bağlam**
 1. Her cümle öncekine bir şeyle bağlanır: ortak ad, zamir, bağlaç, aynı eylem ya da Türkçede düşen özne. (A)
-   İnsan metninde de altı cümleden biri bağsızdır. Hepsini bağlamaya çalışma, araç yalnız fazlasını söyler.
+   Metin genelinde sözcük dönüşü 0,04'ün altındaysa metin geçmez ve araç kopuk cümleleri gösterir. İnsan metninde de
+   altı cümleden biri bağsızdır, hepsini bağlamaya çalışma. Sınıra takılırsan bağlaç ekleme, önceki cümlenin adını taşı.
 2. Konu sürüyorsa özneyi yineleme: "Müdür kararı açıkladı. Müdür planı gösterdi." yerine "Müdür kararı açıkladı,
    sonra planı gösterdi." Konu değişince adı yeniden yaz. (A)
-3. Art arda her cümlede yeni bir varlık açma. Okuru yoran şey zamir değil, hızla değişen konudur. (A)
+3. Art arda her cümlede yeni bir varlık açma. Okuru yoran şey zamir değil, hızla değişen konudur. (S)
 4. Eylemi eylemle söyle. Okurun beğenisiyle en çok eylem sayısı ilişkili çıktı, ortalama cümle uzunluğu ilişkisiz. (A)
 
 **Cümle: önce anlatım bozukluğuna bak**
@@ -155,8 +157,9 @@ Kaynak listesi ve hangi makaleden ne alındığı: `KAYNAKLAR-DIL.txt`.
 
 **İmla**
 10. Ayrı: "bir şey, her şey, ya da, pek çok, art arda, fark et-, var mı". Bitişik: "birçok, birkaç, hiçbir, herhangi". (A)
-11. "de, da" bağlacı ayrı, eki bitişik. "ki" bağlacı ayrı, "evdeki" bitişik. Araç yalnız bir bölümünü görür. (S)
-12. Sayıya gelen ek kesmeyle: 2005'te. Dil adı ve çoğul almış ad kesmesiz: Türkçenin, Türklerin. (A)
+11. "de, da" bağlacı ayrı, eki bitişik. "ki" bağlacı ayrı, "evdeki" bitişik. Araç "sırasındada", "olsada", "geliyormusun" gibi kesin olanları yakalar;
+    "Onlarda geldi" gibi iki okunuşlu "de" yanlışlarının çoğunu göremez, onları sen oku. (A kısmen)
+12. Sayıya ve özel ada gelen ek kesmeyle: 2005'te, Ankara'ya. Araç yalnız il, ülke ve yaygın adları kesin bilir. Dil adı ve çoğul almış ad kesmesiz: Türkçenin, Türklerin. (A)
 13. Noktalamadan önce boşluk yok, sonra bir boşluk var. "ve, veya, ya da" önünde virgül gerekmez. (A)
 
 Araç tırnak içindeki kısa alıntıyı (60 karaktere kadar) denetlemez ve düzeltmez. Uzun alıntıdaki yanlışı da sen düzeltme.
@@ -196,7 +199,6 @@ En çok ayırt eden ölçüler, önem sırasıyla:
 | virgül / 1000 | 34 / 52 / 87 | 47 / 56 / 82 | 44 / 64 / 98 | 26 / 38 / 48 | 29 / 41 / 58 | 35 / 50 / 62 |
 | karşıtlık bağlacı / 1000 | 0 / 0 / 7.8 | 0 / 0 / 6.1 | 0.6 / 3.6 / 6.2 | 4.0 / 9.0 / 14.8 | 7.7 / 10.4 / 14.0 | 2.3 / 5.2 / 7.3 |
 | ekleme bağlacı / 1000 | 0 / 0 / 3.6 | 0 / 0.6 / 4.5 | 0.0 / 1.7 / 3.6 | 1.0 / 3.3 / 8.8 | 0 / 0 / 1.2 | 0.6 / 2.4 / 4.9 |
-| bağsız geçiş oranı | 0.01 / 0.17 / 0.42 | 0.01 / 0.13 / 0.22 | 0.04 / 0.09 / 0.21 | 0.07 / 0.24 / 0.26 | 0.05 / 0.15 / 0.23 | 0.08 / 0.13 / 0.19 |
 | aynı öznenin yinelenmesi | 0.00 / 0.00 / 0.05 | 0.00 / 0.00 / 0.10 | 0.00 / 0.03 / 0.06 | 0.00 / 0.00 / 0.01 | 0.00 / 0.01 / 0.05 | 0.02 / 0.06 / 0.12 |
 | cümle başına eylem | 0.46 / 2.68 / 3.71 | 2.12 / 2.56 / 3.45 | 2.17 / 2.84 / 3.84 | 1.95 / 2.78 / 3.42 | 1.98 / 2.41 / 3.28 | 2.08 / 2.45 / 3.06 |
 

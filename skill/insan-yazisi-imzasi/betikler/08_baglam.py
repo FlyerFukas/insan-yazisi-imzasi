@@ -7,6 +7,8 @@ Dayandığı makaleler (tam künye: derlem/makaleler.csv):
   ve cümleler arası söylem bağları açıklar.
 - Türkçede özne boş artgönderim çalışması (Dilbilim Araştırmaları, 2008): konu sürüyorsa özne düşer,
   konu değişince ad ya da adıl gelir. Bu yüzden düşen özne de bağ sayılır.
+- Denendi, puana alınmadı: bağsız geçiş oranı. Karıştırılmış metni gerçek metinden ayıramadı, yalnız kopuk
+  cümlelerin yerini göstermekte kullanılır. Kararı 04_denetle'deki verilen-yeni sınırı verir.
 - Denendi, alınmadı: giriş ile son paragrafın ortak adları. İnsan metninde de sıfıra yakın, ayırt etmiyor.
 Girdi: 02_cozumle'nin yazdığı CoNLL-U metni ("# paragraf = N" satırlarıyla).
 """

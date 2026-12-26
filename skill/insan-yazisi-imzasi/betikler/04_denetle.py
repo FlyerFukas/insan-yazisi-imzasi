@@ -16,7 +16,10 @@ baglam = importlib.import_module("08_baglam")
 imla = importlib.import_module("09_imla")
 
 KOK = Path(__file__).resolve().parent.parent
-HEDEF_IMZA, HEDEF_NET = 74, 85  # insan p25; netlikte gazeteci p90'ının üstü
+# Cümlenin içerik sözcüklerinden kaçı önceki cümlede de var (metin ortalaması). Cümleleri karıştırılmış
+# metinlerin %90-100'ü bu sınırın altında kalır, 182 insan metninden yalnız 6'sı kalır.
+BAG_SINIRI, BAG_EN_AZ_CUMLE = 0.04, 8
+HEDEF_IMZA, HEDEF_NET = 73, 85  # insan p25; netlikte gazeteci p90'ının üstü
 
 # Ölçü: (ağırlık, açıklama, düşükse öneri, yüksekse öneri)
 OLCULER = {
@@ -44,7 +47,6 @@ OLCULER = {
     "ort_zamir_orani": (1, "zamir oranı", "zamir az: kişisel ses yok", ""),
     "ort_soru": (1, "soru cümlesi oranı", "", "soru fazla"),
     "okunabilirlik": (1, "okunabilirlik", "metin çok ağır", "metin çok basit"),
-    "b_kopuk_oran": (2, "bağsız geçiş oranı", "", "cümleler öncekine bağlanmıyor: ortak ad, zamir ya da bağlaç koy, ya da sırayı değiştir"),
     "b_ozne_yineleme": (1, "aynı öznenin yinelenmesi", "", "aynı özne art arda yazılmış: konu sürüyorsa özneyi düşür ya da zamir kullan"),
     "b_eylem_cumle": (1, "cümle başına eylem", "eylem az: ad yığınını eyleme çevir", "bir cümleye çok eylem sığmış"),
 }
@@ -103,6 +105,11 @@ def yazim_uyarisi(metin, dil):
     return u + [f"muğlak olabilir, işlemi yaz: {m.strip()}" for m in re.findall(kalip, metin, flags=re.I)]
 
 
+def bagsiz(r):
+    talimat = r["netlik"] and r["netlik"]["kip"] == "talimat"  # adım listesinde sözcük dönüşü beklenmez
+    return not talimat and r["ozet"]["cumle"] >= BAG_EN_AZ_CUMLE and r["ozet"]["ort_verilen_yeni"] < BAG_SINIRI
+
+
 def hukum(r):
     """İki puan da eşiği geçmeli, şapkalı harf kalmamalı."""
     neden = []
@@ -111,6 +118,8 @@ def hukum(r):
         neden.append(f"ritim {r['puan']} < {HEDEF_IMZA}")
     if r["netlik"] and r["netlik"]["puan"] < HEDEF_NET:
         neden.append(f"netlik {r['netlik']['puan']} < {HEDEF_NET}")
+    if bagsiz(r):
+        neden.append(f"bağlam: cümleler birbirine bağlanmıyor ({r['ozet']['ort_verilen_yeni']} < {BAG_SINIRI})")
     yanlis = sum(b["duzey"] == "kesin" for b in r["imla"])
     if yanlis:
         neden.append(f"imla: {yanlis} kesin yanlış")
@@ -159,8 +168,8 @@ def main():
         print(f"!! [{b['kural']}] {yer}: {b['metin']}\n     -> {b['oneri']}")
     for b in sorted(r["imla"], key=lambda b: b["duzey"] != "kesin"):
         print(f"{'!!' if b['duzey'] == 'kesin' else ' ?'} [imla] {b['yer'].strip()}\n     -> {b['neden']}")
-    if any(s["olcu"] == "b_kopuk_oran" and s["durum"] == "yuksek" for s in r["olculer"]):
-        for k in r["kopuk"][:5]:
+    if bagsiz(r):
+        for k in r["kopuk"][:8]:
             print(f"!! [bağlam] {k['cumle']}. cümle öncekine bağlanmıyor: {k['metin']}")
     for s in sorted(r["olculer"], key=lambda s: s["durum"] == "bantta"):
         isaret = "  " if s["durum"] == "bantta" else "!!"

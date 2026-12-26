@@ -6,6 +6,12 @@
 - Skill yapıldı: ~/.claude/skills/insan-yazisi-imzasi (kopyası skill/). Deneme: 37 -> 74.
 - GitHub: FlyerFukas/insan-yazisi-imzasi (herkese açık, 21 Aralık 2026). Telifli tam metinler ve .conllu ağaçları depo dışı; yerelde 01_topla + 01c_hamdan_kur + 01b_temizle ile geri kurulur.
 
+## 26 Aralık 2026 (2)
+- Bağlam denetimi düzeltildi: bağsız geçiş oranı puandan çıktı (karışık metni ayıramıyordu), yerine verilen-yeni sınırı 0,04 durdurucu oldu. Karışık 62 metinden kalan 26'dan 60'a çıktı. Hedef ritim 73 (Türkçe alt çeyrek).
+- İmla: bitişik "mi, ki, de", kesmesiz il/ülke/kişi adı, yeni yanlış yazımlar. İstisnalar Zemberek sözlüğünden çıkarıldı.
+- Doğrulandı: BOUN test setinde yakalama 9'dan 39'a (506 hatalı), sözlükteki 106 bin biçimle yanlış alarm tarandı.
+- Açık: iki okunuşlu "de" (Onlarda geldi) kuralla çözülmüyor, eğitilmiş model gerekir.
+
 ## 26 Aralık 2026
 - 2000-2010 arası 67 dil makalesi (34 TR, 33 EN; imla, söz dizimi, cümle, bağlam) derleme eklendi: `01d_makaleler.py`, `derlem/makaleler.csv`. PDF'leri `Music/OCR` okur, bozuk metin katmanında kendisi zorla OCR yapar.
 - Derlem 182 metin. Makaleler yalnız `akademik` bandına girer, genel bantlar değişmedi (karşılaştırıldı). Türkçe `akademik` türü ilk kez var.

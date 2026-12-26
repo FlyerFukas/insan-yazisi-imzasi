@@ -1,28 +1,28 @@
 {
  "insan_en_genel_netsiz": {
-  "puan": 82,
+  "puan": 81,
   "sapmalar": [
-   "p10=59",
-   "p25=69",
-   "ort=78.2",
+   "p10=58",
+   "p25=70",
+   "ort=78.4",
    "n=53"
   ]
  },
  "insan_tr_genel_netsiz": {
-  "puan": 80,
+  "puan": 81,
   "sapmalar": [
-   "p10=56",
-   "p25=72",
-   "ort=79.1",
+   "p10=57",
+   "p25=73",
+   "ort=79.4",
    "n=62"
   ]
  },
  "insan_en_genel_net": {
-  "puan": 85,
+  "puan": 84,
   "sapmalar": [
-   "p10=64",
-   "p25=72",
-   "ort=80.5",
+   "p10=62",
+   "p25=76",
+   "ort=80.9",
    "n=53"
   ]
  },
@@ -30,26 +30,26 @@
   "puan": 84,
   "sapmalar": [
    "p10=62",
-   "p25=74",
-   "ort=81.5",
+   "p25=73",
+   "ort=81.9",
    "n=62"
   ]
  },
  "insan_en_akademik_net": {
-  "puan": 82,
+  "puan": 81,
   "sapmalar": [
-   "p10=60",
-   "p25=74",
-   "ort=79.7",
+   "p10=59",
+   "p25=73",
+   "ort=79.8",
    "n=45"
   ]
  },
  "insan_tr_akademik_net": {
-  "puan": 82,
+  "puan": 81,
   "sapmalar": [
-   "p10=64",
-   "p25=69",
-   "ort=79.6",
+   "p10=65",
+   "p25=70",
+   "ort=80.0",
    "n=34"
   ]
  },
@@ -70,7 +70,7 @@
   ]
  },
  "net_sonra_tr": {
-  "puan": 77,
+  "puan": 76,
   "sapmalar": [
    "ort_cumle",
    "ort_derinlik",
@@ -82,7 +82,7 @@
   ]
  },
  "yz_tarzi_en": {
-  "puan": 46,
+  "puan": 43,
   "sapmalar": [
    "degisim_katsayisi",
    "patlamalilik",
@@ -101,7 +101,7 @@
   ]
  },
  "yz_tarzi_tr": {
-  "puan": 54,
+  "puan": 51,
   "sapmalar": [
    "degisim_katsayisi",
    "patlamalilik",

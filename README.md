@@ -14,7 +14,7 @@ Aşağıdaki iki metin aynı şeyi anlatıyor. İlki resmi ve ağır bir dille, 
 |---|---|---|
 | [Önce](ornekler/net_once_tr.txt) | 53 | 8 |
 | [Sonra](ornekler/net_sonra_tr.txt) | 90 | 100 |
-| Hedef | 74 | 85 |
+| Hedef | 73 | 85 |
 
 ## Kurulum
 
@@ -54,11 +54,11 @@ Metin 150 kelimeden kısaysa ritim puanına güvenme.
 
 ## Puanlar nereden geliyor?
 
-**Ritim.** 2000 ile 2010 arasında yazılmış 182 metin topladık. O yıllarda metin yazan yapay zeka araçları yoktu, yani bunları insanların yazdığını biliyoruz. Her metinde cümle boylarını, paragraf düzenini ve cümlelerin birbirine nasıl bağlandığını ölçtük. Araç senin metnini bu ölçülerle karşılaştırır. İnsan metinlerinin yaklaşık dörtte üçü 74 puanı geçiyor.
+**Ritim.** 2000 ile 2010 arasında yazılmış 182 metin topladık. O yıllarda metin yazan yapay zeka araçları yoktu, yani bunları insanların yazdığını biliyoruz. Her metinde cümle boylarını, paragraf düzenini ve cümlelerin birbirine nasıl bağlandığını ölçtük. Araç senin metnini bu ölçülerle karşılaştırır. İnsan metinlerinin yaklaşık dörtte üçü 73 puanı geçiyor.
 
 **Netlik.** Uçak bakım kılavuzları için hazırlanan ASD-STE100 standardının yazım kurallarını Türkçeye uyarladık. Kural basit: kısa cümle kur, her cümlede tek iş anlat, işi kimin yaptığını yaz. Türkçe açıklamada sınır 20, talimatta 16 kelimedir.
 
-**Bağlam.** Araç her cümlenin öncekine neyle bağlandığına bakar: ortak bir ad, bir zamir, bir bağlaç ya da Türkçede düşen özne. İnsan metinlerinde yaklaşık altı cümleden biri bağsızdır. Bu oran çok yükselirse araç kopuk cümleleri gösterir. Sonuç ritim puanına girer.
+**Bağlam.** Araç, bir cümledeki sözcüklerin ne kadarının önceki cümlede de geçtiğine bakar. Bu oran çok düşükse metin geçmez ve araç kopuk cümleleri gösterir. Sınamak için 62 gerçek metnin cümlelerini karıştırdık. Bağlam denetimi karışık metinlerin 59'unu yakaladı, gerçek metinlerin yalnız 1'ine takıldı.
 
 **İmla.** "Herkez", "birşey" ve "2005te" gibi her yerde yanlış olan yazımlar metni durdurur. "Yaklaşık 40 kişi civarında" gibi şüpheli yerler yalnız uyarı alır.
 
@@ -97,7 +97,7 @@ Bu depoda yalnız ilk 12 PLOS ONE makalesinin tam metni var, çünkü lisanslar�
 ## Neyi yapamaz?
 
 - **Türkçe tarafı dar.** Türkçe haber ve köşe yazıları tek siteden, akademik metinler dil ve eğitim dergilerinden geldi. Türkçe deneme yok.
-- **Her imla yanlışını bulmaz.** Ayrı yazılması gereken "de" gibi hataların çoğunu göremez. Yanlış anlamda kullanılan sözcüğü de yakalayamaz.
+- **Her imla yanlışını bulmaz.** "Onlarda geldi" gibi iki okunuşlu "de" yanlışlarının çoğunu göremez. Bağımsız bir "de" yanlışı setinde ([GECTurk](https://github.com/GGLAB-KU/gecturk) deposundaki BOUN verisi) 506 hatalı cümlenin yalnız 39'unu buldu. Yanlış anlamda kullanılan sözcüğü de yakalayamaz.
 - **Az sınandı.** Örnek metinleri biz yazdık. Aracı gerçek okurlarla ya da çok sayıda yapay zeka metniyle denemedik.
 - **Resmi STE denetimi yapmaz.** Standart yalnız İngilizce içindir ve kapalı bir sözlük ister. Biz o sözlüğe bakmıyoruz.
 - **Anlamı ölçmez.** Yanlış bir bilgi de yüksek puan alabilir.
