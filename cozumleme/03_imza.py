@@ -8,11 +8,14 @@
 - İşlev sözcüğü sıklıkları (Burrows Delta için ilk 150).
 Çıktı: imza/imza_<dil>.json
 """
-import json, re, sys
+import importlib, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+baglam = importlib.import_module("08_baglam")
 
 KOK = Path(__file__).resolve().parent.parent
 CIKTI, IMZA, METIN = KOK / "ciktilar", KOK / "imza", KOK / "derlem" / "metin"
@@ -127,27 +130,32 @@ def main():
     IMZA.mkdir(exist_ok=True)
     kat = pd.read_csv(KATALOG)
     bel = pd.read_csv(CIKTI / "belgeler.csv").merge(kat[["kimlik", "kaynak", "tur", "yil"]], on="kimlik")
-    km = pd.DataFrame([{"kimlik": k, **karmasiklik(CIKTI / "agaclar" / f"{k}.conllu")} for k in bel.kimlik])
+    km = pd.DataFrame([{"kimlik": k, **karmasiklik(CIKTI / "agaclar" / f"{k}.conllu"),
+                        **baglam.olc((CIKTI / "agaclar" / f"{k}.conllu").read_text(encoding="utf-8"), k[:2])[0]} for k in bel.kimlik])
     bel = bel.merge(km, on="kimlik")
     bel.to_csv(CIKTI / "belgeler_tam.csv", index=False)
     cum = pd.read_csv(CIKTI / "cumleler.csv")
     cum = cum.merge(kat[["kimlik", "tur"]], on="kimlik")
     sayisal = [c for c in bel.columns if c not in ("kimlik", "dil", "kaynak", "tur", "yil")]
 
-    for dil, b in bel.groupby("dil"):
-        c = cum[cum.dil == dil]
+    for dil, hepsi in bel.groupby("dil"):
+        # Dil makaleleri yalnız "akademik" bandına girer; genel bant haber, köşe, deneme dengesini korur
+        b = hepsi[hepsi.kaynak != "dilbilim"]
+        c = cum[(cum.dil == dil) & cum.kimlik.isin(b.kimlik)]
         imza = {"dil": dil, "belge_sayisi": int(len(b)), "cumle_sayisi": int(len(c)),
                 "kelime_sayisi": int(b.kelime.sum()),
+                "dil_makalesi": int(len(hepsi) - len(b)),
                 "kaynaklar": b.kaynak.value_counts().to_dict(),
                 "yillar": {int(k): int(v) for k, v in b.yil.value_counts().sort_index().items()},
                 "belge_olcu": {k: dilim(b[k]) for k in sayisal},
                 "tur_olcu": {}}
-        for tur, bt in b.groupby("tur"):
+        for tur, bt in hepsi.groupby("tur"):
             imza["tur_olcu"][tur] = {"n": int(len(bt)), **{k: dilim(bt[k]) for k in
                                      ["ort_cumle", "sd_cumle", "degisim_katsayisi", "patlamalilik",
                                       "ort_derinlik", "ort_mdd", "yan_cumle_orani", "ort_edilgen",
                                       "ort_paragraf_cumle", "tek_cumle_paragraf", "mtld",
-                                      "okunabilirlik", "n_virgul_1000", "s_karsitlik_1000", "mlc", "c_s", "dc_c", "cn_c", "ulac_1000", "ortac_1000"]}}
+                                      "okunabilirlik", "n_virgul_1000", "s_karsitlik_1000", "mlc", "c_s", "dc_c", "cn_c", "ulac_1000", "ortac_1000",
+                                      "b_kopuk_oran", "b_ozne_yineleme", "b_eylem_cumle"]}}
         # Cümle düzeyi dağılımlar
         imza["cumle_uzunluk"] = dilim(c.uzunluk)
         imza["cumle_uzunluk_histogram"] = {str(k): int(v) for k, v in
@@ -163,7 +171,7 @@ def main():
         s_kol = [k for k in c.columns if k.startswith("s_")]
         imza["soylem_konum"] = {k: c.groupby("cumle_konum")[k].mean().round(3).to_dict() for k in s_kol}
         par = pd.read_csv(CIKTI / "paragraflar.csv")
-        par = par[par.kimlik.str.startswith(dil)]
+        par = par[par.kimlik.isin(b.kimlik)]
         imza["paragraf_cumle_sayisi"] = {str(k): int(v) for k, v in par.cumle_sayisi.value_counts().sort_index().head(15).items()}
         imza["paragraf_konum_kelime"] = par.groupby("konum").kelime.median().to_dict()
 
@@ -180,7 +188,7 @@ def main():
         # CoNLL-U: iskelet, bağımlılık ilişkileri, biçimbilim
         isk, rel, feat, cerceve = Counter(), Counter(), Counter(), Counter()
         n_kel = 0
-        for f in sorted((CIKTI / "agaclar").glob(f"{dil}_*.conllu")):
+        for f in (CIKTI / "agaclar" / f"{k}.conllu" for k in sorted(b.kimlik)):
             for cu in conllu_oku(f):
                 isk[iskelet(cu)] += 1
                 for w in cu:
@@ -204,7 +212,7 @@ def main():
 
         # İşlev sözcükleri (Burrows Delta)
         sayac, topk = Counter(), 0
-        for f in METIN.glob(f"{dil}_*.txt"):
+        for f in (METIN / f"{k}.txt" for k in sorted(b.kimlik)):
             s = re.findall(r"\w+", f.read_text(encoding="utf-8").lower())
             sayac.update(s)
             topk += len(s)

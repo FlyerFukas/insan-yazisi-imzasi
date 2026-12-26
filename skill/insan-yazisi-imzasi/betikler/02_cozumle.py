@@ -210,6 +210,7 @@ def main():
     ap.add_argument("--sinir", type=int, default=0, help="test için ilk N metin")
     ap.add_argument("--parca", default="", help="paralel çalışma: '2/6' = 6 parçanın 2.si (0'dan)")
     ap.add_argument("--birlestir", type=int, default=0, help="N parçanın çıktısını birleştir")
+    ap.add_argument("--desen", default="*", help="yalnız bu metinler, ör. '*_dilbilim_*'; --birlestir ile ötekiler korunur")
     a = ap.parse_args()
     AGAC.mkdir(parents=True, exist_ok=True)
     if a.birlestir:
@@ -219,10 +220,14 @@ def main():
                 with open(CIKTI / f"{ad}_{k}.csv", encoding="utf-8") as f:
                     satir += list(csv.DictReader(f))
                 (CIKTI / f"{ad}_{k}.csv").unlink()
+            if a.desen != "*":
+                eldeki = {f.stem for f in METIN.glob("*.txt")} - {f.stem for f in METIN.glob(f"{a.desen}.txt")}
+                with open(CIKTI / f"{ad}.csv", encoding="utf-8") as f:
+                    satir += [s for s in csv.DictReader(f) if s["kimlik"] in eldeki]
             yaz(CIKTI / f"{ad}.csv", sorted(satir, key=lambda s: s["kimlik"]))
         print("birleştirildi")
         return
-    dosyalar = sorted(METIN.glob("*.txt"))
+    dosyalar = sorted(METIN.glob(f"{a.desen}.txt"))
     if a.sinir:
         dosyalar = dosyalar[: a.sinir]
     ek = ""

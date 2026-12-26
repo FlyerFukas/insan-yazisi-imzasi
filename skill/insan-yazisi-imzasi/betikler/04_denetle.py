@@ -12,6 +12,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import importlib
 coz = importlib.import_module("02_cozumle")
 net = importlib.import_module("07_netlik")
+baglam = importlib.import_module("08_baglam")
+imla = importlib.import_module("09_imla")
 
 KOK = Path(__file__).resolve().parent.parent
 HEDEF_IMZA, HEDEF_NET = 74, 85  # insan p25; netlikte gazeteci p90'ının üstü
@@ -42,6 +44,9 @@ OLCULER = {
     "ort_zamir_orani": (1, "zamir oranı", "zamir az: kişisel ses yok", ""),
     "ort_soru": (1, "soru cümlesi oranı", "", "soru fazla"),
     "okunabilirlik": (1, "okunabilirlik", "metin çok ağır", "metin çok basit"),
+    "b_kopuk_oran": (2, "bağsız geçiş oranı", "", "cümleler öncekine bağlanmıyor: ortak ad, zamir ya da bağlaç koy, ya da sırayı değiştir"),
+    "b_ozne_yineleme": (1, "aynı öznenin yinelenmesi", "", "aynı özne art arda yazılmış: konu sürüyorsa özneyi düşür ya da zamir kullan"),
+    "b_eylem_cumle": (1, "cümle başına eylem", "eylem az: ad yığınını eyleme çevir", "bir cümleye çok eylem sığmış"),
 }
 
 
@@ -63,7 +68,11 @@ def denetle(metin, dil, tur=None, kip=None):
     cs, ps = coz.belge_cozumle(ad, metin, nlp, dil)
     oz = coz.belge_ozet(ad, dil, metin, cs, ps)
     agac = coz.AGAC / f"{ad}.conllu"
-    netlik = net.denetle_netlik(agac.read_text(encoding="utf-8"), dil, kip) if kip else None
+    agac_metni = agac.read_text(encoding="utf-8")
+    netlik = net.denetle_netlik(agac_metni, dil, kip) if kip else None
+    b_olcu, kopuk = baglam.olc(agac_metni, dil)
+    oz.update(b_olcu)
+    bulgu = imla.denetle_imla(metin, dil, [c for p in baglam.oku(agac_metni) for c in p])
     agac.unlink(missing_ok=True)
     sonuc, top_a, uyan_a = [], 0, 0
     for k, (a, ad, dus, yuk) in OLCULER.items():
@@ -81,7 +90,8 @@ def denetle(metin, dil, tur=None, kip=None):
         sonuc.append({"olcu": k, "ad": ad, "deger": v, "p10": bant["p10"], "medyan": bant["medyan"],
                       "p90": bant["p90"], "durum": durum,
                       "oneri": dus if durum == "dusuk" else yuk if durum == "yuksek" else ""})
-    return {"puan": round(100 * uyan_a / (top_a or 1)), "ozet": oz, "olculer": sonuc, "netlik": netlik}
+    return {"puan": round(100 * uyan_a / (top_a or 1)), "ozet": oz, "olculer": sonuc, "netlik": netlik,
+            "kopuk": [{"cumle": n, "metin": y[:110]} for n, y in kopuk], "imla": bulgu}
 
 
 def yazim_uyarisi(metin, dil):
@@ -101,6 +111,9 @@ def hukum(r):
         neden.append(f"ritim {r['puan']} < {HEDEF_IMZA}")
     if r["netlik"] and r["netlik"]["puan"] < HEDEF_NET:
         neden.append(f"netlik {r['netlik']['puan']} < {HEDEF_NET}")
+    yanlis = sum(b["duzey"] == "kesin" for b in r["imla"])
+    if yanlis:
+        neden.append(f"imla: {yanlis} kesin yanlış")
     if any(u.startswith("şapkalı") for u in r["yazim"]):
         neden.append("şapkalı harf var")
     return neden
@@ -113,16 +126,18 @@ def main():
     ap.add_argument("--tur")
     ap.add_argument("--kip", choices=["aciklama", "talimat"], default="aciklama", help="netlik sınırı: açıklama ya da talimat")
     ap.add_argument("--netsiz", action="store_true", help="netlik denetimini kapat, yalnız ritim")
-    ap.add_argument("--duzelt", action="store_true", help="şapkalı harfleri dosyada düzelt")
+    ap.add_argument("--duzelt", action="store_true", help="şapkalı harfleri ve kesin yazım yanlışlarını dosyada düzelt")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     metin = Path(a.dosya).read_text(encoding="utf-8")
     dil = a.dil or ("tr" if re.search(r"[çğışöüÇĞİŞÖÜ]", metin) else "en")
-    if a.duzelt and dil == "tr":
-        metin, degisen = net.sapkasiz(metin)
-        if degisen:
+    if a.duzelt:
+        ilk = metin
+        metin, sapkali = net.sapkasiz(metin) if dil == "tr" else (metin, [])
+        metin, yazim = imla.yazim_duzelt(metin, dil)
+        if metin != ilk:
             Path(a.dosya).write_text(metin, encoding="utf-8")
-            print("şapkası kaldırılan:", ", ".join(degisen), file=sys.stderr)
+            print("düzeltilen:", ", ".join(sapkali + [f"{e} -> {y}" for e, y in yazim]), file=sys.stderr)
     r = denetle(metin, dil, a.tur, None if a.netsiz else a.kip)
     r["yazim"] = yazim_uyarisi(metin, dil)
     r["eksik"] = hukum(r)
@@ -142,6 +157,11 @@ def main():
     for b in n["bulgular"] if n else []:
         yer = f"{b['cumle']}. cümle" if b["cumle"] else b["metin"]
         print(f"!! [{b['kural']}] {yer}: {b['metin']}\n     -> {b['oneri']}")
+    for b in sorted(r["imla"], key=lambda b: b["duzey"] != "kesin"):
+        print(f"{'!!' if b['duzey'] == 'kesin' else ' ?'} [imla] {b['yer'].strip()}\n     -> {b['neden']}")
+    if any(s["olcu"] == "b_kopuk_oran" and s["durum"] == "yuksek" for s in r["olculer"]):
+        for k in r["kopuk"][:5]:
+            print(f"!! [bağlam] {k['cumle']}. cümle öncekine bağlanmıyor: {k['metin']}")
     for s in sorted(r["olculer"], key=lambda s: s["durum"] == "bantta"):
         isaret = "  " if s["durum"] == "bantta" else "!!"
         print(f"{isaret} {s['ad']:<32} {s['deger']:>8}  bant {s['p10']}-{s['p90']} (medyan {s['medyan']})")

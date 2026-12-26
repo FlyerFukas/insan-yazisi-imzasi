@@ -1,0 +1,147 @@
+DİL MAKALELERİ (2000-2010)
+
+67 makale derleme girdi: 34 Türkçe, 33 İngilizce. Özet ve sonuç bölümlerinden parçalar okundu,
+kural çıkan makalelerde ilgili bulgular da tarandı. Makaleler baştan sona okunmadı.
+PDF'ler telifli olduğu için depoda yok; adresler derlem/makaleler.csv içinde.
+
+KURALA DÖNÜŞENLER VE DENENENLER
+
+- Regina Barzilay; Mirella Lapata (2008). Modeling Local Coherence: An Entity-Based Approach. ACL Anthology.
+  https://aclanthology.org/J08-1001.pdf
+  Alınan: bağsız geçiş ölçüsü: varlıklar cümleden cümleye taşınır
+
+- Eleni Miltsakaki; Karen Kukich (2000). The Role of Centering Theory’s Rough-Shift in the Teaching and Evaluation of Writing Skills. ACL Anthology.
+  https://aclanthology.org/P00-1052.pdf
+  Alınan: konu bağı olmayan geçişler kompozisyon puanını düşürüyor
+
+- Emily Pitler; Ani Nenkova (2008). Revisiting Readability: A Unified Framework for Predicting Text Quality. ACL Anthology.
+  https://aclanthology.org/D08-1020.pdf
+  Alınan: okur yargısı: eylem sayısı 0,42; ortalama cümle uzunluğu anlamlı ilişki vermiyor (30 gazete metni)
+
+- Florian Wolf; Edward Gibson (2005). Representing Discourse Coherence: A Corpus-Based Study. ACL Anthology.
+  https://aclanthology.org/J05-2005.pdf
+  Alınan: tutarlılık bağları ağaç değil; araç bu yüzden yalnız komşu cümleye bakar ve uzak bağı görmez
+
+- Derrick Higgins; Jill Burstein; Daniel Marcu; Claudia Gentile (2004). Evaluating Multiple Aspects of Coherence in Student Essays. ACL Anthology.
+  https://aclanthology.org/N04-1024.pdf
+  Alınan: kompozisyonda tutarlılığın birden çok yönü var
+
+- Serkan Koç; Ayşen Cem Değer (2008). Türkçe’de Özne Ad Öbeği ve Boş Artgönderim Kullanımının Türkçe’yi Yabancı Dil Olarak Öğrenen Öğrencilerdeki Gelişimsel Görünümleri. Dilbilim Araştırmaları Dergisi.
+  http://dad.boun.edu.tr/en/download/article-file/224705
+  Alınan: konu sürüyorsa Türkçede özne düşer; düşen özne bağ sayıldı
+
+- Filiz AYANOĞLU (2009). TÜRKÇEDE ZAMAN-TARZ-NEDEN-SONUÇ İLİŞKİLERİNİN ULAÇ EKLERİYLE BELİRGİNLEŞTİRİLMESİ SIKLIK YÜZDELERİ VE UZMAN UYUMLARINA DAYALI ANKET SONUÇLARI. Dil Dergisi.
+  https://dergipark.org.tr/tr/download/article-file/780172
+  Alınan: ulaç ekleri zaman, tarz, neden bağı kurar
+
+- Kadir Kaan Büyükikiz (2009). İLKÖĞRETİM 8. SINIF ÖĞRENCİLERİNİN SÖZ DİZİMİ VE ANLATIM BOZUKLUKLARI ÜZERİNE BİR ARAŞTIRMA. Türkiyat Uygulama ve Araştırma Merkezi.
+  https://dergipark.org.tr/en/download/article-file/76647
+  Alınan: 1360 öğrenci cümlesinde anlatım bozukluğu türleri: yanlış anlamda sözcük 72, öge eksikliği 59, eksik ya da yanlış ek 51, gereksiz sözcük 36, özne yüklem uyumsuzluğu 31
+
+- Sedat Maden (2007). Aytül Akal'ın Çocuk Masallarında Anlatım Bozuklukları. Journal of Turkish Research Institute.
+  https://dergipark.org.tr/tr/download/article-file/33028
+  Alınan: yayımlanmış çocuk kitaplarında gereksiz sözcük ve tamlama yanlışı örnekleri
+
+- Şenol Sancak; Mehmet Alver; Erhan Durukan (2010). Türk Dil Kurumunun İmlâ/Yazım kılavuzlarındaki değişikliler üzerine bir inceleme. Atatürk Üniversitesi Sosyal Bilimler Enstitüsü Dergisi.
+  https://dergipark.org.tr/en/download/article-file/32149
+  Alınan: TDK 1996, 2000 ve 2005 kılavuzları arasındaki imla değişiklikleri
+
+- Hilal Oytun Altun (2010). Düzeltme İşareti ve Türkçede Yazıldığı Gibi Okunmayan Kelimeler. Journal of Turkish Research Institute.
+  https://dergipark.org.tr/tr/download/article-file/33521
+  Alınan: düzeltme işareti sorunları; yazar kuralların sadeleşmesini öneriyor
+
+- Azize Işıl ULUÇAM (2007). İKİDİLLİ ÖĞRENCİLERİN YAZILI METİN ÜRETİMİNDEKİ SORUNLARI. Dil Dergisi.
+  https://dergipark.org.tr/tr/download/article-file/780532
+  Alınan: yazım sapması anlamı her zaman bozmaz, bağ kopukluğu bozar
+
+- Fahri Temizyürek (2010). Türkiye’de Okuma Seferberliği Çerçevesinde Seçilen Kitapların Kelime-Cümle Uzunlukları ve Okunabilirlik Açısından İncelenmesi. Türklük Bilimi Araştırmaları.
+  https://dergipark.org.tr/en/download/article-file/157011
+  Alınan: on çocuk kitabında ortalama cümle 6,07 ile 18,40 kelime
+
+- Ömer Çiftçi Mehmet Akif Çeçen Deniz Melanlioğlu; Mehmet Akif Çeçen; Deniz Melanlıoğlu (2007). ALTINCI SINIF TÜRKÇE DERS KTAPLARINDAKMETNLERN OKUNABLRLK AÇISINDAN DEERLENDRLMES. Elektronik Sosyal Bilimler Dergisi.
+  https://dergipark.org.tr/tr/download/article-file/69981
+  Alınan: ders kitabında ortalama cümle 10,25 kelime
+
+- Nurten Kaya; Hatice Kaya (2008). HEMŞİRELER TARAFINDAN GELİŞTİRİLEN YAZILI HASTA EĞİTİM MATERYALLERİNİN OKUNABİLİRLİĞİNİN SAPTANMASI. Journal of Anatolia Nursing and Health Sciences.
+  https://dergipark.org.tr/en/download/article-file/29390
+  Alınan: hasta eğitim yazılarında ortalama cümle 10,57 kelime, yine de zor okunuyor
+
+- Ahmet AKÇATAŞ (2010). TÜRKİYE TÜRKÇESİNDE YAPI, İŞLEV VE ANLAM İLİŞKİLERİ AÇISINDAN CÜMLE GRUPLARI VE CÜMLE TÜRLERİ ÜZERİNE BİR DENEME II. Türk Dili Araştırmaları Yıllığı- Belleten.
+  https://dergipark.org.tr/tr/download/article-file/722204
+  Alınan: anlam noktada bitmeyebilir; cümle grupları birlikte okunur
+
+- Abdulkadir Kırbaş (2008). İLKÖĞRETİM SEKİZİNCİ SINIF ÖĞRENCİLERİNİN (OKUL DEĞİŞKENİNE GÖRE) YAZILI ANLATIM METİNLERİNİN İNCELENMESİ. Atatürk Üniversitesi Kazım Karabekir Eğitim Fakültesi Dergisi.
+  https://dergipark.org.tr/tr/download/article-file/31388
+  Alınan: öğrenci metinlerinde imla ve planlama hataları
+
+- Hakan Ülper (2008). ÖĞRENCİ METİNLERİNDE ÜSTYAPI DÜZENLENİŞİNE İLİŞKİN SORUNLAR “GİRİŞ” ve “SONUÇ” BÖLÜMLERİ ÜZERİNE BİR İNCELEME. Dil Dergisi.
+  https://dergipark.org.tr/tr/download/article-file/780284
+  Alınan: giriş ve sonuç düzeni; sözcük örtüşmesiyle ölçmeyi denedik, ayırt etmedi, almadık
+
+- Jie Sun; Li Shang (2009). A Corpus-based Study of Errors in Chinese English Majors’ English Writing. Asian Social Science.
+  https://ccsenet.org/journal/index.php/ass/article/download/4781/4026
+  Alınan: İngilizce öğrenci hataları: sırasıyla dil bilgisi, sözcük, söz dizimi, söylem
+
+- Joel Tetreault; Martin Chodorow (2008). The Ups and Downs of Preposition Error Detection in ESL Writing. ACL Anthology.
+  https://aclanthology.org/C08-1109.pdf
+  Alınan: en sık karışan İngilizce edatlar; araç edat denetlemez
+
+YALNIZ DERLEME GİRENLER (akademik üslup bandı için)
+
+- Goda Rumšienė (2004). Development of Internet English: Alternative Lexis, Syntax and Morphology. Studies About Languages. https://kalbos.ktu.lt/index.php/KStud/article/download/43198/17574
+- Jungok Bae (2001). Cohesion and Coherence in Children's Written English: Immersion and English-only Classes. Issues in Applied Linguistics. https://escholarship.org/content/qt3hb2z0s4/qt3hb2z0s4.pdf?t=lcacnl
+- Moji A. Olateju (2006). Cohesion in ESL (English as a Second Language) Classroom Written Texts. Nordic journal of African studies. https://njas.fi/njas/article/download/30/22
+- Juan Carlos Vargas (2004). From Rule-Breaking to Rule-Breaking: Notes on Punctuation in the Early Novel and Contemporary Poetry. Revista de Filología y Lingüística de la Universidad de Costa Rica. https://revistas.ucr.ac.cr/index.php/filyling/article/download/4440/4257
+- Valerija Marina; Genovaitė Snuviškienė (2005). ERROR ANALYSIS OF SCIENTIFIC PAPERS WRITTEN BY NON‐NATIVE SPEAKERS OF ENGLISH. Transport. https://journals.vgtu.lt/index.php/Transport/article/download/8392/7262
+- Xinyu Deng; Junichi Nakamura (2007). Text Generation for Intermediate Non-native Speakers of English. Journal of Natural Language Processing. https://www.jstage.jst.go.jp/article/jnlp1994/14/1/14_1_139/_pdf
+- XU Mei-hua (2009). Stylistic Analysis of “40-Love” Written by McGough. Asian Social Science. https://ccsenet.org/journal/index.php/ass/article/download/2485/2332
+- د.زينب عباس السعدي; م.م اشواق عبدالمهدي حسين (2009). Errors made by Iraqi college students of English in the area of spelling. مجلة الفتح للبحوث التربوية والنفسية. https://alfatehjournal.uodiyala.edu.iq/index.php/jfath/article/download/1885/1475
+- Mina Park; Milam W Aiken; Tobin Lindblom (2010). SPELLING AND GRAMMATICAL ERRORS IN ELECTRONIC MEETINGS. Issues in Information Systems. https://doi.org/10.48009/1_iis_2010_384-391
+- Huda Nafea’ Ayoub (2006). The Analysis of Errors Made by Iraqi Students in Writing. Journal of the College of languages. https://www.jcolang.uobaghdad.edu.iq/index.php/JCL/article/download/519/389
+- Viktor G. Guzev (2010). SÖZ DİZİMİ BİRİMLERİ ÜZERİNE. Türk Dili Araştırmaları Yıllığı- Belleten. https://dergipark.org.tr/tr/download/article-file/724177
+- Süleyman Efendioğlu (2006). Cümle Menşeli Edatlar. Journal of Turkish Research Institute. https://dergipark.org.tr/en/download/article-file/32994
+- Adem İşcan (2010). İŞLEVSEL DİL BİLGİSİNİN TÜRKÇE ÖĞRETİMİNDEKİ YERİ. Atatürk Üniversitesi Sosyal Bilimler Enstitüsü Dergisi. https://dergipark.org.tr/en/download/article-file/32044
+- Celal Demir (2009). TÜRKÇE DİL BİLGİSİNDE TERMİNOLOJİ SORUNU. Türk Dili Araştırmaları Yıllığı- Belleten. https://dergipark.org.tr/tr/download/article-file/721408
+- Hasan Bağcı (2007). Türkçe Öğretmeni Adaylarının Yazılı Anlatıma ve Yazılı Anlatım Derslerine Yönelik Tutumlarının Değerlendirilmesi. Türklük Bilimi Araştırmaları. https://dergipark.org.tr/tr/download/article-file/156893
+- Yrd. Doç. Dr. Salim Küçük (2010). Türkçenin Söz Dizimi. Türklük Bilimi Araştırmaları. https://dergipark.org.tr/tr/download/article-file/157049
+- Yrd. Doç Dr. Celal Demir (2003). Türkçe Öğretiminde Zarf Tümleçleri. Türklük Bilimi Araştırmaları. https://dergipark.org.tr/tr/download/article-file/156778
+- Cemil Ekiyor (2010). ÇİFT ÜNSÜZLE BAŞLAYAN KELİMELERİN YAZIM SORUNU. Türk Dili Araştırmaları Yıllığı- Belleten. https://dergipark.org.tr/tr/download/article-file/724210
+- Celal Demir (2010). TÜRKÇEDE TANIM CÜMLELERİ. Türk Dili Araştırmaları Yıllığı- Belleten. https://dergipark.org.tr/tr/download/article-file/722226
+- Bülent Özkan (2006). Türkçede Dilbilgisel Terim Olarak “Olumlama” ve “Olumsuzlama”. Çukurova Üniversitesi Sosyal Bilimler Enstitüsü Dergisi. https://dergipark.org.tr/en/download/article-file/50272
+- Hasene Karaşin (2008). Bağlaç Görevinde Kullanılan “Ya”nın Anlamsal İşlevleri. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi. https://dergipark.org.tr/tr/download/article-file/214552
+- Ali Göçer (2010). EĞİTİM FAKÜLTESİ ÖĞRENCİLERİNİN YAZILI ANLATIM BECERİLERİNİN SÜREÇ YAKLAŞIMI VE METİNSELLİK ÖLÇÜTLERİ EKSENİNDE DEĞERLENDİRİLMESİ NİĞDE ÜNİVERSİTESİ ÖRNEĞİ. Kastamonu Eğitim Dergisi. https://dergipark.org.tr/tr/download/article-file/817909
+- Veysel Kiliç (2007). Dilin işlevleri: Metin Eylem Kuramı Yaklaşımı. Beykent Üniversitesi Sosyal Bilimler Dergisi. https://dergipark.org.tr/tr/download/article-file/43884
+- Muhlise Coşgun Ögeyik (2010). METİNDİLBİLİM ÖLÇÜTLERİYLE YABANCI DİL SINAVLARININ DEĞERLENDİRİLMESİ: ÜDS Sınavından Örnek Bir Betimleme Çalışması. Milli Eğitim Dergisi. https://dergipark.org.tr/en/download/article-file/442764
+- Nergis Biray (2003). Türkiye Türkçesi İle Kazak Türkçesindeki Cümlelerin Çeşitleri Bakımından Karşılaştırılması Üzerine Bir Deneme. Selçuk Üniversitesi Türkiyat Araştırmaları Dergisi. https://dergipark.org.tr/en/download/article-file/258163
+- Ahmet Tekbıyık (2006). LİSE FİZİK I DERS KİTABININ OKUNABİLİRLİĞİ VE HEDEF YAŞ DÜZEYİNE UYGUNLUĞU. Kastamonu Eğitim Dergisi. https://dergipark.org.tr/en/download/article-file/819121
+- Daniel Marcu (2000). The Rhetorical Parsing of Unrestricted Texts: A Surface-Based Approach. ACL Anthology. https://aclanthology.org/J00-3005.pdf
+- Sarah Schwarm; Mari Ostendorf (2005). Reading Level Assessment Using Support Vector Machines and Statistical Language Models. ACL Anthology. https://aclanthology.org/P05-1065.pdf
+- Kevyn Collins-Thompson; James P. Callan (2004). A Language Modeling Approach to Predicting Reading Difficulty. ACL Anthology. https://aclanthology.org/N04-1025.pdf
+- Eric Brill; Robert C. Moore (2000). An Improved Error Model for Noisy Channel Spelling Correction. ACL Anthology. https://aclanthology.org/P00-1037.pdf
+- Kristina Toutanova; Robert C. Moore (2002). Pronunciation Modeling for Improved Spelling Correction. ACL Anthology. https://aclanthology.org/P02-1019.pdf
+- Silviu Cucerzan; Eric Brill (2004). Spelling Correction as an Iterative Process that Exploits the Collective Knowledge of Web Users. ACL Anthology. https://aclanthology.org/W04-3238.pdf
+- Cüneyt AKIN (2007). Türkiye Türkçesinde Cümlede Tümleçler Üzerine. Afyon Kocatepe Üniversitesi Sosyal Bilimler Dergisi. https://dergipark.org.tr/en/download/article-file/4834616
+- Erhan Durukan (2010). Türkiye Türkçesinde Sözcük Grupları ve Öğretimi Üzerine. Journal of Turkish Research Institute. https://dergipark.org.tr/tr/download/article-file/33520
+- Arzu Sema Ertane Baydar (2001). Türkiye Türkçesinde Kelime Grupları. Journal of Turkish Research Institute. https://dergipark.org.tr/tr/download/article-file/32672
+- Süleyman Eroğlu; Nilay Çağlayan (2009). İlköğretim 6. Sınıf Türkçe Kitaplarındaki Kelime Grupları ve Öğretimi Üzerine Bir Değerlendirme. Uludağ Üniversitesi Eğitim Fakültesi Dergisi. https://dergipark.org.tr/tr/download/article-file/153386
+- Mehmet Kurudayıoğlu; Özay Karadağ (2005). Kelime Hazinesi Çalışmaları Açısından Kelime Kavramı Üzerine Bir Değerlendirme. Gazi Üniversitesi Gazi Eğitim Fakültesi Dergisi. https://dergipark.org.tr/tr/download/article-file/77263
+- Gary Lupyan; Rick A. C. Dale (2010). Language Structure Is Partly Determined by Social Structure. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0008559&type=printable
+- Kevin Bretonnel Cohen; Martha Stone Palmer; Lawrence E. Hunter (2008). Nominalization and Alternations in Biomedical Language. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0003158&type=printable
+- Annekathrin Schacht; Manuel Martín‐Loeches; Pilar Casado; Rasha Abdel Rahman (2010). How Is Sentence Processing Affected by External Semantic and Syntactic Information? Evidence from Event-Related Potentials. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009742&type=printable
+- Eduardo G. Altmann; Janet B. Pierrehumbert; Adilson E. Motter (2009). Beyond Word Frequency: Bursts, Lulls, and Scaling in the Temporal Distributions of Words. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0007678&type=printable
+- Denis G. Pelli; Katharine A. Tillman (2007). Parts, Wholes, and Context in Reading: A Triple Dissociation. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0000680&type=printable
+- John L. Cisne; Robert Ziomkowski; Steven J. Schwager (2010). Mathematical Philology: Entropy Information in Refining Classical Texts' Reconstruction, and Early Philologists' Anticipation of Information Theory. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0008661&type=printable
+- Ralf Engbert; Antje Nuthmann (2008). Self-Consistent Estimation of Mislocated Fixations during Reading. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0001534&type=printable
+- Liina Pylkkänen; Kana Okano (2010). The Nature of Abstract Orthographic Codes: Evidence from Masked Priming and Magnetoencephalography. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0010793&type=printable
+- M. Ángeles Serrano; Alessandro Flammini; Filippo Menczer (2009). Modeling Statistical Properties of Written Text. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0005372&type=printable
+- Ramon Ferrer‐i‐Cancho; Brita Elvevåg (2010). Random Texts Do Not Exhibit the Real Zipf's Law-Like Rank Distribution. PLoS ONE. https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0009411&type=printable
+
+İNDİRİLEN AMA DERLEME GİRMEYENLER (temiz metin 500 kelimenin altında kaldı ya da PDF gelmedi)
+
+- Abdülbaki ÇETİN (2002). Bir Noktalama İşareti Olarak Kat. Journal of Turkish Research Institute. https://dergipark.org.tr/tr/download/article-file/32582
+- Özgür Ay (2001). +(Y) La (< İle) ” ekinin cümle öğeleri oluşturmadaki yeri. Afyon Kocatepe Üniversitesi Sosyal Bilimler Dergisi. https://dergipark.org.tr/en/download/article-file/4794511
+- Gürer Gülsevin (2001). TÜRKİYE TÜRKÇESİNDE BİRLEŞİK ZARF-FİİLLER. Afyon Kocatepe Üniversitesi Sosyal Bilimler Dergisi. https://dergipark.org.tr/en/download/article-file/4803867
+- Engin Yılmaz; Nadira Jahıc (2008). “VİRE” HİKÂYESİ ÜZERİNE METİNDİLBİLİMSEL BİR İNCELEME. Sakarya Üniversitesi Eğitim Fakültesi Dergisi. https://dergipark.org.tr/tr/download/article-file/115567
+- Nergis Biray (2007). Türkiye Türkçesi ile Kırgız Türkçesindeki Cümlelerin Unsurları Bakımından Karşılaştırılması. Dil Araştırmaları. https://dergipark.org.tr/tr/pub/dilarastirmalari/issue/4715/64595
+- Celal Demir (2007). TÜRKİYE TÜRKÇESİ GRAMERLERİNDE İSİM TAMLAMASI SORUNU VE BİR TASNİF DENEMESİ. Türk Dünyası İncelemeleri Dergisi. https://dergipark.org.tr/tr/pub/egetdid/issue/34424/380270
+- Hatice Tören (2002). Sona Gelen Edatlarla Teşkil Edilen Bir Kelime Grubu : Kuvvetlendirme Grubu. DergiPark. https://dergipark.org.tr/tr/pub/fsmiadeti/issue/6490/85945

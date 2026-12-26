@@ -4,7 +4,7 @@ Kaynaklar: Bianet (TR haber/köşe), Paul Graham ve Joel Spolsky (EN deneme),
 BBC News arşivi (EN haber), PLOS ONE (EN akademik, CC-BY).
 Ham HTML derlem/ham/, düz metin derlem/metin/, künye derlem/katalog.csv.
 Kullanım:
-  python cozumleme/01_topla.py --katalogdan   katalogdaki 115 metni adreslerinden geri kurar
+  python cozumleme/01_topla.py --katalogdan   katalogdaki sayfaları ve dil makalelerini adreslerinden geri kurar
   python cozumleme/01_topla.py [--hedef-tr 60]  kataloğa yeni metin arar
 """
 import argparse, csv, hashlib, importlib, json, random, re, sys, time
@@ -222,7 +222,7 @@ def plos(kayitlar, hedef):
 
 def katalogdan():
     """Katalogdaki adreslerden eksik ham sayfaları indir, sonra metni çıkar (01c) ve temizle (01b)."""
-    eksik = [s for s in katalog_oku().values() if not (HAM / f"{s['kimlik']}.html").exists()]
+    eksik = [s for s in katalog_oku().values() if s["kaynak"] != "dilbilim" and not (HAM / f"{s['kimlik']}.html").exists()]
     print(f"indirilecek sayfa: {len(eksik)}", flush=True)
 
     def indir(s):
@@ -242,6 +242,9 @@ def katalogdan():
     sys.argv = sys.argv[:1]
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     importlib.import_module("01c_hamdan_kur").main()
+    makale = importlib.import_module("01d_makaleler")
+    makale.indir()
+    makale.cikar()
     importlib.import_module("01b_temizle").main()
 
 

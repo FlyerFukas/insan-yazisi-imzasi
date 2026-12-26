@@ -57,7 +57,7 @@ def main():
     n = eksik = 0
     for s in kat.itertuples():
         hedef = OZGUN / f"{s.kimlik}.txt"
-        if hedef.exists() and not a.hepsi:
+        if s.kaynak == "dilbilim" or (hedef.exists() and not a.hepsi):  # makaleler PDF'ten gelir: 01d
             continue
         ham = KOK / "derlem" / "ham" / f"{s.kimlik}.html"
         if not ham.exists():

@@ -2,7 +2,7 @@
 
 Bu araç bir metne iki soru sorar. Metin insan elinden çıkmış gibi mi akıyor? Okuyan onu tek seferde anlıyor mu?
 
-Her soruya 100 üzerinden bir puan verir. Puan düşükse sorunlu cümleyi gösterir ve ne yapacağını söyler. Türkçe ve İngilizce metinlerle çalışır.
+Her soruya 100 üzerinden bir puan verir. Puan düşükse sorunlu cümleyi gösterir ve ne yapacağını söyler. İmla yanlışlarını ve öncekine bağlanmayan cümleleri de bulur. Türkçe ve İngilizce metinlerle çalışır.
 
 Araç bir yapay zeka dedektörü değildir. Metni kimin yazdığını söylemez, yalnız yapısını ölçer.
 
@@ -12,8 +12,8 @@ Aşağıdaki iki metin aynı şeyi anlatıyor. İlki resmi ve ağır bir dille, 
 
 | Metin | Ritim | Netlik |
 |---|---|---|
-| [Önce](ornekler/net_once_tr.txt) | 54 | 8 |
-| [Sonra](ornekler/net_sonra_tr.txt) | 83 | 100 |
+| [Önce](ornekler/net_once_tr.txt) | 53 | 8 |
+| [Sonra](ornekler/net_sonra_tr.txt) | 90 | 100 |
 | Hedef | 74 | 85 |
 
 ## Kurulum
@@ -44,19 +44,25 @@ Metni bir `.txt` dosyasına koy ve paragrafların arasında boş satır bırak. 
 
 | Seçenek | Ne yapar |
 |---|---|
-| `--tur` | Metni kendi türüyle karşılaştırır. Türkçede `haber` ve `kose`, İngilizcede `haber`, `deneme` ve `akademik` var. |
+| `--tur` | Metni kendi türüyle karşılaştırır. Türkçede `haber`, `kose` ve `akademik`, İngilizcede `haber`, `deneme` ve `akademik` var. |
 | `--kip talimat` | Kılavuz ve tarif gibi adım adım metinler içindir. Bu kipte yalnız netlik aranır. |
 | `--netsiz` | Yalnız ritme bakar. Öykü ve deneme için uygundur. |
-| `--duzelt` | Şapkalı harfleri dosyanın içinde düzeltir. |
+| `--duzelt` | Şapkalı harfleri ve kesin yazım yanlışlarını dosyanın içinde düzeltir. |
 | `--json` | Sonucu başka bir programın okuyacağı biçimde yazar. |
 
 Metin 150 kelimeden kısaysa ritim puanına güvenme.
 
 ## Puanlar nereden geliyor?
 
-**Ritim.** 2001 ile 2010 arasında yazılmış 115 metin topladık. O yıllarda metin yazan yapay zeka araçları yoktu, yani bunları insanların yazdığını biliyoruz. Her metinde cümle boylarını, paragraf düzenini ve cümlelerin birbirine nasıl bağlandığını ölçtük. Araç senin metnini bu ölçülerle karşılaştırır. İnsan metinlerinin yaklaşık dörtte üçü 74 puanı geçiyor.
+**Ritim.** 2000 ile 2010 arasında yazılmış 182 metin topladık. O yıllarda metin yazan yapay zeka araçları yoktu, yani bunları insanların yazdığını biliyoruz. Her metinde cümle boylarını, paragraf düzenini ve cümlelerin birbirine nasıl bağlandığını ölçtük. Araç senin metnini bu ölçülerle karşılaştırır. İnsan metinlerinin yaklaşık dörtte üçü 74 puanı geçiyor.
 
 **Netlik.** Uçak bakım kılavuzları için hazırlanan ASD-STE100 standardının yazım kurallarını Türkçeye uyarladık. Kural basit: kısa cümle kur, her cümlede tek iş anlat, işi kimin yaptığını yaz. Türkçe açıklamada sınır 20, talimatta 16 kelimedir.
+
+**Bağlam.** Araç her cümlenin öncekine neyle bağlandığına bakar: ortak bir ad, bir zamir, bir bağlaç ya da Türkçede düşen özne. İnsan metinlerinde yaklaşık altı cümleden biri bağsızdır. Bu oran çok yükselirse araç kopuk cümleleri gösterir. Sonuç ritim puanına girer.
+
+**İmla.** "Herkez", "birşey" ve "2005te" gibi her yerde yanlış olan yazımlar metni durdurur. "Yaklaşık 40 kişi civarında" gibi şüpheli yerler yalnız uyarı alır.
+
+Bağlam ve imla kurallarını 2000 ile 2010 arasında yazılmış dil makalelerinden çıkardık. Hangi kuralın hangi makaleden geldiği [kaynak listesinde](skill/insan-yazisi-imzasi/KAYNAKLAR-DIL.txt) yazıyor.
 
 Şapkalı harf içeren Türkçe metin, puanı ne olursa olsun geçmez.
 
@@ -70,13 +76,17 @@ Metin 150 kelimeden kısaysa ritim puanına güvenme.
 | İngilizce | Paul Graham | deneme | 16 | 2005-2010 |
 | İngilizce | Joel Spolsky | deneme | 10 | 2001-2008 |
 | İngilizce | PLOS ONE | akademik | 12 | 2008-2009 |
+| Türkçe | dil ve eğitim dergileri | akademik | 34 | 2001-2010 |
+| İngilizce | dil dergileri ve bildirileri | akademik | 33 | 2000-2010 |
 
-Bu depoda yalnız PLOS ONE makalelerinin tam metni var, çünkü lisansları paylaşmaya izin veriyor. Öbür metinlerin hakları yazarlarına ait. Onların yerine [adres listesini](derlem/katalog.csv) ve ölçüm sonuçlarını koyduk. Aracı kullanmak için metinlere ihtiyacın yok.
+Son iki satır yalnız `akademik` türüyle karşılaştırmada kullanılır. Tür seçmezsen metin haber, köşe ve deneme ağırlıklı ilk 115 metinle karşılaştırılır.
 
-Ölçümleri kendin tekrarlamak istersen metinleri bilgisayarına indirebilirsin. Aşağıdaki son komut 115 metni kendi sitelerinden indirir ve temizler. İş yaklaşık yarım dakika sürer. Bir site sayfasını kaldırırsa komut o metnin adını yazar.
+Bu depoda yalnız ilk 12 PLOS ONE makalesinin tam metni var, çünkü lisansları paylaşmaya izin veriyor. Öbür metinlerin hakları yazarlarına ait. Onların yerine [adres listesini](derlem/katalog.csv) ve ölçüm sonuçlarını koyduk. Aracı kullanmak için metinlere ihtiyacın yok.
+
+Ölçümleri kendin tekrarlamak istersen metinleri bilgisayarına indirebilirsin. Aşağıdaki son komut metinleri kendi sitelerinden indirir ve temizler. Makaleler tek tek indiği için iş 10 dakikayı bulabilir. Bozuk PDF'leri okumak için ayrıca bir OCR programı gerekir, o yoksa birkaç makale eksik kalır. Bir site sayfasını kaldırırsa komut o metnin adını yazar.
 
 ```
-.venv\Scripts\python -m pip install requests beautifulsoup4 trafilatura lxml
+.venv\Scripts\python -m pip install requests beautifulsoup4 trafilatura lxml pypdf
 .venv\Scripts\python cozumleme\01_topla.py --katalogdan
 ```
 
@@ -86,7 +96,8 @@ Bu depoda yalnız PLOS ONE makalelerinin tam metni var, çünkü lisansları pay
 
 ## Neyi yapamaz?
 
-- **Türkçe tarafı dar.** Bütün Türkçe metinler tek siteden geldi. Bu yüzden araç Türkçede haber diline yakın yazıları kayırır.
+- **Türkçe tarafı dar.** Türkçe haber ve köşe yazıları tek siteden, akademik metinler dil ve eğitim dergilerinden geldi. Türkçe deneme yok.
+- **Her imla yanlışını bulmaz.** Ayrı yazılması gereken "de" gibi hataların çoğunu göremez. Yanlış anlamda kullanılan sözcüğü de yakalayamaz.
 - **Az sınandı.** Örnek metinleri biz yazdık. Aracı gerçek okurlarla ya da çok sayıda yapay zeka metniyle denemedik.
 - **Resmi STE denetimi yapmaz.** Standart yalnız İngilizce içindir ve kapalı bir sözlük ister. Biz o sözlüğe bakmıyoruz.
 - **Anlamı ölçmez.** Yanlış bir bilgi de yüksek puan alabilir.
@@ -95,7 +106,7 @@ Bu depoda yalnız PLOS ONE makalelerinin tam metni var, çünkü lisansları pay
 
 | Klasör | İçinde ne var |
 |---|---|
-| `cozumleme/` | Metin toplayan, ölçen ve denetleyen betikler. Numaraları çalışma sırasını gösterir, `07_netlik.py` hariç: onu `04_denetle.py` çağırır. |
+| `cozumleme/` | Metin toplayan, ölçen ve denetleyen betikler. Numaraları çalışma sırasını gösterir, `07`, `08` ve `09` hariç: onları `04_denetle.py` çağırır. |
 | `imza/` | İnsan metinlerinden çıkan ölçüler. Araç bunlarla karşılaştırır. |
 | `ciktilar/` | Bütün metinlerin ölçüm tabloları ve Word raporu |
 | `skill/` | Claude için hazır paket |

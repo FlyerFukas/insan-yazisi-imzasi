@@ -15,7 +15,7 @@ den = importlib.import_module("04_denetle")
 KOK = Path(__file__).resolve().parent.parent
 
 
-def puanla(satir, havuz):
+def puanla(satir, havuz, net=False):
     top = uy = 0
     sapma = []
     for k, (a, ad, *_r) in den.OLCULER.items():
@@ -24,7 +24,9 @@ def puanla(satir, havuz):
         s = pd.to_numeric(havuz[k], errors="coerce").dropna()
         p10, p90 = s.quantile(.1), s.quantile(.9)
         top += a
-        if p10 <= float(satir[k]) <= p90:
+        v = float(satir[k])
+        serbest = net and (v < p10 and k in den.SADELIK_SERBEST or v > p90 and k == "okunabilirlik")
+        if p10 <= v <= p90 or serbest:
             uy += a
         else:
             sapma.append(k)
@@ -34,10 +36,13 @@ def puanla(satir, havuz):
 def main():
     bel = pd.read_csv(KOK / "ciktilar" / "belgeler_tam.csv")
     sonuc = {}
-    for dil, b in bel.groupby("dil"):
-        puanlar = [puanla(r, b.drop(i))[0] for i, r in b.iterrows()]
+    genel = bel[bel.kaynak != "dilbilim"]
+    kumeler = {(d, "", net): b for net in (False, True) for d, b in genel.groupby("dil")}
+    kumeler |= {(d, "akademik", True): b for d, b in bel[bel.tur == "akademik"].groupby("dil")}
+    for (dil, tur, net), b in kumeler.items():
+        puanlar = [puanla(r, b.drop(i), net)[0] for i, r in b.iterrows()]
         s = pd.Series(puanlar)
-        sonuc[f"insan_{dil}_birini_disarida_birak"] = {
+        sonuc[f"insan_{dil}_{tur or 'genel'}_{'net' if net else 'netsiz'}"] = {
             "puan": int(s.median()), "sapmalar": [f"p10={int(s.quantile(.1))}", f"p25={int(s.quantile(.25))}",
                                                   f"ort={s.mean():.1f}", f"n={len(s)}"]}
     for f in sorted((KOK / "ornekler").glob("*.txt")):

@@ -1,24 +1,88 @@
 {
- "insan_en_birini_disarida_birak": {
-  "puan": 80,
+ "insan_en_genel_netsiz": {
+  "puan": 82,
   "sapmalar": [
-   "p10=57",
-   "p25=71",
+   "p10=59",
+   "p25=69",
    "ort=78.2",
    "n=53"
   ]
  },
- "insan_tr_birini_disarida_birak": {
-  "puan": 81,
+ "insan_tr_genel_netsiz": {
+  "puan": 80,
   "sapmalar": [
-   "p10=57",
-   "p25=71",
-   "ort=79.2",
+   "p10=56",
+   "p25=72",
+   "ort=79.1",
    "n=62"
   ]
  },
+ "insan_en_genel_net": {
+  "puan": 85,
+  "sapmalar": [
+   "p10=64",
+   "p25=72",
+   "ort=80.5",
+   "n=53"
+  ]
+ },
+ "insan_tr_genel_net": {
+  "puan": 84,
+  "sapmalar": [
+   "p10=62",
+   "p25=74",
+   "ort=81.5",
+   "n=62"
+  ]
+ },
+ "insan_en_akademik_net": {
+  "puan": 82,
+  "sapmalar": [
+   "p10=60",
+   "p25=74",
+   "ort=79.7",
+   "n=45"
+  ]
+ },
+ "insan_tr_akademik_net": {
+  "puan": 82,
+  "sapmalar": [
+   "p10=64",
+   "p25=69",
+   "ort=79.6",
+   "n=34"
+  ]
+ },
+ "net_once_tr": {
+  "puan": 53,
+  "sapmalar": [
+   "degisim_katsayisi",
+   "patlamalilik",
+   "ort_derinlik",
+   "yan_cumle_orani",
+   "sd_paragraf_cumle",
+   "tek_cumle_paragraf",
+   "ilk_pos_cesit",
+   "hapaks_orani",
+   "n_iki_nokta_1000",
+   "s_ekleme_1000",
+   "b_eylem_cumle"
+  ]
+ },
+ "net_sonra_tr": {
+  "puan": 77,
+  "sapmalar": [
+   "ort_cumle",
+   "ort_derinlik",
+   "n_virgul_1000",
+   "n_iki_nokta_1000",
+   "s_karsitlik_1000",
+   "ort_soru",
+   "okunabilirlik"
+  ]
+ },
  "yz_tarzi_en": {
-  "puan": 40,
+  "puan": 46,
   "sapmalar": [
    "degisim_katsayisi",
    "patlamalilik",
@@ -37,7 +101,7 @@
   ]
  },
  "yz_tarzi_tr": {
-  "puan": 49,
+  "puan": 54,
   "sapmalar": [
    "degisim_katsayisi",
    "patlamalilik",
@@ -50,6 +114,17 @@
    "n_virgul_1000",
    "n_iki_nokta_1000",
    "s_ekleme_1000"
+  ]
+ },
+ "yz_tarzi_tr_yeniden_yazilmis": {
+  "puan": 81,
+  "sapmalar": [
+   "ort_mdd",
+   "para_ortusme",
+   "ort_verilen_yeni",
+   "hapaks_orani",
+   "s_karsitlik_1000",
+   "ort_soru"
   ]
  }
 }
