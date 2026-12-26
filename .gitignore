@@ -10,3 +10,6 @@ derlem/metin_ozgun/*
 !derlem/metin_ozgun/*_plos_*
 ciktilar/agaclar/*
 !ciktilar/agaclar/*_plos_*
+
+# YZ metinleri gerçek kişi ve kurum adıyla uydurulmuş haberler içerir, paylaşılmaz; istemler ve ölçümler paylaşılır
+derlem/yz/*.txt

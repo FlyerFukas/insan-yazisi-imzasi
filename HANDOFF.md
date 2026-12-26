@@ -6,6 +6,14 @@
 - Skill yapıldı: ~/.claude/skills/insan-yazisi-imzasi (kopyası skill/). Deneme: 37 -> 74.
 - GitHub: FlyerFukas/insan-yazisi-imzasi (herkese açık, 21 Aralık 2026). Telifli tam metinler ve .conllu ağaçları depo dışı; yerelde 01_topla + 01c_hamdan_kur + 01b_temizle ile geri kurulur.
 
+## 26 Aralık 2026 (3)
+- YZ kalıp sözleri depoya katıldı: `11_kalip.py`. Adaylar yz-iz-denetimi'nden, seçim sayımla. Sınır 1000 kelimede TR 6, EN 5, `04_denetle.py` içinde durdurucu.
+- İnsan ve YZ karşılaştırması: `10_yz_uret.py` (Sonnet 47, Haiku 37, Gemma 28 metin), `12_karsilastir.py`, sonuç `ciktilar/yz_karsilastirma.csv`. YZ metinleri paylaşılmaz (gerçek kişilerle uydurma haber), yerelde `derlem/yz/`.
+- Ritim ağırlıkları karşılaştırmaya göre değişti, hedef 73'ten 60'a indi (insan metninde yanlış takılma aynı kalsın diye).
+- Doğrulandı: ritim + bağlam + kalıp ile takılan YZ metni TR 67/79'dan 73/79'a, EN 31/33'ten 33/33'e çıktı. İnsan metninde takılan 26/115'ten 25/115'e indi.
+- En güçlü izler: tekdüze cümle boyu, yinelenmeyen sözcük, eşit paragraf, az somut ayrıntı.
+- Açık: gerçek okurla kör test yok. Eşikler aynı metinlerde seçildi. İngilizcede Gemma yok (yerelde çok yavaş, kesildi). Furkan şimdilik istemedi: kendi sesi, kör test, yeni Türkçe kaynak.
+
 ## 26 Aralık 2026 (2)
 - Bağlam denetimi düzeltildi: bağsız geçiş oranı puandan çıktı (karışık metni ayıramıyordu), yerine verilen-yeni sınırı 0,04 durdurucu oldu. Karışık 62 metinden kalan 26'dan 60'a çıktı. Hedef ritim 73 (Türkçe alt çeyrek).
 - İmla: bitişik "mi, ki, de", kesmesiz il/ülke/kişi adı, yeni yanlış yazımlar. İstisnalar Zemberek sözlüğünden çıkarıldı.

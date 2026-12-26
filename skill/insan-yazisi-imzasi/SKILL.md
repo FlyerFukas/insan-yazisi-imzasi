@@ -1,6 +1,6 @@
 ---
 name: insan-yazisi-imzasi
-description: Metni, 2000-2010 arası (YZ öncesi) 182 insan yazımı metinden (67'si imla, söz dizimi ve bağlam üzerine dil makalesi) çıkarılmış söz dizimi, ritim, bağlam ve paragraf hiyerarşisi imzasına göre ölçer, 0-100 imza uyumu puanı verir ve bandın dışına düşen her ölçü için ne yapılacağını söyler; ayrıca ASD-STE100 (Basitleştirilmiş Teknik İngilizce) kurallarından uyarlanan netlik denetimi yapar (cümle sınırı, tek iş, ad yığını, edilgen, ağır kalıp) ve şapkalı harfi yasaklar; imla, noktalama ve anlatım bozukluğunu yakalar; öncekine bağlanmayan cümleyi gösterir; sonra metni bu bantlara oturacak biçimde yeniden yazdırır. Türkçe ve İngilizce; haber, köşe, deneme, akademik türleri. Tetikleyiciler: "ASD-STE100", "STE", "net yaz", "kısa ve anlaşılır yaz", "özet ve net", "sade yaz", "talimat yaz", "kılavuz yaz", "şapkalı a", "imla", "yazım yanlışı", "noktalama", "anlatım bozukluğu", "bağlam", "cümleler kopuk", "insan yazısı imzası", "imzaya göre denetle", "insan gibi kurulmuş mu", "söz dizimi insan gibi mi", "cümle ritmi", "metni insan yazısı bantlarına oturt", "imza uyumu", "robotik ritim", "YZ gibi kurulmuş". Sözcük düzeyindeki YZ izleri için yz-iz-denetimi, sesi doğallaştırmak için dogal-yazim ile birlikte kullan; bu skill yapıyı (cümle, paragraf, ritim, bağ) ölçer.
+description: Metni, 2000-2010 arası (YZ öncesi) 182 insan yazımı metinden (67'si imla, söz dizimi ve bağlam üzerine dil makalesi) çıkarılmış söz dizimi, ritim, bağlam ve paragraf hiyerarşisi imzasına göre ölçer, 0-100 imza uyumu puanı verir ve bandın dışına düşen her ölçü için ne yapılacağını söyler; ayrıca ASD-STE100 (Basitleştirilmiş Teknik İngilizce) kurallarından uyarlanan netlik denetimi yapar (cümle sınırı, tek iş, ad yığını, edilgen, ağır kalıp) ve şapkalı harfi yasaklar; imla, noktalama ve anlatım bozukluğunu yakalar; öncekine bağlanmayan cümleyi gösterir; YZ kalıp sözlerini sayar; sonra metni bu bantlara oturacak biçimde yeniden yazdırır. Türkçe ve İngilizce; haber, köşe, deneme, akademik türleri. Tetikleyiciler: "ASD-STE100", "STE", "net yaz", "kısa ve anlaşılır yaz", "özet ve net", "sade yaz", "talimat yaz", "kılavuz yaz", "şapkalı a", "imla", "yazım yanlışı", "noktalama", "anlatım bozukluğu", "bağlam", "cümleler kopuk", "YZ kalıbı", "yapay zeka gibi durmasın", "insan yazmış gibi olsun", "insan yazısı imzası", "imzaya göre denetle", "insan gibi kurulmuş mu", "söz dizimi insan gibi mi", "cümle ritmi", "metni insan yazısı bantlarına oturt", "imza uyumu", "robotik ritim", "YZ gibi kurulmuş". Kaynakça doğrulaması ve .docx YZ izi raporu için yz-iz-denetimi, sesi doğallaştırmak için dogal-yazim ile birlikte kullan; bu skill yapıyı (cümle, paragraf, ritim, bağ) ölçer.
 ---
 
 # İnsan Yazısı İmzası
@@ -15,9 +15,10 @@ oradan üretilen imzayı ve denetim aracını taşır.
 | Denetim | Neyi ölçer | Hedef |
 |---|---|---|
 | Netlik | ASD-STE100 kurallarının uyarlaması: her cümle tek okumada anlaşılıyor mu | 85 |
-| Ritim (imza uyumu) | cümle boyları, bağ, paragraf düzeni insan metnine benziyor mu | 73 |
+| Ritim (imza uyumu) | cümle boyları, bağ, paragraf düzeni insan metnine benziyor mu | 60 |
 | Şapkalı harf | tek bir tane bile varsa metin GEÇMEZ | 0 |
 | Bağlam | cümlenin içerik sözcüklerinden kaçı önceki cümlede de var (ortalama). 8 cümleden kısa metinde ve `talimat` kipinde aranmaz | en az 0,04 |
+| YZ kalıpları | 1000 kelimede ağırlıklı kalıp söz sayısı (alıntı içi sayılmaz) | en çok TR 6, EN 5 |
 | İmla | her yerde yanlış olan yazım (`!!`). `?` ile gelenler yalnız uyarıdır | 0 kesin yanlış |
 
 İkisi çelişmez: STE yalnız **üst** sınır koyar. 4 kelimelik cümle ile 18 kelimelik cümle yan yana
@@ -51,11 +52,10 @@ Metin beş katmanda çözümlenir (Stanza bağımlılık ağacı): belge > parag
 
 | Ritim puanı | Anlam |
 |---|---|
-| 73 ve üstü | insan metinlerinin üst %75'i içinde |
-| 61-72 | insan metinlerinin alt dilimi; sapan 2-4 ölçüye bak |
-| 60 altı | insan metinlerinin %90'ından kötü; yapı şablon gibi |
+| 60 ve üstü | insan metinlerinin yaklaşık %80'i burada |
+| 60 altı | yapı şablon gibi; `!!` ölçülerine bak. İnsan metinlerinin de yaklaşık %15'i buraya düşer |
 
-`--netsiz` ile eski eşikler geçerlidir (71 ve 57), çünkü o zaman fazla sadelik de sapma sayılır.
+`--netsiz` kipinde fazla sadelik de sapma sayılır, puan birkaç birim düşer.
 Netlik puanında gazete ve köşe yazılarının medyanı 66-72, en net %10'u 83'tür. 85, çoğu gazeteciden
 daha net yazmak demektir. Bilerek yüksek tutuldu.
 
@@ -134,6 +134,23 @@ Parantezdeki sayı standardın kural numarasıdır. (A) araç ölçer, (S) sen b
 kapalı sözlük ister. Biz sözlüğü denetlemiyoruz. Havacılık ya da savunma belgesi istenirse bunu söyle,
 standardın kendisine yönlendir (asd-ste100.org, ücretsiz). Kanıt da sınırlıdır: kontrollü dil en çok zor metinde ve
 dili sonradan öğrenen okurda işe yarar, kolay metinde kazanç azdır. Kaynaklar: `KAYNAKLAR-STE100.txt`.
+
+## YZ metni gibi durmasın: ölçülmüş izler
+
+Aynı başlıkları Sonnet, Haiku ve Gemma'ya yazdırıp insan metinleriyle karşılaştırdık (112 YZ, 47 insan metni).
+Önem sırasıyla farklar ve ne yapacağın:
+
+1. **Cümle boyları hep aynı.** En güçlü iz (Türkçede ayırma gücü 0,96). İnsan kısa ve uzun cümleyi karıştırır.
+   Her paragrafta en az bir cümle 6 kelimeden kısa olsun, biri sınıra yaklaşsın.
+2. **Sözcük yinelenmiyor.** YZ aynı şeye sürekli yeni ad bulur, her cümlede yeni konu açar. Aynı şeye aynı adı ver,
+   önceki cümlenin adını sonrakine taşı.
+3. **Paragraflar eşit bloklar.** İnsan metninde tek cümlelik paragraf da vardır, uzun paragraf da.
+4. **Kalıp söz.** "yalnızca X değil, Y", "sonuç olarak", "önemli bir rol", "sürdürülebilir", "bu durum",
+   adsız "uzmanlar". İngilizcede "not just X", ", ensuring ...", "Ultimately,", "experts say". Araç hepsini gösterir.
+5. **Somut ayrıntı az.** İnsan metninde sayı, parantez ve doğrudan alıntı belirgin çok. Elinde gerçek sayı, ad ya da
+   tarih varsa koy. **Yoksa uydurma**, kullanıcıya hangi ayrıntının eksik olduğunu söyle.
+
+Araç dedektör değildir. Amaç dürüst ve doğal metindir; metni kimin yazdığı sorulursa doğru söyle.
 
 ## Bağlam, cümle ve imla kuralları (2000-2010 dil makalelerinden)
 

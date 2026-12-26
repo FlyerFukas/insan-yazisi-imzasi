@@ -2,7 +2,7 @@
 
 Bu araç bir metne iki soru sorar. Metin insan elinden çıkmış gibi mi akıyor? Okuyan onu tek seferde anlıyor mu?
 
-Her soruya 100 üzerinden bir puan verir. Puan düşükse sorunlu cümleyi gösterir ve ne yapacağını söyler. İmla yanlışlarını ve öncekine bağlanmayan cümleleri de bulur. Türkçe ve İngilizce metinlerle çalışır.
+Her soruya 100 üzerinden bir puan verir. Puan düşükse sorunlu cümleyi gösterir ve ne yapacağını söyler. Yapay zekanın sık kullandığı kalıp sözleri, imla yanlışlarını ve öncekine bağlanmayan cümleleri de bulur. Türkçe ve İngilizce metinlerle çalışır.
 
 ## Neden yaptık?
 
@@ -18,9 +18,9 @@ Aşağıdaki iki metin aynı şeyi anlatıyor. İlki resmi ve ağır bir dille, 
 
 | Metin | Ritim | Netlik |
 |---|---|---|
-| [Önce](ornekler/net_once_tr.txt) | 53 | 8 |
-| [Sonra](ornekler/net_sonra_tr.txt) | 90 | 100 |
-| Hedef | 73 | 85 |
+| [Önce](ornekler/net_once_tr.txt) | 52 | 8 |
+| [Sonra](ornekler/net_sonra_tr.txt) | 89 | 100 |
+| Hedef | 60 | 85 |
 
 ## Kurulum
 
@@ -60,17 +60,36 @@ Metin 150 kelimeden kısaysa ritim puanına güvenme.
 
 ## Puanlar nereden geliyor?
 
-**Ritim.** 2000 ile 2010 arasında yazılmış 182 metin topladık. O yıllarda metin yazan yapay zeka araçları yoktu, yani bunları insanların yazdığını biliyoruz. Her metinde cümle boylarını, paragraf düzenini ve cümlelerin birbirine nasıl bağlandığını ölçtük. Araç senin metnini bu ölçülerle karşılaştırır. İnsan metinlerinin yaklaşık dörtte üçü 73 puanı geçiyor.
+**Ritim.** 2000 ile 2010 arasında yazılmış 182 metin topladık. O yıllarda metin yazan yapay zeka araçları yoktu, yani bunları insanların yazdığını biliyoruz. Her metinde cümle boylarını, paragraf düzenini ve cümlelerin birbirine nasıl bağlandığını ölçtük. Araç senin metnini bu ölçülerle karşılaştırır. İnsan metinlerinin yaklaşık beşte dördü 60 puanı geçiyor.
 
 **Netlik.** Uçak bakım kılavuzları için hazırlanan ASD-STE100 standardının yazım kurallarını Türkçeye uyarladık. Kural basit: kısa cümle kur, her cümlede tek iş anlat, işi kimin yaptığını yaz. Türkçe açıklamada sınır 20, talimatta 16 kelimedir.
 
 **Bağlam.** Araç, bir cümledeki sözcüklerin ne kadarının önceki cümlede de geçtiğine bakar. Bu oran çok düşükse metin geçmez ve araç kopuk cümleleri gösterir. Sınamak için 62 gerçek metnin cümlelerini karıştırdık. Bağlam denetimi karışık metinlerin 59'unu yakaladı, gerçek metinlerin yalnız 1'ine takıldı.
+
+**Yapay zeka kalıpları.** "Yalnızca X değil, Y", "sonuç olarak" ve "önemli bir rol oynuyor" gibi sözleri sayar. Listeyi elle seçmedik, saydık. İnsan metninde de sık geçen adayları çıkardık.
 
 **İmla.** "Herkez", "birşey" ve "2005te" gibi her yerde yanlış olan yazımlar metni durdurur. "Yaklaşık 40 kişi civarında" gibi şüpheli yerler yalnız uyarı alır.
 
 Bağlam ve imla kurallarını 2000 ile 2010 arasında yazılmış dil makalelerinden çıkardık. Hangi kuralın hangi makaleden geldiği [kaynak listesinde](skill/insan-yazisi-imzasi/KAYNAKLAR-DIL.txt) yazıyor.
 
 Şapkalı harf içeren Türkçe metin, puanı ne olursa olsun geçmez.
+
+## İnsan ve yapay zeka karşılaştırması
+
+Aynı başlıkları üç yapay zeka modeline yazdırdık: Claude Sonnet, Claude Haiku ve Gemma. Sonra bu metinleri insan metinleriyle aynı ölçülerden geçirdik.
+
+| Metin | Sayı | Önceki sürümde takılan | Şimdi takılan |
+|---|---|---|---|
+| İnsan, Türkçe | 62 | 13 (%21) | 13 (%21) |
+| İnsan, İngilizce | 53 | 13 (%25) | 12 (%23) |
+| Yapay zeka, Türkçe | 79 | 67 (%85) | 73 (%92) |
+| Yapay zeka, İngilizce | 33 | 31 (%94) | 33 (%100) |
+
+Tabloda ritim, bağlam ve kalıp denetimleri var. Netlik ve imla yok.
+
+En belirgin fark cümle boylarında çıktı. Yapay zeka cümleleri hep benzer uzunlukta kuruyor, insan kısa ve uzun cümleyi karıştırıyor. Yapay zeka aynı sözcüğe dönmekten de kaçınıyor ve daha az sayı, parantez ve alıntı kullanıyor. Bütün ölçüler [karşılaştırma tablosunda](ciktilar/yz_karsilastirma.csv).
+
+Gerçek insan metinlerinin beşte biri de takılıyor. Bu yüzden sonucu birini suçlamak için kullanma. Modellere yazdırdığımız metinleri paylaşmıyoruz, çünkü gerçek kişi ve kurumlar hakkında uydurma haberler içeriyorlar. Kullandığımız [istemler](derlem/yz/yz_katalog.csv) açık.
 
 ## Topladığımız metinler
 
@@ -104,7 +123,7 @@ Bu depoda yalnız ilk 12 PLOS ONE makalesinin tam metni var, çünkü lisanslar�
 
 - **Türkçe tarafı dar.** Türkçe haber ve köşe yazıları tek siteden, akademik metinler dil ve eğitim dergilerinden geldi. Türkçe deneme yok.
 - **Her imla yanlışını bulmaz.** "Onlarda geldi" gibi iki okunuşlu "de" yanlışlarının çoğunu göremez. Bağımsız bir "de" yanlışı setinde ([GECTurk](https://github.com/GGLAB-KU/gecturk) deposundaki BOUN verisi) 506 hatalı cümlenin yalnız 39'unu buldu. Yanlış anlamda kullanılan sözcüğü de yakalayamaz.
-- **Az sınandı.** Örnek metinleri biz yazdık. Aracı gerçek okurlarla ya da çok sayıda yapay zeka metniyle denemedik.
+- **Okurla sınanmadı.** Üç modelin haber, köşe yazısı ve denemeleriyle denedik. Düzeltilmiş metnin okura daha insani gelip gelmediğini bilmiyoruz. Eşikleri aynı metinlere bakarak seçtik, başka modellerde sonuç değişebilir.
 - **Resmi STE denetimi yapmaz.** Standart yalnız İngilizce içindir ve kapalı bir sözlük ister. Biz o sözlüğe bakmıyoruz.
 - **Anlamı ölçmez.** Yanlış bir bilgi de yüksek puan alabilir.
 
@@ -112,7 +131,7 @@ Bu depoda yalnız ilk 12 PLOS ONE makalesinin tam metni var, çünkü lisanslar�
 
 | Klasör | İçinde ne var |
 |---|---|
-| `cozumleme/` | Metin toplayan, ölçen ve denetleyen betikler. Numaraları çalışma sırasını gösterir, `07`, `08` ve `09` hariç: onları `04_denetle.py` çağırır. |
+| `cozumleme/` | Metin toplayan, ölçen ve denetleyen betikler. Numaraları çalışma sırasını gösterir, `07`, `08`, `09` ve `11` hariç: onları `04_denetle.py` çağırır. |
 | `imza/` | İnsan metinlerinden çıkan ölçüler. Araç bunlarla karşılaştırır. |
 | `ciktilar/` | Bütün metinlerin ölçüm tabloları ve Word raporu |
 | `skill/` | Claude için hazır paket |
