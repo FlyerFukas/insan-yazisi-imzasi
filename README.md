@@ -4,6 +4,12 @@ Bu araç bir metne iki soru sorar. Metin insan elinden çıkmış gibi mi akıyo
 
 Her soruya 100 üzerinden bir puan verir. Puan düşükse sorunlu cümleyi gösterir ve ne yapacağını söyler. İmla yanlışlarını ve öncekine bağlanmayan cümleleri de bulur. Türkçe ve İngilizce metinlerle çalışır.
 
+## Neden yaptık?
+
+Yapay zekayla metin üretiyoruz ama çıkan metin çoğu zaman kendini belli ediyor. Cümleler hep aynı boyda, paragraflar aynı kalıpta, dil gereksiz yere ağır. Biz metnin insan yazısı gibi doğal akmasını ve kolay anlaşılmasını istedik.
+
+Bunun için yapay zekadan önce yazılmış metinleri ölçtük. Araç taslağını bu ölçülerle karşılaştırır ve neyi düzeltmen gerektiğini söyler.
+
 Araç bir yapay zeka dedektörü değildir. Metni kimin yazdığını söylemez, yalnız yapısını ölçer.
 
 ## Örnek
